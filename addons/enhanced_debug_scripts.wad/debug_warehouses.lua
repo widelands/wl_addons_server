@@ -30,13 +30,13 @@ function force_port(startx, starty, radius, player_number, complete)
             local player = (player_number > 0) and game.players[player_number] or field.owner
             if not player then goto continue end
 
-            if (field.immovable) and (field.immovable.descr.type_name == "warehouse") then
+            if field.immovable and (field.immovable.descr.type_name == "warehouse") then
                 print ("There is already a Port/Warehouse on field: ", portfield.x, portfield.y)
                 return false
             else
                 if field.immovable then field.immovable:remove() end
-                return player:place_building(player.tribe.port, field, not (complete or false), true)
                 print ("New Port", player.tribe.port, "at: ", portfield.x, portfield.y)
+                return player:place_building(player.tribe.port, field, not complete, true)
             end
         end
         ::continue::
@@ -57,8 +57,8 @@ function replace_port(startx, starty, radius, player_number, complete)
             if not player then goto continue end
 
             if field.immovable then field.immovable:remove() end
-            return player:place_building(player.tribe.port, field, not (complete or false), true)
             print ("New Port", player.tribe.port, "at: ", portfield.x, portfield.y)
+            return player:place_building(player.tribe.port, field, not complete, true)
         end
         ::continue::
     end
