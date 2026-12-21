@@ -4,16 +4,16 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2025
+# Daniel Nylander <po@danielnylander.se>, 2026
 #
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \"https://www.widelands.org/wiki/ReportingBugs/\"\n"
-"POT-Creation-Date: 2026-06-12 03:18+0200\n"
+"POT-Creation-Date: 2026-12-21 03:17+0100\n"
 "PO-Revision-Date: 2024-01-29 07:15+0000\n"
-"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2025\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/widelands/teams/35159/"
 "sv/)\n"
 "Language: sv\n"
@@ -54,15 +54,16 @@ msgid ""
 "A coordinate can't be read.\n"
 "Make sure you have entered a valid coordinate in form of 20,34"
 msgstr ""
-"En koordinat kan inte läsas. Se till att du har angett en giltig koordinat i "
-"formatet 20,34"
+"Det går inte att läsa koordinaten.\n"
+"Kontrollera att du har angett en giltig koordinat i formatet 20,34"
 
 #: addons/editor_height_tools.wad/auto_height.lua:49 input:49 standard
 msgid ""
 "The coordinates exceeds the map height or width!\n"
 "Please enter valid coordinates!"
 msgstr ""
-"Koordinaterna överskrider kartans höjd eller bredd! Ange giltiga koordinater!"
+"Koordinaterna överskrider kartans höjd eller bredd!\n"
+"Ange giltiga koordinater!"
 
 #: addons/editor_height_tools.wad/auto_height.lua:277 input:277 standard
 msgid "Warning"
@@ -76,10 +77,10 @@ msgid ""
 "Click 'Cancel' to define a smaller area. Before clicking OK be sure to save "
 "the map!"
 msgstr ""
-"Detta kommer att ändra höjden på %1$d fält! Detta tar ungefär mer än %2$d "
-"sekund. Redigeraren reagerar inte under denna tid. Klicka på \"Avbryt\" för "
-"att definiera ett mindre område. Se till att spara kartan innan du klickar "
-"på OK!"
+"Detta ändrar höjden på %1$d fält! Det tar troligen mer än %2$d sekunder.\n"
+"Redigeraren svarar inte under den tiden.\n"
+"Klicka på Avbryt för att välja ett mindre område. Se till att spara kartan "
+"innan du klickar på OK!"
 
 #: addons/editor_height_tools.wad/error_window.lua:7 input:7 standard
 msgid "Error"
