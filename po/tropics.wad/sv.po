@@ -4,16 +4,16 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2025
+# Daniel Nylander <po@danielnylander.se>, 2026
 #
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \"https://www.widelands.org/wiki/ReportingBugs/\"\n"
-"POT-Creation-Date: 2026-06-12 03:21+0200\n"
+"POT-Creation-Date: 2026-12-22 03:29+0100\n"
 "PO-Revision-Date: 2021-05-29 21:09+0000\n"
-"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2025\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/widelands/teams/35159/"
 "sv/)\n"
 "Language: sv\n"
@@ -34,9 +34,9 @@ msgid ""
 "might contain more and better trees, and other stuff. The terrains DON'T "
 "support Amazonians' rare trees or terraforming ... yet."
 msgstr ""
-"Terräng och (alfa)träd för tropiska områden. I framtiden kan detta tillägg "
-"komma att innehålla fler och bättre träd samt andra saker. Terrängen stöder "
-"INTE Amazonas sällsynta träd eller terraforming ... ännu."
+"Terräng och träd (alfa) för tropiska områden. Tillägget kan i framtiden "
+"innehålla fler och bättre träd och annat. Terrängen stöder ännu inte "
+"amasonernas sällsynta träd eller terraformation."
 
 #. TRANSLATORS: A category in the editor for placing immovables on the map.
 #: addons/tropics.wad/editor.lua:37 input:37 standard
@@ -45,11 +45,11 @@ msgstr "Tropiska träd"
 
 #: addons/tropics.wad/immovables/trees/corymbia/init.lua:14 input:14 standard
 msgid "Corymbia (Sapling)"
-msgstr "Corymbia (trädplantor)"
+msgstr "Corymbia (ung planta)"
 
 #: addons/tropics.wad/immovables/trees/corymbia/init.lua:39 input:39 standard
 msgid "Corymbia (Pole)"
-msgstr "Corymbia (stång)"
+msgstr "Corymbia (ung planta)"
 
 #: addons/tropics.wad/immovables/trees/corymbia/init.lua:65 input:65 standard
 msgid "Corymbia (Mature)"
@@ -57,7 +57,7 @@ msgstr "Corymbia (mogen)"
 
 #: addons/tropics.wad/immovables/trees/corymbia/init.lua:91 input:91 standard
 msgid "Corymbia (Old)"
-msgstr "Corymbia (Gammal)"
+msgstr "Corymbia (gammal)"
 
 #: addons/tropics.wad/immovables/trees/corymbia/init.lua:92 input:92 standard
 msgid "Corymbia"
@@ -65,23 +65,23 @@ msgstr "Corymbia"
 
 #: addons/tropics.wad/immovables/trees/ebonytree/init.lua:14 input:14 standard
 msgid "Ebonytree (Sapling)"
-msgstr "Ebonytree (trädplantor)"
+msgstr "Ebenholtsträd (ung planta)"
 
 #: addons/tropics.wad/immovables/trees/ebonytree/init.lua:39 input:39 standard
 msgid "Ebonytree (Pole)"
-msgstr "Ebonytree (Pol)"
+msgstr "Ebenholtsträd (ung planta)"
 
 #: addons/tropics.wad/immovables/trees/ebonytree/init.lua:65 input:65 standard
 msgid "Ebonytree (Mature)"
-msgstr "Ebonytree (Mogen)"
+msgstr "Ebenholtsträd (mogen)"
 
 #: addons/tropics.wad/immovables/trees/ebonytree/init.lua:90 input:90 standard
 msgid "Ebonytree (Old)"
-msgstr "Ebonytree (Gammal)"
+msgstr "Ebenholtsträd (gammal)"
 
 #: addons/tropics.wad/immovables/trees/ebonytree/init.lua:91 input:91 standard
 msgid "Ebonytree"
-msgstr "Ebonytree"
+msgstr "Ebenholtsträd"
 
 #: addons/tropics.wad/immovables/trees/kapok/init.lua:14 input:14 standard
 msgid "Kapok (Sapling)"
@@ -89,7 +89,7 @@ msgstr "Kapok (ungt träd)"
 
 #: addons/tropics.wad/immovables/trees/kapok/init.lua:39 input:39 standard
 msgid "Kapok (Pole)"
-msgstr "Kapok (stång)"
+msgstr "Kapok (ung planta)"
 
 #: addons/tropics.wad/immovables/trees/kapok/init.lua:65 input:65 standard
 msgid "Kapok (Mature)"
@@ -105,11 +105,11 @@ msgstr "Kapokträd"
 
 #: addons/tropics.wad/immovables/trees/lapacho/init.lua:14 input:14 standard
 msgid "Lapacho (Sapling)"
-msgstr "Lapacho (trädplantor)"
+msgstr "Lapacho (ung planta)"
 
 #: addons/tropics.wad/immovables/trees/lapacho/init.lua:39 input:39 standard
 msgid "Lapacho (Pole)"
-msgstr "Lapacho (pol)"
+msgstr "Lapacho (ung planta)"
 
 #: addons/tropics.wad/immovables/trees/lapacho/init.lua:65 input:65 standard
 msgid "Lapacho (Mature)"
@@ -125,31 +125,31 @@ msgstr "Lapacho"
 
 #: addons/tropics.wad/immovables/trees/mangrove/init.lua:14 input:14 standard
 msgid "Mangrove (Sapling)"
-msgstr "Mangrove (trädplantor)"
+msgstr "Mangroveträd (ung planta)"
 
 #: addons/tropics.wad/immovables/trees/mangrove/init.lua:39 input:39 standard
 msgid "Mangrove (Pole)"
-msgstr "Mangrove (stång)"
+msgstr "Mangroveträd (ung planta)"
 
 #: addons/tropics.wad/immovables/trees/mangrove/init.lua:65 input:65 standard
 msgid "Mangrove (Mature)"
-msgstr "Mangrove (mogen)"
+msgstr "Mangroveträd (mogen)"
 
 #: addons/tropics.wad/immovables/trees/mangrove/init.lua:96 input:96 standard
 msgid "Mangrove (Old)"
-msgstr "Mangrove (gammal)"
+msgstr "Mangroveträd (gammal)"
 
 #: addons/tropics.wad/immovables/trees/mangrove/init.lua:97 input:97 standard
 msgid "Mangrove"
-msgstr "Mangrove"
+msgstr "Mangroveträd"
 
 #: addons/tropics.wad/immovables/trees/peachpalm/init.lua:14 input:14 standard
 msgid "Peach Palm (Sapling)"
-msgstr "Persikopalm (trädplantor)"
+msgstr "Persikopalm (ung planta)"
 
 #: addons/tropics.wad/immovables/trees/peachpalm/init.lua:39 input:39 standard
 msgid "Peach Palm (Pole)"
-msgstr "Persikopalm (stång)"
+msgstr "Persikopalm (ung planta)"
 
 #: addons/tropics.wad/immovables/trees/peachpalm/init.lua:65 input:65 standard
 msgid "Peach Palm (Mature)"
@@ -166,27 +166,27 @@ msgstr "Persikopalm"
 #: addons/tropics.wad/immovables/trees/syagruspalm/init.lua:14 input:14
 #: standard
 msgid "Syargus Palm (Sapling)"
-msgstr "Syargus Palm (trädplantor)"
+msgstr "Syarguspalm (ung planta)"
 
 #: addons/tropics.wad/immovables/trees/syagruspalm/init.lua:39 input:39
 #: standard
 msgid "Syargus Palm (Pole)"
-msgstr "Syargus Palm (stång)"
+msgstr "Syarguspalm (ung planta)"
 
 #: addons/tropics.wad/immovables/trees/syagruspalm/init.lua:65 input:65
 #: standard
 msgid "Syargus Palm (Mature)"
-msgstr "Syargus Palm (mogen)"
+msgstr "Syarguspalm (mogen)"
 
 #: addons/tropics.wad/immovables/trees/syagruspalm/init.lua:90 input:90
 #: standard
 msgid "Syargus Palm (Old)"
-msgstr "Syargus Palm (gammal)"
+msgstr "Syarguspalm (gammal)"
 
 #: addons/tropics.wad/immovables/trees/syagruspalm/init.lua:91 input:91
 #: standard
 msgid "Syargus Palm"
-msgstr "Syargus Palm"
+msgstr "Syarguspalm"
 
 #: addons/tropics.wad/terrains/init.lua:10 input:10 standard
 msgid "Wet Soil 1"
@@ -214,15 +214,15 @@ msgstr "Stenig jord 2"
 
 #: addons/tropics.wad/terrains/init.lua:89 input:89 standard
 msgid "Forested Mountain 1"
-msgstr "Skogsklädd berg 1"
+msgstr "Skogsklätt berg 1"
 
 #: addons/tropics.wad/terrains/init.lua:102 input:102 standard
 msgid "Forested Mountain 2"
-msgstr "Skogsklädd berg 2"
+msgstr "Skogsklätt berg 2"
 
 #: addons/tropics.wad/terrains/init.lua:115 input:115 standard
 msgid "Forested Mountain 3"
-msgstr "Skogsklädd berg 3"
+msgstr "Skogsklätt berg 3"
 
 #: addons/tropics.wad/terrains/init.lua:128 input:128 standard
 msgid "Mountain 1"
@@ -264,8 +264,7 @@ msgstr "Grumligt flodvatten"
 msgid ""
 "The “new world” in the editor. One with the terrains and trees tools shown…"
 msgstr ""
-"Den \"nya världen\" i redigeraren. En med verktygen för terräng och träd som "
-"visas…"
+"Den ”nya världen” i redigeraren med verktygen för terräng och träd synliga …"
 
 #: input:4 screenshots/tropics.wad/descriptions:2 standard
 msgid ""

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \"https://www.widelands.org/wiki/ReportingBugs/\"\n"
-"POT-Creation-Date: 2026-12-21 03:28+0100\n"
+"POT-Creation-Date: 2026-12-22 03:29+0100\n"
 "PO-Revision-Date: 2025-04-13 08:05+0000\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/widelands/teams/35159/"
@@ -308,42 +308,42 @@ msgstr "Dina soldater besegrade fienden vid det konformade tornet."
 #: standard
 msgctxt "lutas_atlanteans_building"
 msgid "Low Tower"
-msgstr "Lägre torn"
+msgstr "Lågt torn"
 
 #. TRANSLATORS: Message sent by a Lutas’ Atlantean military site
 #: addons/lutas_atlanteans.wad/militarysites/tower_low/init.lua:42 input:42
 #: standard
 msgctxt "lutas_atlanteans_building"
 msgid "Your soldiers have occupied your low tower."
-msgstr "Dina soldater har ockuperat ditt lägre torn."
+msgstr "Dina soldater har ockuperat ditt låga torn."
 
 #. TRANSLATORS: Message sent by a Lutas’ Atlantean military site
 #: addons/lutas_atlanteans.wad/militarysites/tower_low/init.lua:44 input:44
 #: standard
 msgctxt "lutas_atlanteans_building"
 msgid "Your low tower discovered an aggressor."
-msgstr "Ditt lägre torn upptäckte en inkräktare."
+msgstr "Ditt låga torn upptäckte en inkräktare."
 
 #. TRANSLATORS: Message sent by a Lutas’ Atlantean military site
 #: addons/lutas_atlanteans.wad/militarysites/tower_low/init.lua:46 input:46
 #: standard
 msgctxt "lutas_atlanteans_building"
 msgid "Your low tower is under attack."
-msgstr "Ditt lägre torn är under attack."
+msgstr "Ditt låga torn är under attack."
 
 #. TRANSLATORS: Message sent by a Lutas’ Atlantean military site
 #: addons/lutas_atlanteans.wad/militarysites/tower_low/init.lua:48 input:48
 #: standard
 msgctxt "lutas_atlanteans_building"
 msgid "The enemy defeated your soldiers at the low tower."
-msgstr "Fienden besegrade dina soldater vid det lägre tornet."
+msgstr "Fienden besegrade dina soldater vid det låga tornet."
 
 #. TRANSLATORS: Message sent by a Lutas’ Atlantean military site
 #: addons/lutas_atlanteans.wad/militarysites/tower_low/init.lua:50 input:50
 #: standard
 msgctxt "lutas_atlanteans_building"
 msgid "Your soldiers defeated the enemy at the low tower."
-msgstr "Dina soldater besegrade fienden vid det lägre tornet."
+msgstr "Dina soldater besegrade fienden vid det låga tornet."
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/lutas_atlanteans.wad/militarysites/tower_round/init.lua:8 input:8
@@ -427,9 +427,8 @@ msgid ""
 "This coal mine’s main vein is exhausted. Expect strongly diminished returns "
 "on investment. You should consider dismantling or destroying it."
 msgstr ""
-"Denna kolgruvas huvudådra är uttömd. Förvänta dig kraftigt minskade "
-"avkastningar på investeringen. Du bör överväga att avveckla eller förstöra "
-"den."
+"Kolgruvans huvudåder är uttömd. Räkna med kraftigt minskad avkastning. "
+"Överväg att riva eller förstöra gruvan."
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/lutas_atlanteans.wad/mines/crystalmine/init.lua:8 input:8 standard
@@ -496,7 +495,7 @@ msgstr "Inga kristaller"
 #: addons/lutas_atlanteans.wad/mines/low_crystalmine/init.lua:170 input:158
 #: input:170 standard
 msgid "Main Crystal Vein Exhausted"
-msgstr "Huvudkristallådern uttömd"
+msgstr "Huvudkristallådern är uttömd"
 
 #: addons/lutas_atlanteans.wad/mines/crystalmine/init.lua:160 input:160
 #: standard
@@ -639,7 +638,7 @@ msgstr ""
 #: addons/lutas_atlanteans.wad/mines/low_ironmine/init.lua:8 input:8 standard
 msgctxt "lutas_atlanteans_building"
 msgid "Low Iron Mine"
-msgstr "Järnmalm med låg järnhalt"
+msgstr "Låg järngruva"
 
 #: addons/lutas_atlanteans.wad/mines/low_ironmine/init.lua:101 input:101
 #: standard
@@ -673,7 +672,7 @@ msgstr ""
 #: addons/lutas_atlanteans.wad/postload.lua:49 input:49 standard
 msgctxt "lutas_atlanteans_building"
 msgid "Hunter advocates the idea of building a crocodile hunter's house"
-msgstr "Hunter förespråkar idén att bygga ett krokodiljägarhus"
+msgstr "Jägaren förespråkar att en krokodiljägarhydda byggs."
 
 #: addons/lutas_atlanteans.wad/postload.lua:50 input:50 standard
 msgid ""
@@ -713,10 +712,20 @@ msgid ""
 "average to produce one meat."
 msgstr ""
 "Om det finns tillräckligt med krokodiler och andra djur behöver jägarna i "
-"genomsnitt %1$s för att producera ett kött. Om det inte finns några "
-"krokodiler fungerar byggnaden som ett enkelt jaktställe och jägarna behöver "
-"i genomsnitt %2$s för att producera ett kött."
+"genomsnitt %1$s för att producera en enhet kött. Utan krokodiler fungerar "
+"byggnaden som en vanlig jaktstuga och jägarna behöver i genomsnitt %2$s för "
+"att producera en enhet kött."
 
+#. TRANSLATORS: Performance helptext for an Atlantean production site: Crocodile Hunter’s House, part 2
+#. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Quarry, part 2
+#. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Woodcutter's House, part 2
+#. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Forester's House, part 2
+#. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Fisher's House, part 2
+#. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Hunter's House, part 2
+#. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Scout's House, part 2
+#. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Temple, part 2
+#. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Ferry Yard, part 2
+#. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Shipyard, part 2
 #. TRANSLATORS: Performance helptext for an Atlantean production site: Crocodile Hunter’s House, part 2
 #. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Quarry, part 2
 #. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Woodcutter's House, part 2
@@ -2837,7 +2846,7 @@ msgstr "Fiskeplatserna är fulla"
 #: standard
 msgctxt "lutas_atlanteans_building"
 msgid "Fisher’s House"
-msgstr "Fishers hus"
+msgstr "Fiskarens hus"
 
 #. TRANSLATORS: Completed/Skipped/Did not start fishing because ...
 #: addons/lutas_atlanteans.wad/productionsites/fishers_house/init.lua:42
@@ -2850,7 +2859,7 @@ msgstr "fiske"
 #: addons/lutas_atlanteans.wad/productionsites/fishers_house/init.lua:67
 #: input:67 standard
 msgid "collecting seashells"
-msgstr "samla snäckskal"
+msgstr "samlar snäckskal"
 
 #: addons/lutas_atlanteans.wad/productionsites/fishers_house/init.lua:82
 #: input:82 standard
@@ -2860,9 +2869,9 @@ msgid ""
 "work area. Remember that you can increase the number of existing fish by "
 "building a fish breeder’s house."
 msgstr ""
-"Fiskaren som arbetar från detta fiskarhus kan inte hitta någon fisk i sitt "
-"arbetsområde. Kom ihåg att du kan öka antalet befintliga fiskar genom att "
-"bygga ett fiskodlingshus."
+"Fiskaren som arbetar i det här huset hittar ingen fisk i sitt arbetsområde. "
+"Du kan öka mängden fisk där det redan finns fisk genom att bygga ett hus för "
+"fiskodling."
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/lutas_atlanteans.wad/productionsites/foresters_house/init.lua:8
@@ -3267,9 +3276,9 @@ msgid ""
 "his work area. You should consider dismantling or destroying the building or "
 "building a forester’s house."
 msgstr ""
-"Skogshuggaren som arbetar vid detta skogshuggarhus kan inte hitta några träd "
-"i sitt arbetsområde. Du bör överväga att riva eller förstöra byggnaden eller "
-"bygga ett skogsvaktarhus."
+"Skogshuggaren som arbetar i det här huset hittar inga träd i sitt "
+"arbetsområde. Överväg att riva byggnaden eller bygga ett skogsvaktarhus i "
+"närheten."
 
 #. TRANSLATORS: This is the name of a starting condition
 #: addons/lutas_atlanteans.wad/scripting/starting_conditions/basic_outpost.lua:11
@@ -3372,8 +3381,9 @@ msgid ""
 "Start the game with just a warehouse and the bare minimum for bootstrapping "
 "an economy. Warning: the AI can’t successfully start from this."
 msgstr ""
-"Starta spelet med bara ett lager och det absolut nödvändigaste för att få "
-"igång ekonomin. Varning: AI:n kan inte lyckas starta från detta."
+"Starta spelet med bara ett lager och det allra nödvändigaste för att få "
+"igång ekonomin. Varning: AI:n kan inte starta framgångsrikt med dessa "
+"förutsättningar."
 
 #: addons/lutas_atlanteans.wad/scripting/starting_conditions/poor_hamlet.lua:49
 #: input:49 standard
@@ -3409,7 +3419,7 @@ msgstr ""
 #: addons/lutas_atlanteans.wad/scripting/starting_conditions/tidy_warehouses.lua:13
 #: input:13 standard
 msgid "Tidy Warehouses"
-msgstr "Rena lagerlokaler"
+msgstr "Ordnade lagerbyggnader"
 
 #. TRANSLATORS: This is the tooltip for the "Tidy Warehouses" starting condition
 #: addons/lutas_atlanteans.wad/scripting/starting_conditions/tidy_warehouses.lua:15
@@ -3419,14 +3429,14 @@ msgid ""
 "inventories. If there is more than 500 items in any of your warehouses, "
 "workers throw away one quarter of stock stored in such a warehouse."
 msgstr ""
-"Börja med ett enkelt högkvarter. Dina anställda gör regelbundet "
-"inventeringar. Om det finns mer än 500 artiklar i något av dina lager kastar "
-"de bort en fjärdedel av lagret i det lagret."
+"Börja med ett enkelt högkvarter. Då och då inventerar arbetarna lagren. Om "
+"något lager innehåller mer än 500 varor kastar de en fjärdedel av varorna i "
+"det lagret."
 
 #: addons/lutas_atlanteans.wad/scripting/starting_conditions/tidy_warehouses.lua:99
 #: input:99 standard
 msgid "Warehouse cleaned!"
-msgstr "Lagerbyggnad städad!"
+msgstr "Lagerbyggnaden har städats!"
 
 #: addons/lutas_atlanteans.wad/scripting/starting_conditions/tidy_warehouses.lua:176
 #: input:176 standard
@@ -3518,6 +3528,8 @@ msgctxt "lutas_atlanteans_building"
 msgid "upgrading soldier attack from level 3 to level 4"
 msgstr "uppgradering av soldatattack från nivå 3 till nivå 4"
 
+#. TRANSLATORS: Atlantean training site tooltip when it has no soldiers assigned
+#. TRANSLATORS: Atlantean training site tooltip when it has no soldier assigned
 #. TRANSLATORS: Atlantean training site tooltip when it has no soldiers assigned
 #. TRANSLATORS: Atlantean training site tooltip when it has no soldier assigned
 #. TRANSLATORS: Atlantean training site tooltip when it has no soldiers assigned
@@ -4278,6 +4290,8 @@ msgstr "Ingen soldat att träna!"
 #. TRANSLATORS: Atlantean training site tooltip when none of the present soldier match the current training program
 #. TRANSLATORS: Atlantean training site tooltip when none of the present soldiers match the current training program
 #. TRANSLATORS: Atlantean training site tooltip when none of the present soldier match the current training program
+#. TRANSLATORS: Atlantean training site tooltip when none of the present soldiers match the current training program
+#. TRANSLATORS: Atlantean training site tooltip when none of the present soldier match the current training program
 #: addons/lutas_atlanteans.wad/trainingsites/dungeon/init.lua:132
 #: addons/lutas_atlanteans.wad/trainingsites/labyrinth/init.lua:127
 #: addons/lutas_atlanteans.wad/trainingsites/temple/init.lua:109 input:109
@@ -4416,7 +4430,7 @@ msgstr "Antigua"
 #: input:62 standard
 msgctxt "shipname"
 msgid "Aquamarine"
-msgstr "Aquamarine"
+msgstr "Akvamarin"
 
 #. TRANSLATORS: This is an Atlantean ship name
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/ship/init.lua:64
@@ -4762,9 +4776,9 @@ msgid ""
 "every building. Besides the sawmill, the charcoal kiln, the toolsmithy and "
 "the smokery also need logs for their work."
 msgstr ""
-"Atlantierna använder också stockar som underlag för plankor, som används i "
-"nästan alla byggnader. Förutom sågverket behöver även kolugnen, "
-"verktygssmedjan och rökugnen stockar för sitt arbete."
+"Atlantierna använder också timmer för att tillverka plankor, som behövs i "
+"nästan alla byggnader. Förutom sågverket behöver kolugnen, verktygssmedjan "
+"och rökeriet timmer för sitt arbete."
 
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean ware: Planks, part 1
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:133
@@ -4826,8 +4840,8 @@ msgid ""
 "smoked in a smokery before being delivered to mines, training sites and "
 "scouts."
 msgstr ""
-"Fisk är en av atlanternas viktigaste livsmedelsresurser. Den måste rökas i "
-"en rökeri innan den levereras till gruvor, träningsanläggningar och spejare."
+"Fisk är en av atlanternas viktigaste födokällor. Den måste rökas i ett "
+"rökeri innan den levereras till gruvor, träningsplatser och spejare."
 
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean ware: Smoked Fish
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:176
@@ -4859,7 +4873,7 @@ msgid ""
 "Meat has to be smoked in a smokery before being delivered to mines and "
 "training sites (dungeon, labyrinth and temple)."
 msgstr ""
-"Köttet måste röks i en rökugn innan det levereras till gruvor och "
+"Köttet måste rökas i ett rökeri innan det levereras till gruvor och "
 "träningsplatser (fängelsehålor, labyrinter och tempel)."
 
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean ware: Smoked Meat
@@ -4871,9 +4885,9 @@ msgid ""
 "and training sites (labyrinth, dungeon and temple) where the miners and "
 "soldiers prepare a nutritious lunch for themselves."
 msgstr ""
-"Rökt kött tillverkas av kött i en rökeri. Det levereras till gruvorna och "
-"träningsplatserna (labyrint, fängelsehåla och tempel) där gruvarbetarna och "
-"soldaterna förbereder en näringsrik lunch åt sig själva."
+"Rökt kött tillverkas i ett rökeri. Det levereras till gruvorna och "
+"träningsplatserna (labyrint, fängelsehåla och tempel), där gruvarbetarna och "
+"soldaterna tillagar en näringsrik lunch åt sig själva."
 
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean ware: Water, part 1
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:206
@@ -4958,8 +4972,8 @@ msgid ""
 "These transparent quartz gems are used to build some exclusive buildings. "
 "They are produced in crystal mines."
 msgstr ""
-"Dessa genomskinliga kvartspärlor används för att bygga vissa exklusiva "
-"byggnader. De produceras i kristallgruvor."
+"Dessa genomskinliga kvartskristaller används för att bygga vissa exklusiva "
+"byggnader. De utvinns i kristallgruvor."
 
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean ware: Diamond
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:273
@@ -5009,7 +5023,7 @@ msgstr "Det smälts i ett smältverk för att utvinna järnet."
 #: input:309 standard
 msgctxt "ware"
 msgid "Iron is smelted out of iron ore."
-msgstr "Järn smälts ut ur järnmalm."
+msgstr "Järn smälts fram ur järnmalm."
 
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean ware: Iron, part 2
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:311
@@ -5432,7 +5446,7 @@ msgstr "Arbetar på skeppsvarvet och bygger nya skepp."
 #: input:670 standard
 msgctxt "lutas_atlanteans_worker"
 msgid "The fisher fishes delicious fish and collects seashels."
-msgstr "Fiskaren fiskar läckra fiskar och samlar snäckskal."
+msgstr "Fiskaren fångar fisk och samlar snäckskal."
 
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean worker: Fish Breeder
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:677
@@ -5590,6 +5604,8 @@ msgstr ""
 "Scouter som Scotty, scouten, som utforskar outforskade områden på ett "
 "scoutigt sätt."
 
+#. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Ashes
+#. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Destroyed Building
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Ashes
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Destroyed Building
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Ashes
@@ -6348,6 +6364,8 @@ msgstr "Resterna av en förstörd byggnad."
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Seashell 2
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Seashell 1
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Seashell 2
+#. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Seashell 1
+#. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Seashell 2
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:832
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:839
 #: input:832 input:839 standard
@@ -6356,10 +6374,12 @@ msgid ""
 "around temple when priestess prays to the God Lutas before improving "
 "soldiers health."
 msgstr ""
-"Fiskare kan samla denna typ av snäckor för att äta. De dyker upp på "
-"stränderna runt templet när prästinnorna ber till guden Lutas innan de "
+"Fiskare kan samla den här sortens snäckor som föda. De dyker upp på "
+"stränderna runt templet när prästinnan ber till guden Lutas innan hon "
 "förbättrar soldaternas hälsa."
 
+#. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Blackroot Field
+#. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Corn Field
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Blackroot Field
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Corn Field
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Blackroot Field
@@ -6742,6 +6762,8 @@ msgstr ""
 msgid "This field has just been planted."
 msgstr "Denna åker har just blivit sådd."
 
+#. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Blackroot Field
+#. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Corn Field
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Blackroot Field
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Corn Field
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Blackroot Field
@@ -7502,12 +7524,16 @@ msgstr "Detta område växer."
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Corn Field
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Blackroot Field
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Corn Field
+#. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Blackroot Field
+#. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Corn Field
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:867
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:902
 #: input:867 input:902 standard
 msgid "This field is ready for harvesting."
 msgstr "Det här fältet är klart för skörd."
 
+#. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Blackroot Field
+#. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Corn Field
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Blackroot Field
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Corn Field
 #. TRANSLATORS: Helptext for a Lutas’ Atlantean immovable: Blackroot Field
@@ -8558,6 +8584,9 @@ msgstr "Resterna av ett gammalt träd."
 #. TRANSLATORS: Helptext for an Amazon immovable usable by Atlanteans: Balsa Tree
 #. TRANSLATORS: Helptext for an Amazon immovable usable by Atlanteans: Ironwood Tree
 #. TRANSLATORS: Helptext for an Amazon immovable usable by Atlanteans: Rubber Tree
+#. TRANSLATORS: Helptext for an Amazon immovable usable by Atlanteans: Balsa Tree
+#. TRANSLATORS: Helptext for an Amazon immovable usable by Atlanteans: Ironwood Tree
+#. TRANSLATORS: Helptext for an Amazon immovable usable by Atlanteans: Rubber Tree
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1040
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1047
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1054
@@ -8600,7 +8629,7 @@ msgid ""
 "We founded this new colony, now go with Lutas and do the best you can do for "
 "your tribe."
 msgstr ""
-"Vi har grundat denna nya koloni, gå nu med Lutas och gör ditt bästa för din "
+"Vi har grundat denna nya koloni. Gå nu med Lutas och gör ditt bästa för din "
 "stam."
 
 #. TRANSLATORS: Note lore_autor for a Lutas’ Atlantean production site: Headquarters
@@ -8608,7 +8637,7 @@ msgstr ""
 #: input:1135 standard
 msgctxt "lutas_atlanteans_building"
 msgid "Priestess of Lutas inaugurating you as leader of the Atleantean tribe"
-msgstr "Prästinnan av Lutas inviger dig som ledare för Atleantean-stammen"
+msgstr "Lutas prästinna inviger dig som ledare för den atlantiska stammen."
 
 #. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean warehouse: Warehouse
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1142
@@ -8640,7 +8669,7 @@ msgstr ""
 #: input:1148 standard
 msgctxt "lutas_atlanteans_building"
 msgid "Head of the warehouse"
-msgstr "Chef för lagerbyggnad"
+msgstr "Lagerföreståndare"
 
 #. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean warehouse: Port
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1155
@@ -8726,8 +8755,8 @@ msgid ""
 "This building can produce one granite between %1$s and %2$s, depending on "
 "how far the stonecutter has to walk."
 msgstr ""
-"Denna byggnad kan producera mellan %1$s och %2$s granit, beroende på hur "
-"långt stenhuggaren måste gå."
+"Byggnaden kan producera ett granitblock på mellan %1$s och %2$s, beroende på "
+"hur långt stenhuggaren måste gå."
 
 #. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean production site: Woodcutter's House
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1188
@@ -8744,8 +8773,8 @@ msgid ""
 "The woodcutter’s house needs trees to fell within the work area. The "
 "woodcutter in this house is %1$s faster than a normal Atlantean woodcutter."
 msgstr ""
-"Skogshuggarnas hus behöver träd att fälla inom arbetsområdet. Skogshuggarna "
-"i detta hus är %1$s snabbare än vanliga atlantiska skogshuggare."
+"Skogshuggarens hus behöver träd att fälla inom arbetsområdet. Skogshuggaren "
+"i det här huset arbetar %1$s snabbare än en vanlig atlantisk skogshuggare."
 
 #. TRANSLATORS: Note lore for a Lutas’ Atlantean production site: Woodcutter's House
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1192
@@ -8957,7 +8986,7 @@ msgstr ""
 #: input:1280 standard
 msgctxt "lutas_atlanteans_building"
 msgid "Hunter answering a fisher"
-msgstr "Jägare svarar en fiskare"
+msgstr "Jägaren svarar en fiskare"
 
 #. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Hunter's House, part 1
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1283
@@ -8982,7 +9011,7 @@ msgstr "Drar upp vatten ur djupet."
 #: input:1295 standard
 msgctxt "lutas_atlanteans_building"
 msgid "I hope you have checked this spot with a geologist."
-msgstr "Jag hoppas att du har kontrollerat denna plats med en geolog."
+msgstr "Jag hoppas att du har låtit en geolog undersöka platsen."
 
 #. TRANSLATORS: Lore helptext for a Lutas’ Atlantean production site: Well
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1297
@@ -9044,7 +9073,7 @@ msgstr ""
 #: input:1318 standard
 msgctxt "lutas_atlanteans_building"
 msgid "Painted on a gold spinning mill without supplies"
-msgstr "Målad på en guldspinneri utan förnödenheter"
+msgstr "Målad på ett guldspinneri utan förnödenheter"
 
 #. TRANSLATORS: Special helptext for a Lutas’ Atlantean production site: Scout's House without road connection
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1325
@@ -9108,7 +9137,7 @@ msgstr "Sågar stockar för att producera plankor."
 #: input:1350 standard
 msgctxt "lutas_atlanteans_building"
 msgid "Will need at least four woodcutters for a constant supply of planks."
-msgstr "Behöver minst fyra skogshuggare för en konstant tillgång på plankor."
+msgstr "Behöver minst fyra skogshuggare för en jämn tillgång på plankor."
 
 #. TRANSLATORS: Lore helptext for a Lutas’ Atlantean production site:  Sawmill
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1352
@@ -9126,7 +9155,7 @@ msgstr ""
 #: input:1354 standard
 msgctxt "lutas_atlanteans_building"
 msgid "Askadus, Inventor of the vertical axis windmill"
-msgstr "Askadus, uppfinnaren av vindkraftverket med vertikal axel"
+msgstr "Askadus, uppfinnaren av väderkvarnen med vertikal axel"
 
 #. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Sawmill
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1356
@@ -9163,7 +9192,7 @@ msgstr ""
 #: input:1367 standard
 msgctxt "lutas_atlanteans_building"
 msgid "A Smoker answering a passer-by"
-msgstr "En rökare svarar en förbipasserande"
+msgstr "En rökeriarbetare svarar en förbipasserande"
 
 #. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Smokery
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1369
@@ -9176,11 +9205,10 @@ msgid ""
 "production of one smoked fish takes %3$s and one smoked meat takes %4$s on "
 "average."
 msgstr ""
-"Om denna byggnad är fullt försörjd och ekonomin behöver alla typer av rökt "
-"mat, tar det i genomsnitt %1$s att producera en rökt fisk och %2$s att "
-"producera ett rökt kött. Om ekonomin bara behöver en typ av mat, tar det i "
-"genomsnitt %3$s att producera en rökt fisk och %4$s att producera ett rökt "
-"kött."
+"Om byggnaden är fullt försörjd och ekonomin behöver alla sorters rökt mat "
+"tar det i genomsnitt %1$s att röka en fisk och %2$s att röka en portion "
+"kött. Om ekonomin bara behöver en sort tar det i genomsnitt %3$s respektive "
+"%4$s."
 
 #. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean production site: Mill
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1377
@@ -9211,15 +9239,15 @@ msgid ""
 "We invented this vertical axis design first, the sawmill just copied our "
 "ideas but never acknowledged our claim."
 msgstr ""
-"Vi uppfann denna vertikala axeldesign först, sågverket kopierade bara våra "
-"idéer men erkände aldrig vårt anspråk."
+"Vi uppfann först konstruktionen med vertikal axel. Sågverket kopierade bara "
+"våra idéer utan att ge oss erkännande."
 
 #. TRANSLATORS: Lore author helptext for a Lutas’ Atlantean production site: Mill
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1383
 #: input:1383 standard
 msgctxt "lutas_atlanteans_building"
 msgid "Miller arguing with a sawyer"
-msgstr "Miller grälar med en sågare"
+msgstr "Mjölnaren grälar med sågaren"
 
 #. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Mill
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1385
@@ -9352,7 +9380,7 @@ msgstr ""
 #: input:1428 standard
 msgctxt "lutas_atlanteans_building"
 msgid "A member of the smelters’ guild"
-msgstr "Medlem i smältverkets skrå"
+msgstr "Medlem i smältarnas skrå"
 
 #. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Smelting Works
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1430
@@ -9388,7 +9416,7 @@ msgstr "Folkets makt arbetar för allas bästa"
 #: input:1441 standard
 msgctxt "lutas_atlanteans_building"
 msgid "Faded sign found on top of this building"
-msgstr "Blek skylt hittad på taket av denna byggnad"
+msgstr "Blekt skylt som hittats på byggnadens tak"
 
 #. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Toolsmithy
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1443
@@ -9424,6 +9452,8 @@ msgid ""
 msgstr ""
 "Hör du det där metalliska ljudet? Vapensmeden har just smitt en treudd!"
 
+#. TRANSLATORS: Lore author helptext for a Lutas’ Atlantean production site: Weapon Smithy
+#. TRANSLATORS: Lore author helptext for a Lutas’ Atlantean production site: Armor Smithy
 #. TRANSLATORS: Lore author helptext for a Lutas’ Atlantean production site: Weapon Smithy
 #. TRANSLATORS: Lore author helptext for a Lutas’ Atlantean production site: Armor Smithy
 #. TRANSLATORS: Lore author helptext for a Lutas’ Atlantean production site: Weapon Smithy
@@ -9911,8 +9941,7 @@ msgstr ""
 msgctxt "lutas_atlanteans_building"
 msgid "I walk all day just back and forth. I need? I need … I need a horse!"
 msgstr ""
-"Jag går fram och tillbaka hela dagen. Jag behöver? Jag behöver ... Jag "
-"behöver en häst!"
+"Jag går fram och tillbaka hela dagen. Vad behöver jag? Jag behöver … en häst!"
 
 #. TRANSLATORS: Lore author helptext for a Lutas’ Atlantean production site: Horse Farm
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1498
@@ -9934,7 +9963,7 @@ msgstr "Sår och skördar majs."
 msgctxt "lutas_atlanteans_building"
 msgid "I use my feet, I use my arm, I’m caring for this farm!"
 msgstr ""
-"Jag använder mina fötter, jag använder mina armar, jag tar hand om den här "
+"Jag använder mina fötter, jag använder min arm, jag tar hand om den här "
 "gården!"
 
 #. TRANSLATORS: Lore author helptext for a Lutas’ Atlantean production site: Farm
@@ -9974,7 +10003,7 @@ msgstr ""
 #: input:1523 standard
 msgctxt "lutas_atlanteans_building"
 msgid "Blackroot farmer asked by a foreigner"
-msgstr "Blackroot-bonde tillfrågad av en utlänning"
+msgstr "En utlänning frågar en svartrotsodlare"
 
 #. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Blackroot Farm
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1525
@@ -10026,7 +10055,7 @@ msgid ""
 "Weaves spidercloth for buildings and ships’ sails, and tabards to equip and "
 "train the soldiers."
 msgstr ""
-"Vävs spindeltyg för byggnader och segel till skepp, samt tabarder för att "
+"Väver spindeltyg till byggnader och skeppssegel samt tabarder för att "
 "utrusta och träna soldaterna."
 
 #. TRANSLATORS: Lore helptext for a Lutas’ Atlantean production site: Weaving Mill
@@ -10438,6 +10467,8 @@ msgstr ""
 #. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean production site: Iron Mine
 #. TRANSLATORS: Purpose helptext for an Atlantean production site: Low Iron Mine
 #. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean production site: Iron Mine
+#. TRANSLATORS: Purpose helptext for an Atlantean production site: Low Iron Mine
+#. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean production site: Iron Mine
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1562
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1650
 #: input:1562 input:1650 standard
@@ -10445,6 +10476,8 @@ msgctxt "building"
 msgid "Digs iron ore out of the ground in mountain terrain."
 msgstr "Gräver järnmalm ur marken i bergig terräng."
 
+#. TRANSLATORS: Lore helptext for an Atlantean production site: Low Iron Mine
+#. TRANSLATORS: Lore helptext for an Atlantean production site: Low Coal Mine
 #. TRANSLATORS: Lore helptext for an Atlantean production site: Low Iron Mine
 #. TRANSLATORS: Lore helptext for an Atlantean production site: Low Coal Mine
 #. TRANSLATORS: Lore helptext for an Atlantean production site: Low Iron Mine
@@ -11585,6 +11618,10 @@ msgstr ""
 #. TRANSLATORS: Lore author helptext for an Atlantean production site:  Low Coal Mine
 #. TRANSLATORS: Lore author helptext for a Lutas’ Atlantean production site:  Coal Mine
 #. TRANSLATORS: Lore author helptext for a Lutas’ Atlantean production site:  Iron Mine
+#. TRANSLATORS: Lore author helptext for an Atlantean production site:  Low Iron Mine
+#. TRANSLATORS: Lore author helptext for an Atlantean production site:  Low Coal Mine
+#. TRANSLATORS: Lore author helptext for a Lutas’ Atlantean production site:  Coal Mine
+#. TRANSLATORS: Lore author helptext for a Lutas’ Atlantean production site:  Iron Mine
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1569
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1585
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1641
@@ -11594,6 +11631,8 @@ msgctxt "lutas_atlanteans_building"
 msgid "Song from the miners’ guild"
 msgstr "Sång från gruvarbetarnas skrå"
 
+#. TRANSLATORS: Performance helptext for an Atlantean production site: Low Iron Mine
+#. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Iron Mine
 #. TRANSLATORS: Performance helptext for an Atlantean production site: Low Iron Mine
 #. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Iron Mine
 #. TRANSLATORS: Performance helptext for an Atlantean production site: Low Iron Mine
@@ -12358,6 +12397,8 @@ msgstr ""
 #. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean production site: Coal Mine
 #. TRANSLATORS: Purpose helptext for an Atlantean production site: Low Coal Mine
 #. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean production site: Coal Mine
+#. TRANSLATORS: Purpose helptext for an Atlantean production site: Low Coal Mine
+#. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean production site: Coal Mine
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1578
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1634
 #: input:1578 input:1634 standard
@@ -12365,6 +12406,8 @@ msgctxt "building"
 msgid "Digs coal out of the ground in mountain terrain."
 msgstr "Gräver kol ur marken i bergig terräng."
 
+#. TRANSLATORS: Performance helptext for an Atlantean production site: Low Coal Mine
+#. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Coal Mine
 #. TRANSLATORS: Performance helptext for an Atlantean production site: Low Coal Mine
 #. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Coal Mine
 #. TRANSLATORS: Performance helptext for an Atlantean production site: Low Coal Mine
@@ -12752,6 +12795,8 @@ msgstr ""
 "Om livsmedelsförsörjningen är stabil kan denna gruva producera kol i %s i "
 "genomsnitt."
 
+#. TRANSLATORS: Purpose helptext for an Atlantean production site: Low Crystal Mine
+#. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean production site: Crystal Mine
 #. TRANSLATORS: Purpose helptext for an Atlantean production site: Low Crystal Mine
 #. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean production site: Crystal Mine
 #. TRANSLATORS: Purpose helptext for an Atlantean production site: Low Crystal Mine
@@ -13534,6 +13579,8 @@ msgstr ""
 #. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Crystal Mine
 #. TRANSLATORS: Performance helptext for an Atlantean production site: Low Crystal Mine
 #. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Crystal Mine
+#. TRANSLATORS: Performance helptext for an Atlantean production site: Low Crystal Mine
+#. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Crystal Mine
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1600
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1627
 #: input:1600 input:1627 standard
@@ -13545,11 +13592,13 @@ msgid ""
 "economy, production of one granite takes %4$s, one quartz takes %5$s and one "
 "diamond takes %6$s on average."
 msgstr ""
-"Om denna byggnad är fullt försörjd och alla mineraler behövs av ekonomin, "
-"tar produktionen av en granit %1$s, en kvarts %2$s och en diamant %3$s i "
-"genomsnitt. Om endast en typ av mineral behövs av ekonomin, tar produktionen "
-"av en granit %4$s, en kvarts %5$s och en diamant %6$s i genomsnitt."
+"Om byggnaden är fullt försörjd och ekonomin behöver alla mineraler tar det i "
+"genomsnitt %1$s att producera ett granitblock, %2$s att producera en kvarts "
+"och %3$s att producera en diamant. Om ekonomin bara behöver en sorts mineral "
+"tar det i genomsnitt %4$s, %5$s respektive %6$s."
 
+#. TRANSLATORS: Purpose helptext for an Atlantean production site: Low Gold Mine
+#. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean production site: Gold Mine
 #. TRANSLATORS: Purpose helptext for an Atlantean production site: Low Gold Mine
 #. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean production site: Gold Mine
 #. TRANSLATORS: Purpose helptext for an Atlantean production site: Low Gold Mine
@@ -14329,6 +14378,8 @@ msgstr "En prästinna skäms över att inte ha gyllene tabarder till soldaterna"
 #. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Gold Mine
 #. TRANSLATORS: Performance helptext for an Atlantean production site: Low Gold Mine
 #. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Gold Mine
+#. TRANSLATORS: Performance helptext for an Atlantean production site: Low Gold Mine
+#. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Gold Mine
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1613
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1675
 #: input:1613 input:1675 standard
@@ -14350,9 +14401,9 @@ msgid ""
 "Thus, every major building will need them so the inhabitants may worship "
 "Lutas to give them joy."
 msgstr ""
-"Endast de rena, vita stenarna Diamant och Kvarts kommer att upplysa vårt "
-"folk. Därför kommer alla större byggnader att behöva dem så att invånarna "
-"kan dyrka Lutas för att ge dem glädje."
+"Bara de rena, vita stenarna diamant och kvarts ska upplysa vårt folk. Därför "
+"behöver alla större byggnader dem, så att invånarna kan dyrka Lutas och "
+"glädja sig."
 
 #. TRANSLATORS: Lore author helptext for a Lutas’ Atlantean production site: Crystal Mine
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1625
@@ -14361,6 +14412,8 @@ msgctxt "lutas_atlanteans_building"
 msgid "First part of the Atlantean almanach on architecture"
 msgstr "Första delen av den atlantiska almanackan om arkitektur"
 
+#. TRANSLATORS: Lore helptext for a Lutas’ Atlantean production site: Coal Mine
+#. TRANSLATORS: Lore helptext for a Lutas’ Atlantean production site: Iron Mine
 #. TRANSLATORS: Lore helptext for a Lutas’ Atlantean production site: Coal Mine
 #. TRANSLATORS: Lore helptext for a Lutas’ Atlantean production site: Iron Mine
 #. TRANSLATORS: Lore helptext for a Lutas’ Atlantean production site: Coal Mine
@@ -15373,6 +15426,9 @@ msgstr ""
 #. TRANSLATORS: Performance helptext for a Lutas’ Atlantean training site: Dungeon, part 2
 #. TRANSLATORS: Performance helptext for a Lutas’ Atlantean training site: Labyrinth, part 2
 #. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Temple, part 3
+#. TRANSLATORS: Performance helptext for a Lutas’ Atlantean training site: Dungeon, part 2
+#. TRANSLATORS: Performance helptext for a Lutas’ Atlantean training site: Labyrinth, part 2
+#. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Temple, part 3
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1697
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1719
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1740
@@ -15380,7 +15436,7 @@ msgstr ""
 #, lua-format
 msgctxt "lutas_atlanteans_building"
 msgid "Complete training of one soldier takes %s on average."
-msgstr "En soldats fullständiga utbildning tar i genomsnitt %s."
+msgstr "Det tar i genomsnitt %s att utbilda en soldat fullständigt."
 
 #. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean training site: Labyrinth, part 1
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1706
@@ -15459,7 +15515,7 @@ msgstr ""
 #: input:1733 standard
 msgctxt "lutas_atlanteans_building"
 msgid "An Atlantean spell, which is to be repeated ten times in quick pace"
-msgstr "En atlantisk besvärjelse, som ska upprepas tio gånger i snabb takt"
+msgstr "En atlantisk besvärjelse som ska upprepas tio gånger i snabb takt"
 
 #. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Temple, part 1
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1736
@@ -15474,6 +15530,12 @@ msgstr ""
 "%2$s för att träna en soldat en nivå i hälsa, beroende på hur långt "
 "prästinnan måste gå."
 
+#. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean military site: Guard
+#. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean military site: Big Guardhall
+#. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean military site: Low Tower
+#. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean military site: Round Tower
+#. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean military site: Cone Shaped Tower
+#. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean military site: Diamond Castle
 #. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean military site: Guard
 #. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean military site: Big Guardhall
 #. TRANSLATORS: Purpose helptext for a Lutas’ Atlantean military site: Low Tower
@@ -17741,6 +17803,12 @@ msgstr "Garrisons soldater för att utvidga ditt territorium."
 #. TRANSLATORS: Note helptext for a Lutas’ Atlantean military site: Round Tower
 #. TRANSLATORS: Note helptext for a Lutas’ Atlantean military site: Cone Shaped Tower
 #. TRANSLATORS: Note helptext for a Lutas’ Atlantean military site: Diamond Castle
+#. TRANSLATORS: Note helptext for a Lutas’ Atlantean military site: Guard
+#. TRANSLATORS: Note helptext for a Lutas’ Atlantean military site: Big Guardhall
+#. TRANSLATORS: Note helptext for a Lutas’ Atlantean military site: Low Tower
+#. TRANSLATORS: Note helptext for a Lutas’ Atlantean military site: Round Tower
+#. TRANSLATORS: Note helptext for a Lutas’ Atlantean military site: Cone Shaped Tower
+#. TRANSLATORS: Note helptext for a Lutas’ Atlantean military site: Diamond Castle
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1752
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1766
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1779
@@ -17788,7 +17856,7 @@ msgstr "I denna sal prisar vi kampen, för Guds ära dag och natt."
 #: input:1770 standard
 msgctxt "lutas_atlanteans_building"
 msgid "Scribbling on the wall of a big guardhall"
-msgstr "Kladd på väggen i en stor vaktstuga"
+msgstr "Klotter på väggen i en stor vakthall"
 
 #. TRANSLATORS: Lore helptext for a Lutas’ Atlantean production site: Low Tower
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1781
@@ -18254,6 +18322,8 @@ msgstr ""
 #. TRANSLATORS: Note helptext for a Lutas’ Atlantean production site: Shipyard, part 2
 #. TRANSLATORS: Note helptext for a Lutas’ Atlantean production site: Ferry Yard, part 2
 #. TRANSLATORS: Note helptext for a Lutas’ Atlantean production site: Shipyard, part 2
+#. TRANSLATORS: Note helptext for a Lutas’ Atlantean production site: Ferry Yard, part 2
+#. TRANSLATORS: Note helptext for a Lutas’ Atlantean production site: Shipyard, part 2
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1842
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1868
 #: input:1842 input:1868 standard
@@ -18277,7 +18347,7 @@ msgstr ""
 #: input:1850 standard
 msgctxt "lutas_atlanteans_building"
 msgid "Traditional song of the ferrymen"
-msgstr "Traditionell sång av färjkarlarna"
+msgstr "Traditionell sång från färjkarlarna"
 
 #. TRANSLATORS: Performance helptext for a Lutas’ Atlantean production site: Ferry Yard, part 1
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1853
@@ -18316,8 +18386,8 @@ msgid ""
 "‘Soon may the wellerman come,<br>to bring us bread and smoked fish.<br>We "
 "set sail for a faraway shore<br>we praise Lutas the best we wish.’"
 msgstr ""
-"Snart kommer brödbäraren<br>och ge oss bröd och rökt fisk.<br>Vi sätter "
-"segel mot en avlägsen kust<br>och prisar Lutas så gott vi kan.\""
+"Snart kommer brödbäraren<br>med bröd och rökt fisk till oss.<br>Vi sätter "
+"segel mot en avlägsen kust<br>och prisar Lutas så gott vi kan."
 
 #. TRANSLATORS: Lore author helptext for a Lutas’ Atlantean production site: Shipyard -- not directly stolen from the wellerman song
 #: addons/lutas_atlanteans.wad/tribes/lutas_atlanteans_tribe/units.lua:1876
@@ -19020,7 +19090,7 @@ msgstr "Bäcker"
 #: input:8 standard
 msgctxt "lutas_atlanteans_worker"
 msgid "Blackroot Farmer"
-msgstr "Svartrotbonde"
+msgstr "Svartrotsodlare"
 
 #. TRANSLATORS: This is a worker name used in lists of workers
 #: addons/lutas_atlanteans.wad/tribes/workers/builder/init.lua:8 input:8
@@ -19136,7 +19206,7 @@ msgstr "Rekrytera"
 #: standard
 msgctxt "lutas_atlanteans_worker"
 msgid "Sawyer"
-msgstr "Sawyer"
+msgstr "Sågare"
 
 #. TRANSLATORS: This is a worker name used in lists of workers
 #: addons/lutas_atlanteans.wad/tribes/workers/scout/init.lua:8 input:8 standard
@@ -19163,7 +19233,7 @@ msgstr "Smältverk"
 #: standard
 msgctxt "lutas_atlanteans_worker"
 msgid "Smoker"
-msgstr "Rökare"
+msgstr "Rökeriarbetare"
 
 #. TRANSLATORS: This is a worker name used in lists of workers
 #: addons/lutas_atlanteans.wad/tribes/workers/soldier/init.lua:107 input:107

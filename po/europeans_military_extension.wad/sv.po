@@ -5,16 +5,16 @@
 #
 # Translators:
 # D M <kamera001dm@gmail.com>, 2025
-# Daniel Nylander <po@danielnylander.se>, 2025
+# Daniel Nylander <po@danielnylander.se>, 2026
 #
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \"https://www.widelands.org/wiki/ReportingBugs/\"\n"
-"POT-Creation-Date: 2026-12-21 03:23+0100\n"
+"POT-Creation-Date: 2026-12-22 03:24+0100\n"
 "PO-Revision-Date: 2024-12-15 09:30+0000\n"
-"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2025\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/widelands/teams/35159/"
 "sv/)\n"
 "Language: sv\n"
@@ -112,7 +112,7 @@ msgstr "Blandad metalllegering"
 #: standard
 msgctxt "ware"
 msgid "Ore"
-msgstr "Tacka"
+msgstr "Malm"
 
 #. TRANSLATORS: This is a ware name used in lists of wares
 #: addons/europeans_military_extension.wad/2_wares/scrap_metal/init.lua:8
@@ -126,7 +126,7 @@ msgstr "Skrot"
 #: input:8 standard
 msgctxt "ware"
 msgid "Advanced Shield"
-msgstr "Avancerat sköld"
+msgstr "Avancerad sköld"
 
 #. TRANSLATORS: This is a ware name used in lists of wares
 #: addons/europeans_military_extension.wad/2_wares/shield_steel/init.lua:8
@@ -208,7 +208,7 @@ msgstr "arbeta"
 #: input:83 input:102 standard
 msgctxt "europeans_building"
 msgid "processing blackwood to create tools and weapons"
-msgstr "bearbetning av blackwood för att tillverka verktyg och vapen"
+msgstr "bearbetar svartved för att tillverka verktyg och vapen"
 
 #. TRANSLATORS: Completed/Skipped/Did not start making a wooden armor because ...
 #: addons/europeans_military_extension.wad/5_productionsites/manufactory_advanced/init.lua:93
@@ -266,7 +266,7 @@ msgstr "bearbeta grundläggande rustning för att skapa avancerad rustning"
 #: input:94 input:101 input:175 input:185 standard
 msgctxt "europeans_building"
 msgid "tailoring processed armor"
-msgstr "skräddarsydd bearbetad rustning"
+msgstr "skräddarsyr bearbetad rustning"
 
 #. TRANSLATORS: Completed/Skipped/Did not start tailoring a suit of chain armor because ...
 #: addons/europeans_military_extension.wad/5_productionsites/manufactory_advanced/init.lua:189
@@ -274,7 +274,7 @@ msgstr "skräddarsydd bearbetad rustning"
 #: input:108 input:189 standard
 msgctxt "europeans_building"
 msgid "tailoring a suit of chain armor"
-msgstr "skräddarsy en kedjepansar"
+msgstr "skräddarsyr ett kedjepansar"
 
 #. TRANSLATORS: Completed/Skipped/Did not start tailoring a suit of advanced armor because ...
 #: addons/europeans_military_extension.wad/5_productionsites/manufactory_advanced/init.lua:203
@@ -282,7 +282,7 @@ msgstr "skräddarsy en kedjepansar"
 #: input:122 input:203 standard
 msgctxt "europeans_building"
 msgid "tailoring a suit of advanced armor"
-msgstr "skräddarsy en avancerad rustning"
+msgstr "skräddarsyr en avancerad rustning"
 
 #. TRANSLATORS: Completed/Skipped/Did not start making study boots because ...
 #: addons/europeans_military_extension.wad/5_productionsites/manufactory_advanced/init.lua:217
@@ -292,7 +292,7 @@ msgstr "skräddarsy en avancerad rustning"
 #: input:86 input:105 input:197 input:217 standard
 msgctxt "europeans_building"
 msgid "making study boots"
-msgstr "tillverkning av studieboots"
+msgstr "tillverkar stabila stövlar"
 
 #. TRANSLATORS: Completed/Skipped/Did not start making swift boots because ...
 #: addons/europeans_military_extension.wad/5_productionsites/manufactory_advanced/init.lua:236
@@ -308,7 +308,7 @@ msgstr "tillverka snabba stövlar"
 #: input:126 input:255 standard
 msgctxt "europeans_building"
 msgid "making advanced boots"
-msgstr "tillverkning av avancerade stövlar"
+msgstr "tillverkar avancerade stövlar"
 
 #. TRANSLATORS: Completed/Skipped/Did not start processing metal_alloy for input wares because ...
 #: addons/europeans_military_extension.wad/5_productionsites/manufactory_advanced/init.lua:274
@@ -382,14 +382,14 @@ msgstr "Grundläggande stor fabrik"
 #: input:9 standard
 msgctxt "europeans_building"
 msgid "Advanced Shoemakers House"
-msgstr "Avancerade skomakares hus"
+msgstr "Avancerat skomakarhus"
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/europeans_military_extension.wad/5_productionsites/shoemakers_house_basic/init.lua:9
 #: input:9 standard
 msgctxt "europeans_building"
 msgid "Basic Shoemakers House"
-msgstr "Grundläggande skomakarehus"
+msgstr "Grundläggande skomakarhus"
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/europeans_military_extension.wad/5_productionsites/smelting_works_advanced/init.lua:9
@@ -439,14 +439,14 @@ msgstr "Grundläggande vapensmide"
 #: input:9 standard
 msgctxt "europeans_building"
 msgid "Advanced Tailors House"
-msgstr "Avancerade skräddare"
+msgstr "Avancerat skräddarhus"
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/europeans_military_extension.wad/5_productionsites/tailors_house_basic/init.lua:9
 #: input:9 standard
 msgctxt "europeans_building"
 msgid "Basic Tailors House"
-msgstr "Grundläggande skräddare Hus"
+msgstr "Grundläggande skräddarhus"
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/europeans_military_extension.wad/6_tradingsites/store_big/init.lua:9
@@ -779,7 +779,7 @@ msgstr "Din avancerade barriär är under attack."
 #: input:53 standard
 msgctxt "europeans_building"
 msgid "The enemy defeated your soldiers at the advanced barrier."
-msgstr "Fienden besegrade dina soldater vid den främre barriären."
+msgstr "Fienden besegrade dina soldater vid den avancerade barriären."
 
 #. TRANSLATORS: Message sent by an Empire military site
 #: addons/europeans_military_extension.wad/9_militarysites/barrier_level_2/init.lua:55
@@ -1029,35 +1029,35 @@ msgstr "Dina soldater har ockuperat ditt mellantorn."
 #: input:72 standard
 msgctxt "europeans_building"
 msgid "Your medium tower discovered an aggressor."
-msgstr "Din medeltorn har upptäckt en angripare."
+msgstr "Ditt mellantorn har upptäckt en angripare."
 
 #. TRANSLATORS: Message sent by an Europeans military site
 #: addons/europeans_military_extension.wad/9_militarysites/tower_basic/init.lua:74
 #: input:74 standard
 msgctxt "europeans_building"
 msgid "Your medium tower is under attack."
-msgstr "Din medeltorn är under attack."
+msgstr "Ditt mellantorn är under attack."
 
 #. TRANSLATORS: Message sent by an Europeans military site
 #: addons/europeans_military_extension.wad/9_militarysites/tower_basic/init.lua:76
 #: input:76 standard
 msgctxt "europeans_building"
 msgid "The enemy defeated your soldiers at the medium tower."
-msgstr "Fienden besegrade dina soldater vid det mellersta tornet."
+msgstr "Fienden besegrade dina soldater vid mellantornet."
 
 #. TRANSLATORS: Message sent by an Europeans military site
 #: addons/europeans_military_extension.wad/9_militarysites/tower_basic/init.lua:78
 #: input:78 standard
 msgctxt "europeans_building"
 msgid "Your soldiers defeated the enemy at the medium tower."
-msgstr "Dina soldater besegrade fienden vid det mellersta tornet."
+msgstr "Dina soldater besegrade fienden vid mellantornet."
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/europeans_military_extension.wad/9_militarysites/tower_level_1/init.lua:9
 #: input:9 standard
 msgctxt "europeans_building"
 msgid "Advanced Tower"
-msgstr "Avancerad torn"
+msgstr "Avancerat torn"
 
 #. TRANSLATORS: Message sent by an Europeans military site
 #: addons/europeans_military_extension.wad/9_militarysites/tower_level_1/init.lua:53
@@ -1071,14 +1071,14 @@ msgstr "Dina soldater har ockuperat ditt avancerade torn."
 #: input:55 standard
 msgctxt "europeans_building"
 msgid "Your advanced tower discovered an aggressor."
-msgstr "Din avancerade torn upptäckte en angripare."
+msgstr "Ditt avancerade torn upptäckte en angripare."
 
 #. TRANSLATORS: Message sent by an Europeans military site
 #: addons/europeans_military_extension.wad/9_militarysites/tower_level_1/init.lua:57
 #: input:57 standard
 msgctxt "europeans_building"
 msgid "Your advanced tower is under attack."
-msgstr "Din avancerade torn är under attack."
+msgstr "Ditt avancerade torn är under attack."
 
 #. TRANSLATORS: Message sent by an Europeans military site
 #: addons/europeans_military_extension.wad/9_militarysites/tower_level_1/init.lua:59
@@ -1096,7 +1096,7 @@ msgstr "Dina soldater besegrade fienden vid det avancerade tornet."
 
 #: addons/europeans_military_extension.wad/addon:2 input:7 standard
 msgid "Europeans Tribe (Military Extension)"
-msgstr "Europeiska stammen (militär förlängning)"
+msgstr "Den europeiska stammen (militärt tillägg)"
 
 #: addons/europeans_military_extension.wad/addon:3 input:6 standard
 msgid ""
@@ -1117,7 +1117,7 @@ msgstr "Mark McWire"
 #: addons/europeans_military_extension.wad/tribes/initialization/init.lua:12
 #: input:12 standard
 msgid "Europeans (Military Extension)"
-msgstr "Européer (militär förlängning)"
+msgstr "Européer (militärt tillägg)"
 
 #: addons/europeans_military_extension.wad/tribes/initialization/init.lua:13
 #: input:13 standard
@@ -1476,7 +1476,7 @@ msgid ""
 "combination with wooden spear, it is the equipment to fit out young soldiers."
 msgstr ""
 "Grundläggande rustning för europeiska soldater. Den tillverkas i den stora "
-"fabriken. I kombination med träspruta är det utrustningen som passar unga "
+"fabriken. Tillsammans med ett träspjut utgör den utrustningen för unga "
 "soldater."
 
 #. TRANSLATORS: Helptext for an Europeans ware: Processed Armor
@@ -1487,8 +1487,8 @@ msgid ""
 "Basic armor for European soldiers. It is produced in the weaving mill. In "
 "combination with wooden spear, it is the equipment to fit out young soldiers."
 msgstr ""
-"Grundläggande rustning för europeiska soldater. Den tillverkas i väveriet. I "
-"kombination med träspruta är det den utrustning som passar unga soldater."
+"Grundläggande rustning för europeiska soldater. Den tillverkas i väveriet. "
+"Tillsammans med ett träspjut utgör den utrustningen för unga soldater."
 
 #. TRANSLATORS: Helptext for an Europeans ware: Chain Armor
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:410
@@ -1522,8 +1522,8 @@ msgid ""
 "Wooden boots are basic footwear for soldiers to be protect on their feet. "
 "They are produced by the dressmaker."
 msgstr ""
-"Träskor är grundläggande fotbeklädnad för soldater för att skydda deras "
-"fötter. De tillverkas av skräddaren."
+"Träskor är grundläggande fotbeklädnad som skyddar soldaternas fötter. De "
+"tillverkas av skräddaren."
 
 #. TRANSLATORS: Helptext for an Europeans ware: Sturdy Boots
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:437
@@ -1756,7 +1756,7 @@ msgstr ""
 #: input:641 standard
 msgctxt "europeans_worker"
 msgid "Used for recruiting all other workers."
-msgstr "Används för rekrytering av alla andra arbetstagare."
+msgstr "Används för att rekrytera alla andra arbetare."
 
 #. TRANSLATORS: Helptext for an Europeans worker: Carrier
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:650
@@ -1867,23 +1867,21 @@ msgstr "Fäller träd."
 #: input:791 standard
 msgctxt "europeans_worker"
 msgid "Plant trees."
-msgstr "Plantera träd."
+msgstr "Planterar träd."
 
 #. TRANSLATORS: Helptext for an Europeans worker: Terraformer
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:800
 #: input:800 standard
 msgctxt "europeans_worker"
 msgid "Plant trees and increases soil fertility."
-msgstr "Plantera träd och öka jordens bördighet."
+msgstr "Planterar träd och ökar jordens bördighet."
 
 #. TRANSLATORS: Helptext for an Europeans worker: Gardener
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:812
 #: input:812 standard
 msgctxt "europeans_worker"
 msgid "Making clay for lime kiln or stonemasons house and planting reed."
-msgstr ""
-"Tillverkning av lera för kalkugn eller stenhuggares hus och plantering av "
-"vass."
+msgstr "Tillverkar lera till kalkugnar eller stenhuggarhus och planterar vass."
 
 #. TRANSLATORS: Helptext for an Europeans worker: Gardener
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:821
@@ -1893,8 +1891,8 @@ msgid ""
 "Making clay for lime kiln or stonemasons house and planting reed, cotton and "
 "rubber trees."
 msgstr ""
-"Tillverkning av lera för kalkugnar eller stenhuggares hus och plantering av "
-"vass, bomull och gummiträd."
+"Tillverkar lera till kalkugnar eller stenhuggarhus och planterar vass, "
+"bomull och gummiträd."
 
 #. TRANSLATORS: Helptext for an Europeans worker: Hunter
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:830
@@ -1919,7 +1917,7 @@ msgstr ""
 #: input:851 standard
 msgctxt "europeans_worker"
 msgid "Discovers resources for mining."
-msgstr "Upptäck resurser för gruvdrift."
+msgstr "Upptäcker resurser för gruvdrift."
 
 #. TRANSLATORS: Helptext for an Europeans worker: Stonecutter
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:860
@@ -1979,6 +1977,8 @@ msgctxt "europeans_worker"
 msgid "Defend and Conquer!"
 msgstr "Försvara och erövra!"
 
+#. TRANSLATORS: Helptext for an Europeans immovable: Ashes
+#. TRANSLATORS: Helptext for an Europeans immovable: Destroyed Building
 #. TRANSLATORS: Helptext for an Europeans immovable: Ashes
 #. TRANSLATORS: Helptext for an Europeans immovable: Destroyed Building
 #. TRANSLATORS: Helptext for an Europeans immovable: Ashes
@@ -3530,6 +3530,11 @@ msgstr "Resterna av ett gammalt träd."
 #. TRANSLATORS: Helptext for an amazon immovable usable by Europeans: Rubber Tree
 #. TRANSLATORS: Helptext for an amazon immovable usable by Europeans: Corn Field
 #. TRANSLATORS: Helptext for an amazon immovable usable by Europeans: Rubber Tree
+#. TRANSLATORS: Helptext for an amazon immovable usable by Europeans: Balsa Tree
+#. TRANSLATORS: Helptext for an amazon immovable usable by Europeans: Ironwood Tree
+#. TRANSLATORS: Helptext for an amazon immovable usable by Europeans: Rubber Tree
+#. TRANSLATORS: Helptext for an amazon immovable usable by Europeans: Corn Field
+#. TRANSLATORS: Helptext for an amazon immovable usable by Europeans: Rubber Tree
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:1419
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:1426
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:1433
@@ -3547,7 +3552,8 @@ msgstr "Resterna av ett gammalt träd."
 msgid ""
 "This tree is only planted by the amazon tribe but can be harvested for logs."
 msgstr ""
-"Detta träd planteras endast av amazonstammen, men kan avverkas för virke."
+"Endast amasonstammen planterar detta träd, men alla kan avverka det för "
+"virke."
 
 #. TRANSLATORS: Purpose helptext for an Europeans warehouse: Headquarters
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:1508
@@ -3583,9 +3589,11 @@ msgid ""
 "Serves as a base for overseas colonization and trade. Also stores your "
 "soldiers, wares and tools."
 msgstr ""
-"Fungerar som bas för utländsk kolonisering och handel. Lagrar även dina "
-"soldater, varor och verktyg."
+"Fungerar som bas för kolonisering och handel utomlands. Här förvaras även "
+"dina soldater, varor och verktyg."
 
+#. TRANSLATORS: Purpose helptext for a Europeans production site: Lumberjack_s Hut
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Lumberjack's House
 #. TRANSLATORS: Purpose helptext for a Europeans production site: Lumberjack_s Hut
 #. TRANSLATORS: Purpose helptext for an Europeans production site: Lumberjack's House
 #. TRANSLATORS: Purpose helptext for a Europeans production site: Lumberjack_s Hut
@@ -3974,14 +3982,14 @@ msgstr "Fäller träd i omgivningen och bearbetar dem till stockar."
 #: input:1541 standard
 msgctxt "europeans_building"
 msgid "The lumberjack’s hut needs trees to fell within the work area."
-msgstr "Skogshuggarnas stuga behöver träd att fälla inom arbetsområdet."
+msgstr "Skogshuggarstugan behöver träd att fälla inom arbetsområdet."
 
 #. TRANSLATORS: Note helptext for an Europeans production site: Lumberjack's House
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:1550
 #: input:1550 standard
 msgctxt "europeans_building"
 msgid "The lumberjack’s house needs trees to fell within the work area."
-msgstr "Skogshuggarnas hus behöver träd som kan fällas inom arbetsområdet."
+msgstr "Skogshuggarens hus behöver träd att fälla inom arbetsområdet."
 
 #. TRANSLATORS: Purpose helptext for an Europeans production site: Forester's House
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:1557
@@ -4037,6 +4045,8 @@ msgctxt "europeans_building"
 msgid "Cuts raw pieces of granite out of rocks in the vicinity."
 msgstr "Skär ut råa granitbitar ur stenar i närheten."
 
+#. TRANSLATORS: Note helptext for a Europeans production site: Quarry
+#. TRANSLATORS: Note helptext for an Europeans production site: Quarry
 #. TRANSLATORS: Note helptext for a Europeans production site: Quarry
 #. TRANSLATORS: Note helptext for an Europeans production site: Quarry
 #. TRANSLATORS: Note helptext for a Europeans production site: Quarry
@@ -4826,6 +4836,8 @@ msgstr ""
 #. TRANSLATORS: Purpose helptext for an Europeans production site: Scout's House
 #. TRANSLATORS: Purpose helptext for a Europeans production site: Scout's Hut
 #. TRANSLATORS: Purpose helptext for an Europeans production site: Scout's House
+#. TRANSLATORS: Purpose helptext for a Europeans production site: Scout's Hut
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Scout's House
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:1621
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:1628
 #: input:1621 input:1628 standard
@@ -4843,6 +4855,8 @@ msgstr ""
 "Handelsbyggnad för att sälja eller köpa varor till eller från andra "
 "allierade stammar."
 
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Well
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Big Well
 #. TRANSLATORS: Purpose helptext for an Europeans production site: Well
 #. TRANSLATORS: Purpose helptext for an Europeans production site: Big Well
 #. TRANSLATORS: Purpose helptext for an Europeans production site: Well
@@ -5350,8 +5364,8 @@ msgctxt "europeans_building"
 msgid ""
 "Medium factory that produces advanced armor and clothing from basic armor."
 msgstr ""
-"Medelstor fabrik som tillverkar avancerad rustning och kläder från "
-"grundläggande rustning."
+"Medelstor fabrik som tillverkar avancerade rustningar och kläder av "
+"grundläggande rustningar."
 
 #. TRANSLATORS: Purpose helptext for an Europeans production site: Shoemakers_house
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:1766
@@ -5392,9 +5406,13 @@ msgid ""
 "Large factory that produces complex wares such as tools, weapons, armor, "
 "clothing, shoes or building materials from simple raw materials."
 msgstr ""
-"Stor fabrik som tillverkar komplexa varor såsom verktyg, vapen, rustningar, "
+"Stor fabrik som tillverkar komplexa varor som verktyg, vapen, rustningar, "
 "kläder, skor eller byggmaterial av enkla råvaror."
 
+#. TRANSLATORS: Purpose helptext for production site: Granite Mine
+#. TRANSLATORS: Purpose helptext for production site: Marble Mine
+#. TRANSLATORS: Purpose helptext for production site: Deep Marble Mine
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Crystal Mine
 #. TRANSLATORS: Purpose helptext for production site: Granite Mine
 #. TRANSLATORS: Purpose helptext for production site: Marble Mine
 #. TRANSLATORS: Purpose helptext for production site: Deep Marble Mine
@@ -6160,6 +6178,11 @@ msgstr ""
 "Bryter granit, marmor och andra värdefulla mineraler ur marken i "
 "bergsterräng."
 
+#. TRANSLATORS: Purpose helptext for production site: Coal Mine
+#. TRANSLATORS: Purpose helptext for production site: Deep Coal Mine
+#. TRANSLATORS: Purpose helptext for production site: Deeper Coal Mine
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Coal Mine
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Deep Coal Mine
 #. TRANSLATORS: Purpose helptext for production site: Coal Mine
 #. TRANSLATORS: Purpose helptext for production site: Deep Coal Mine
 #. TRANSLATORS: Purpose helptext for production site: Deeper Coal Mine
@@ -8050,6 +8073,11 @@ msgstr "Gräver kol ur marken i bergig terräng."
 #. TRANSLATORS: Purpose helptext for a Europeans production site: Deeper Iron Mine
 #. TRANSLATORS: Purpose helptext for an Europeans production site: Iron Mine
 #. TRANSLATORS: Purpose helptext for an Europeans production site: Deep Iron Mine
+#. TRANSLATORS: Purpose helptext for a Europeans production site: Iron Mine
+#. TRANSLATORS: Purpose helptext for a Europeans production site: Deep Iron Mine
+#. TRANSLATORS: Purpose helptext for a Europeans production site: Deeper Iron Mine
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Iron Mine
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Deep Iron Mine
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:1887
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:1894
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:1901
@@ -8060,6 +8088,11 @@ msgctxt "europeans_building"
 msgid "Digs iron ore out of the ground in mountain terrain."
 msgstr "Gräver järnmalm ur marken i bergig terräng."
 
+#. TRANSLATORS: Purpose helptext for production site: Gold Mine
+#. TRANSLATORS: Purpose helptext for production site: Deep Gold Mine
+#. TRANSLATORS: Purpose helptext for production site: Deeper Gold Mine
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Gold Mine
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Deep Gold Mine
 #. TRANSLATORS: Purpose helptext for production site: Gold Mine
 #. TRANSLATORS: Purpose helptext for production site: Deep Gold Mine
 #. TRANSLATORS: Purpose helptext for production site: Deeper Gold Mine
@@ -9414,6 +9447,8 @@ msgstr "Butiksbyggnad för att köpa varor från andra allierade stammar."
 #. TRANSLATORS: Purpose helptext for an Europeans training site: Advanced Training Camp, part 1
 #. TRANSLATORS: Purpose helptext for an Europeans training site: Basic Training Camp, part 1
 #. TRANSLATORS: Purpose helptext for an Europeans training site: Advanced Training Camp, part 1
+#. TRANSLATORS: Purpose helptext for an Europeans training site: Basic Training Camp, part 1
+#. TRANSLATORS: Purpose helptext for an Europeans training site: Advanced Training Camp, part 1
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:1988
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:1999
 #: input:1988 input:1999 standard
@@ -9421,6 +9456,8 @@ msgctxt "europeans_building"
 msgid "Trains recruits to soldiers."
 msgstr "Tränar rekryter till soldater."
 
+#. TRANSLATORS: Purpose helptext for an Europeans training site: Basic Training Camp, part 2
+#. TRANSLATORS: Purpose helptext for an Europeans training site: Advanced Training Camp, part 2
 #. TRANSLATORS: Purpose helptext for an Europeans training site: Basic Training Camp, part 2
 #. TRANSLATORS: Purpose helptext for an Europeans training site: Advanced Training Camp, part 2
 #. TRANSLATORS: Purpose helptext for an Europeans training site: Basic Training Camp, part 2
@@ -9815,6 +9852,9 @@ msgstr ""
 "Tillverkar vapen och rustningar av grundläggande material och tränar "
 "soldater i \"Undvikande\", \"Hälsa\" och \"Attack\" med dessa verktyg."
 
+#. TRANSLATORS: Purpose helptext for an Europeans training site: Trainingcamp, part 1
+#. TRANSLATORS: Purpose helptext for an Europeans training site: Arena, part 1
+#. TRANSLATORS: Purpose helptext for an Europeans training site: Colosseum, part 1
 #. TRANSLATORS: Purpose helptext for an Europeans training site: Trainingcamp, part 1
 #. TRANSLATORS: Purpose helptext for an Europeans training site: Arena, part 1
 #. TRANSLATORS: Purpose helptext for an Europeans training site: Colosseum, part 1
@@ -10952,6 +10992,9 @@ msgstr ""
 #. TRANSLATORS: Purpose helptext for an Europeans training site: Trainingcamp, part 2
 #. TRANSLATORS: Purpose helptext for an Europeans training site: Arena, part 2
 #. TRANSLATORS: Purpose helptext for an Europeans training site: Colosseum, part 2
+#. TRANSLATORS: Purpose helptext for an Europeans training site: Trainingcamp, part 2
+#. TRANSLATORS: Purpose helptext for an Europeans training site: Arena, part 2
+#. TRANSLATORS: Purpose helptext for an Europeans training site: Colosseum, part 2
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:2019
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:2030
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:2041
@@ -10961,8 +11004,8 @@ msgid ""
 "‘Evade’ increases the soldier’s chance not to be hit by the enemy and so to "
 "remain totally unaffected."
 msgstr ""
-"\"Undvika\" ökar soldatens chans att inte träffas av fienden och därmed "
-"förbli helt opåverkad."
+"”Undvikande” ökar soldatens chans att undgå en träff och därmed förbli helt "
+"opåverkad."
 
 #. TRANSLATORS: Purpose helptext for an Europeans production site: Shipyard
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:2049
@@ -10975,6 +11018,8 @@ msgstr ""
 "Byggar skepp som används för utomeuropeisk kolonisering och för handel "
 "mellan hamnar."
 
+#. TRANSLATORS: Note helptext for an Europeans production site: Shipyard
+#. TRANSLATORS: Note helptext for an Europeans production site: Shipyard / Ferry Yard
 #. TRANSLATORS: Note helptext for an Europeans production site: Shipyard
 #. TRANSLATORS: Note helptext for an Europeans production site: Shipyard / Ferry Yard
 #. TRANSLATORS: Note helptext for an Europeans production site: Shipyard
@@ -13057,6 +13102,15 @@ msgstr "Byggar skepp och ytterligare färjor."
 #. TRANSLATORS: Purpose helptext for an Europeans military site: Citadel
 #. TRANSLATORS: Purpose helptext for an Europeans military site: Fortress
 #. TRANSLATORS: Purpose helptext for an Europeans military site: Castle
+#. TRANSLATORS: Purpose helptext for an Europeans military site: Sentry
+#. TRANSLATORS: Purpose helptext for an Europeans military site: Barrier
+#. TRANSLATORS: Purpose helptext for an Europeans military site: Outpost
+#. TRANSLATORS: Purpose helptext for an Europeans military site: Barrier
+#. TRANSLATORS: Purpose helptext for an Europeans military site: Tower
+#. TRANSLATORS: Purpose helptext for an Europeans military site: Fortress
+#. TRANSLATORS: Purpose helptext for an Europeans military site: Citadel
+#. TRANSLATORS: Purpose helptext for an Europeans military site: Fortress
+#. TRANSLATORS: Purpose helptext for an Europeans military site: Castle
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:2068
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:2077
 #: addons/europeans_military_extension.wad/tribes/initialization/units.lua:2086
@@ -13075,6 +13129,14 @@ msgctxt "europeans_building"
 msgid "Garrisons soldiers to expand your territory."
 msgstr "Garrisons soldater för att utvidga ditt territorium."
 
+#. TRANSLATORS: Note helptext for an Europeans military site: Blockhouse
+#. TRANSLATORS: Note helptext for an Europeans military site: Sentry
+#. TRANSLATORS: Note helptext for an Europeans military site: Barrier
+#. TRANSLATORS: Note helptext for an Europeans military site: Outpost
+#. TRANSLATORS: Note helptext for an Europeans military site: Barrier
+#. TRANSLATORS: Note helptext for an Europeans military site: Tower
+#. TRANSLATORS: Note helptext for an Europeans military site: Castle
+#. TRANSLATORS: Note helptext for an Europeans military site: Fortress
 #. TRANSLATORS: Note helptext for an Europeans military site: Blockhouse
 #. TRANSLATORS: Note helptext for an Europeans military site: Sentry
 #. TRANSLATORS: Note helptext for an Europeans military site: Barrier

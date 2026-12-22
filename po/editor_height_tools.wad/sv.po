@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \"https://www.widelands.org/wiki/ReportingBugs/\"\n"
-"POT-Creation-Date: 2026-12-21 03:17+0100\n"
+"POT-Creation-Date: 2026-12-22 03:18+0100\n"
 "PO-Revision-Date: 2024-01-29 07:15+0000\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/widelands/teams/35159/"
@@ -101,8 +101,8 @@ msgid ""
 "Set height for the whole map or apply heights to mountainous terrains "
 "automatically"
 msgstr ""
-"Ställ in höjd för hela kartan eller tillämpa höjder på bergiga terränger "
-"automatiskt"
+"Ställ in höjden för hela kartan eller tilldela automatiskt höjder till "
+"bergsterräng."
 
 #: addons/editor_height_tools.wad/settings_window.lua:14 input:14 standard
 msgid "Choose an option"
@@ -118,11 +118,11 @@ msgstr "Ställ in alla fält till värdet"
 
 #: addons/editor_height_tools.wad/settings_window.lua:47 input:47 standard
 msgid "Lower all fields by value"
-msgstr "Sänk alla fält efter värde"
+msgstr "Sänk alla fält med angivet värde"
 
 #: addons/editor_height_tools.wad/settings_window.lua:51 input:51 standard
 msgid "Elevate all fields by value"
-msgstr "Höj alla fält efter värde"
+msgstr "Höj alla fält med angivet värde"
 
 #: addons/editor_height_tools.wad/settings_window.lua:63 input:63 standard
 msgid "Set to: "
@@ -158,8 +158,9 @@ msgid ""
 "right side, e.g.: (20,&nbsp;52,&nbsp;10). The values represents (x-"
 "coordinate,&nbsp;&nbsp;y-coordinate,&nbsp;height)"
 msgstr ""
-"Värdena för koordinaterna finns i huvudmenyn till höger, t.ex.: (20, 52, "
-"10). Värdena representerar (x-koordinat,  y-koordinat, höjd)"
+"Värdena för koordinaterna finns i huvudmenyn till höger, t.ex. (20,&nbsp;52,"
+"&nbsp;10). Värdena motsvarar (x-koordinat,&nbsp;&nbsp;y-koordinat,&nbsp;"
+"höjd)."
 
 #: addons/editor_height_tools.wad/settings_window.lua:111 input:111 standard
 msgid "Global Options"

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \"https://www.widelands.org/wiki/ReportingBugs/\"\n"
-"POT-Creation-Date: 2026-12-21 03:28+0100\n"
+"POT-Creation-Date: 2026-12-22 03:29+0100\n"
 "PO-Revision-Date: 2024-12-06 18:42+0000\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/widelands/teams/35159/"
@@ -28,7 +28,7 @@ msgstr ""
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/init.lua:11 input:7 input:11
 #: standard
 msgid "Sumatrans"
-msgstr "Sumatrans"
+msgstr "Sumatraner"
 
 #: addons/sumatran_tribe.wad/addon:3 input:6 standard
 msgid ""
@@ -81,7 +81,7 @@ msgstr "Maniokplantor (små)"
 #: standard
 msgctxt "immovable"
 msgid "Cassava Plants (tiny)"
-msgstr "Maniokplantor (små)"
+msgstr "Maniokplantor (mycket små)"
 
 #: addons/sumatran_tribe.wad/immovables/palm_leaves/init.lua:7 input:7 standard
 msgid "Palm Leaves"
@@ -180,7 +180,7 @@ msgstr "Ditt fort upptäckte en angripare."
 #: addons/sumatran_tribe.wad/militarysites/fort/init.lua:63 input:63 standard
 msgctxt "sumatran_building"
 msgid "Your fort is under attack."
-msgstr "Din fästning är under attack."
+msgstr "Ditt fort är under attack."
 
 #. TRANSLATORS: Message sent by a Sumatran military site
 #: addons/sumatran_tribe.wad/militarysites/fort/init.lua:65 input:65 standard
@@ -213,14 +213,14 @@ msgstr "Dina krigare har ockuperat ditt befästa torn."
 #: standard
 msgctxt "sumatran_building"
 msgid "Your fortified tower discovered an aggressor."
-msgstr "Din befästa torn upptäckte en angripare."
+msgstr "Ditt befästa torn upptäckte en angripare."
 
 #. TRANSLATORS: Message sent by a Sumatran military site
 #: addons/sumatran_tribe.wad/militarysites/fortified_tower/init.lua:36 input:36
 #: standard
 msgctxt "sumatran_building"
 msgid "Your fortified tower is under attack."
-msgstr "Din befästa torn är under attack."
+msgstr "Ditt befästa torn är under attack."
 
 #. TRANSLATORS: Message sent by a Sumatran military site
 #: addons/sumatran_tribe.wad/militarysites/fortified_tower/init.lua:38 input:38
@@ -310,7 +310,7 @@ msgstr "Dina krigare har ockuperat din stora vaktpost."
 #: standard
 msgctxt "sumatran_building"
 msgid "Your big sentry discovered an aggressor."
-msgstr "Din stora vakt upptäckte en angripare."
+msgstr "Din stora vaktpost upptäckte en angripare."
 
 #. TRANSLATORS: Message sent by a Sumatran military site
 #: addons/sumatran_tribe.wad/militarysites/sentry_big/init.lua:63 input:63
@@ -324,14 +324,14 @@ msgstr "Din stora vaktpost är under attack."
 #: standard
 msgctxt "sumatran_building"
 msgid "The enemy defeated your warriors at the big sentry."
-msgstr "Fienden besegrade dina krigare vid den stora vakten."
+msgstr "Fienden besegrade dina krigare vid den stora vaktposten."
 
 #. TRANSLATORS: Message sent by a Sumatran military site
 #: addons/sumatran_tribe.wad/militarysites/sentry_big/init.lua:67 input:67
 #: standard
 msgctxt "sumatran_building"
 msgid "Your warriors defeated the enemy at the big sentry."
-msgstr "Dina krigare besegrade fienden vid den stora vakten."
+msgstr "Dina krigare besegrade fienden vid den stora vaktposten."
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/sumatran_tribe.wad/militarysites/sentry_small/init.lua:8 input:8
@@ -485,7 +485,7 @@ msgstr "Ingen koppar-guldmalm"
 #: addons/sumatran_tribe.wad/mines/copper_gold_mine/init.lua:135 input:135
 #: standard
 msgid "Main Copper-Gold Vein Exhausted"
-msgstr "Huvudsaklig koppar-guldåder uttömd"
+msgstr "Huvudådern med koppar och guld är uttömd"
 
 #: addons/sumatran_tribe.wad/mines/copper_gold_mine/init.lua:137 input:137
 #: standard
@@ -504,7 +504,7 @@ msgstr ""
 #: standard
 msgctxt "sumatran_building"
 msgid "Deep Copper-Gold Mine"
-msgstr "Djup koppar-guldgruva"
+msgstr "Djup koppar- och guldgruva"
 
 #: addons/sumatran_tribe.wad/mines/deep_copper_gold_mine/init.lua:126 input:126
 #: standard
@@ -561,7 +561,7 @@ msgstr ""
 #: addons/sumatran_tribe.wad/mines/deep_stone_mine/init.lua:8 input:8 standard
 msgctxt "sumatran_building"
 msgid "Deep Stone Mine"
-msgstr "Djup stenbrott"
+msgstr "Djup stenbrottsgruva"
 
 #. TRANSLATORS: Completed/Skipped/Did not start mining stone because ...
 #: addons/sumatran_tribe.wad/mines/deep_stone_mine/init.lua:59
@@ -570,7 +570,7 @@ msgstr "Djup stenbrott"
 #: addons/sumatran_tribe.wad/mines/stone_mine/init.lua:111 input:59 input:81
 #: input:92 input:111 standard
 msgid "mining stone"
-msgstr "gruvsten"
+msgstr "stenbrytning"
 
 #. TRANSLATORS: Completed/Skipped/Did not start mining stone and raw diamond because ...
 #: addons/sumatran_tribe.wad/mines/deep_stone_mine/init.lua:72
@@ -588,7 +588,7 @@ msgstr "Ingen sten"
 #: addons/sumatran_tribe.wad/mines/deep_stone_mine/init.lua:120 input:120
 #: standard
 msgid "Stone Vein Exhausted"
-msgstr "Stenådern uttömd"
+msgstr "Stenådern är uttömd"
 
 #: addons/sumatran_tribe.wad/mines/deep_stone_mine/init.lua:122 input:122
 #: standard
@@ -630,7 +630,7 @@ msgstr "Stenbrott"
 
 #: addons/sumatran_tribe.wad/mines/stone_mine/init.lua:136 input:136 standard
 msgid "Main Stone Vein Exhausted"
-msgstr "Huvudstenådern uttömd"
+msgstr "Huvudådern med sten är uttömd"
 
 #: addons/sumatran_tribe.wad/mines/stone_mine/init.lua:138 input:138 standard
 msgctxt "sumatran_building"
@@ -717,8 +717,8 @@ msgid ""
 "The hunter-gatherer working out of this hut can’t find any crocodiles in her "
 "work area."
 msgstr ""
-"Jägaren-samlaren som arbetar från denna hydda kan inte hitta några "
-"krokodiler i sitt arbetsområde."
+"Jägaren och samlaren som arbetar i den här hyddan hittar inga krokodiler i "
+"sitt arbetsområde."
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/sumatran_tribe.wad/other_tribes/amazons_thermal_springs/init.lua:8
@@ -1206,6 +1206,8 @@ msgstr ""
 #. TRANSLATORS: Format string for a Latin quote and its translation
 #. TRANSLATORS: Format string for a latin quote and its translation
 #. TRANSLATORS: Format string for a Latin quote and its translation
+#. TRANSLATORS: Format string for a latin quote and its translation
+#. TRANSLATORS: Format string for a Latin quote and its translation
 #: addons/sumatran_tribe.wad/postload.lua:9
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:12 input:9
 #: input:12 standard
@@ -1307,8 +1309,8 @@ msgid ""
 "If there is a sufficient amount of crocodiles and other animals, the hunters "
 "produce one fur after they have produced four pieces of meat."
 msgstr ""
-"Om det finns tillräckligt med krokodiler och andra djur, producerar jägarna "
-"en päls efter att de har producerat fyra stycken kött."
+"Om det finns tillräckligt med krokodiler och andra djur producerar jägarna "
+"en päls efter att ha producerat fyra enheter kött."
 
 #. TRANSLATORS: DO NOT TRANSLATE, but you may transliterate into non-latin fonts.
 #. Adaptation of a classical Latin quote meaning:
@@ -1328,7 +1330,7 @@ msgstr "Här finns krokodiler."
 #: addons/sumatran_tribe.wad/postload.lua:231 input:231 standard
 msgctxt "empire_building"
 msgid "Written on uncharted territories of imperial maps"
-msgstr "Skrivet på okända områden på kejserliga kartor"
+msgstr "Skrivet över okartlagda områden på de kejserliga kartorna"
 
 #. TRANSLATORS: Note helptext for an Empire production site: Crocodile Hunter’s House, part 1
 #: addons/sumatran_tribe.wad/postload.lua:235 input:235 standard
@@ -1376,14 +1378,14 @@ msgid ""
 "Hunting crocodiles keeps our living space save. The crocodiles could easily "
 "become overpopulated once they appear in our territory."
 msgstr ""
-"Jakt på krokodiler håller vår livsmiljö säker. Krokodilerna kan lätt bli "
-"överbefolkade när de väl dyker upp i vårt territorium."
+"Jakt på krokodiler håller vår livsmiljö säker. De kan snabbt bli för många "
+"när de dyker upp i vårt territorium."
 
 #. TRANSLATORS: Lore author helptext for a Barbarian production site: Crocodile Hunter’s Hut
 #: addons/sumatran_tribe.wad/postload.lua:262 input:262 standard
 msgctxt "barbarians_building"
 msgid "Hunter advocates the idea of building a crocodile hunter's hut"
-msgstr "Hunter förespråkar idén att bygga en krokodiljägarstuga"
+msgstr "Jägaren förespråkar att en krokodiljägarstuga byggs"
 
 #. TRANSLATORS: Note helptext for a Barbarian production site: Crocodile Hunter’s Hut, part 1
 #: addons/sumatran_tribe.wad/postload.lua:266 input:266 standard
@@ -1495,15 +1497,15 @@ msgstr ""
 #: addons/sumatran_tribe.wad/postload.lua:324 input:324 standard
 msgctxt "amazons_building"
 msgid "Hunter-gatherer advocates the idea of building a crocodile hunter's hut"
-msgstr "Jägar-samlare förespråkar idén att bygga en krokodiljägarstuga"
+msgstr "Jägaren och samlaren förespråkar att en krokodiljägarstuga byggs"
 
 #: addons/sumatran_tribe.wad/postload.lua:325 input:325 standard
 msgid ""
 "Hunts animals to produce meat. Catches fish in the waters. Hunter-gatherers "
 "working at this house can hunt crocodiles too."
 msgstr ""
-"Jagar djur för att producera kött. Fångar fisk i vattnen. Jägar-samlare som "
-"arbetar vid detta hus kan också jaga krokodiler."
+"Jagar djur för kött och fångar fisk. Jägare och samlare i det här huset kan "
+"också jaga krokodiler."
 
 #. TRANSLATORS: Note helptext for an Amazon production site: Crocodile Hunter’s Hut, part 1
 #: addons/sumatran_tribe.wad/postload.lua:328 input:328 standard
@@ -1534,11 +1536,10 @@ msgid ""
 "are no crocodiles, the building operates as a basic hunter-gatherer's hut "
 "and needs %2$s on average to produce one meat or fish."
 msgstr ""
-"Om det finns tillräckligt med krokodiler, andra djur och fiskar behöver "
-"jägare-samlarna i genomsnitt %1$s för att producera ett kött eller en fisk. "
-"Om det inte finns några krokodiler fungerar byggnaden som en enkel jägare-"
-"samlarhydda och behöver i genomsnitt %2$s för att producera ett kött eller "
-"en fisk."
+"Om det finns tillräckligt med krokodiler, andra djur och fisk behöver "
+"jägarna och samlarna i genomsnitt %1$s för att producera kött eller fånga en "
+"fisk. Utan krokodiler fungerar byggnaden som en vanlig hydda för jägare och "
+"samlare och behöver i genomsnitt %2$s för detsamma."
 
 #. TRANSLATORS: Performance helptext for an Amazon production site: Crocodile Hunter’s Hut, part 2
 #: addons/sumatran_tribe.wad/postload.lua:336 input:336 standard
@@ -1630,8 +1631,8 @@ msgid ""
 "The farmer working at this cassava fields has no cleared soil to plant new "
 "plants."
 msgstr ""
-"Bonden som arbetar på dessa kassavafält har ingen rensad mark att plantera "
-"nya växter på."
+"Bonden som arbetar på de här maniokfälten har ingen iordningställd mark att "
+"plantera på."
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/sumatran_tribe.wad/productionsites/cassava_kitchen/init.lua:8 input:8
@@ -1644,7 +1645,7 @@ msgstr "Maniokköket"
 #: addons/sumatran_tribe.wad/productionsites/cassava_kitchen/init.lua:65
 #: input:65 standard
 msgid "cooking starch"
-msgstr "matlagningsstärkelse"
+msgstr "kokar stärkelse"
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/sumatran_tribe.wad/productionsites/cassava_plantation/init.lua:8
@@ -1670,8 +1671,8 @@ msgid ""
 "The farmer working at this cassava plantation has no cleared soil to plant "
 "or doesn’t have any water for watering fields."
 msgstr ""
-"Bonden som arbetar på denna kassavaodling har ingen röjd mark att odla på "
-"och inget vatten att vattna åkrarna med."
+"Bonden på den här maniokodlingen har ingen iordningställd mark att plantera "
+"på eller saknar vatten för att vattna fälten."
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/sumatran_tribe.wad/productionsites/charcoal_kiln/init.lua:8 input:8
@@ -1732,7 +1733,7 @@ msgstr "tillverkning av kopparplåt"
 #: addons/sumatran_tribe.wad/productionsites/coppersmiths_house/init.lua:102
 #: input:102 standard
 msgid "making a gold sheet"
-msgstr "tillverka ett guldark"
+msgstr "tillverkar en guldplåt"
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/sumatran_tribe.wad/productionsites/ferry_yard/init.lua:8 input:8
@@ -1866,19 +1867,19 @@ msgstr "Lövplockarens stuga"
 #: addons/sumatran_tribe.wad/productionsites/leaf_gatherers_hut/init.lua:41
 #: input:41 standard
 msgid "gathering leaves"
-msgstr "samla löv"
+msgstr "samlar löv"
 
 #. TRANSLATORS: Completed/Skipped/Did not start gathering palm leaves because ...
 #: addons/sumatran_tribe.wad/productionsites/leaf_gatherers_hut/init.lua:50
 #: input:50 standard
 msgid "gathering palm leaves"
-msgstr "samla palmblad"
+msgstr "samlar palmblad"
 
 #. TRANSLATORS: Completed/Skipped/Did not start gathering cassava leaves because ...
 #: addons/sumatran_tribe.wad/productionsites/leaf_gatherers_hut/init.lua:63
 #: input:63 standard
 msgid "gathering cassava leaves"
-msgstr "samla kassavablad"
+msgstr "samlar maniokblad"
 
 #: addons/sumatran_tribe.wad/productionsites/leaf_gatherers_hut/init.lua:72
 #: input:72 standard
@@ -1898,9 +1899,9 @@ msgid ""
 "area. You should consider dismantling or destroying the building or building "
 "a palm planter’s hut or cassava fields nearby."
 msgstr ""
-"Lövplockaren som arbetar vid denna hydda kan inte hitta några löv i sitt "
-"arbetsområde. Du bör överväga att riva eller förstöra byggnaden eller bygga "
-"en palmplantershydda eller kassavafält i närheten."
+"Lövplockaren som arbetar i den här hyddan hittar inga löv i sitt "
+"arbetsområde. Överväg att riva byggnaden eller bygga en palmplanterarhydda "
+"eller maniokfält i närheten."
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/sumatran_tribe.wad/productionsites/market/init.lua:8 input:8 standard
@@ -1954,7 +1955,7 @@ msgstr ""
 #: standard
 msgctxt "sumatran_building"
 msgid "Scout’s Dwelling"
-msgstr "Scoutens bostad"
+msgstr "Spejarens bostad"
 
 #. TRANSLATORS: Completed/Skipped/Did not start scouting because ...
 #: addons/sumatran_tribe.wad/productionsites/scouts_dwelling/init.lua:48
@@ -1987,7 +1988,7 @@ msgstr "sy krokodiljacka"
 #: addons/sumatran_tribe.wad/productionsites/sewing_workshop/init.lua:93
 #: input:93 standard
 msgid "making crocodile shoes"
-msgstr "tillverkning av krokodilskskor"
+msgstr "tillverkning av krokodilskor"
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/sumatran_tribe.wad/productionsites/shipyard/init.lua:8 input:8
@@ -2075,19 +2076,19 @@ msgstr "rekrytera krigare"
 #: addons/sumatran_tribe.wad/productionsites/tribal_gathering/init.lua:84
 #: input:84 standard
 msgid "recruiting chief"
-msgstr "rekryteringschef"
+msgstr "rekryterar en hövding"
 
 #. TRANSLATORS: Completed/Skipped/Did not start recruiting carrier because ...
 #: addons/sumatran_tribe.wad/productionsites/tribal_gathering/init.lua:97
 #: input:97 standard
 msgid "recruiting carrier"
-msgstr "rekryteringsföretag"
+msgstr "rekryterar en transportör"
 
 #. TRANSLATORS: Completed/Skipped/Did not start recruiting hunter because ...
 #: addons/sumatran_tribe.wad/productionsites/tribal_gathering/init.lua:110
 #: input:110 standard
 msgid "recruiting hunter"
-msgstr "rekryteringsjägare"
+msgstr "rekryterar en jägare"
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/sumatran_tribe.wad/productionsites/tropical_swamp/init.lua:8 input:8
@@ -2189,9 +2190,9 @@ msgid ""
 "area. You should consider dismantling or destroying the building or building "
 "a palm planter’s hut nearby."
 msgstr ""
-"Vinmakaren som arbetar på detta hus kan inte hitta några palmer i sitt "
-"arbetsområde. Du bör överväga att riva eller förstöra byggnaden eller bygga "
-"en palmplanters hydda i närheten."
+"Vinmakaren som arbetar i det här huset hittar inga palmer i sitt "
+"arbetsområde. Överväg att riva byggnaden eller bygga en palmplanterarhydda i "
+"närheten."
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/sumatran_tribe.wad/productionsites/woodcutters_house/init.lua:8
@@ -2230,16 +2231,16 @@ msgid ""
 "area. You should consider dismantling or destroying the building or building "
 "a palm planter’s hut or a jungle preserver’s hut nearby."
 msgstr ""
-"Skogshuggaren som arbetar vid detta hus kan inte hitta några palmer i sitt "
-"arbetsområde. Du bör överväga att riva eller förstöra byggnaden eller bygga "
-"en palmplanteringshydda eller en djungelbevararhydda i närheten."
+"Skogshuggaren som arbetar i det här huset hittar inga palmer i sitt "
+"arbetsområde. Överväg att riva byggnaden eller bygga en palmplanterarhydda "
+"eller en djungelbevararhydda i närheten."
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/sumatran_tribe.wad/productionsites/workshop_basic/init.lua:8 input:8
 #: standard
 msgctxt "sumatran_building"
 msgid "Basic Workshop"
-msgstr "Grundläggande workshop"
+msgstr "Enkel verkstad"
 
 #. TRANSLATORS: Completed/Skipped/Did not start sanding wood because ...
 #: addons/sumatran_tribe.wad/productionsites/workshop_basic/init.lua:82
@@ -2251,7 +2252,7 @@ msgstr "slipning av trä"
 #: addons/sumatran_tribe.wad/productionsites/workshop_basic/init.lua:96
 #: input:96 standard
 msgid "grinding diamond"
-msgstr "slipdiamant"
+msgstr "slipar diamanter"
 
 #. TRANSLATORS: Completed/Skipped/Did not start making a whetstone because ...
 #: addons/sumatran_tribe.wad/productionsites/workshop_basic/init.lua:112
@@ -2949,6 +2950,8 @@ msgstr "uppgradering av krigarattacker från nivå 2 till nivå 3"
 #. TRANSLATORS: Sumatran training site tooltip when it has no warrior assigned
 #. TRANSLATORS: Sumatran training site tooltip when it has no warriors assigned
 #. TRANSLATORS: Sumatran training site tooltip when it has no warrior assigned
+#. TRANSLATORS: Sumatran training site tooltip when it has no warriors assigned
+#. TRANSLATORS: Sumatran training site tooltip when it has no warrior assigned
 #: addons/sumatran_tribe.wad/trainingsites/hunting_camp/init.lua:163
 #: addons/sumatran_tribe.wad/trainingsites/training_camp/init.lua:192 input:163
 #: input:192 standard
@@ -3196,7 +3199,7 @@ msgstr "Lentera"
 #: standard
 msgctxt "shipname"
 msgid "Paus Pembunuh"
-msgstr "Mördarpausen"
+msgstr "Späckhuggare"
 
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/ship/init.lua:75 input:75
 #: standard
@@ -3214,7 +3217,7 @@ msgstr "Batok Kelapa"
 #: standard
 msgctxt "shipname"
 msgid "Layar Besar"
-msgstr "Stor skärm"
+msgstr "Storsegel"
 
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/tips.lua:4 input:4 standard
 msgid ""
@@ -3239,8 +3242,8 @@ msgid ""
 "Economy of Sumatrans needs 2 types of trees, palm and tropical trees. Find "
 "the right balance between palm planters and jungle preservers."
 msgstr ""
-"Sumatrans ekonomi behöver två typer av träd: palmer och tropiska träd. Hitta "
-"rätt balans mellan palmplantager och djungelskyddare."
+"Sumatranernas ekonomi behöver två sorters träd, palmer och tropiska träd. "
+"Hitta rätt balans mellan palmodlare och djungelbevarare."
 
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/tips.lua:16 input:16
 #: standard
@@ -3248,8 +3251,8 @@ msgid ""
 "Leaf gatherers are important part of your economy, they need cassava fields, "
 "plantations and palm planters nearby."
 msgstr ""
-"Lövplockare är en viktig del av din ekonomi, de behöver kassavafält, "
-"plantager och palmplantager i närheten."
+"Lövplockare är en viktig del av din ekonomi. De behöver maniokfält, "
+"plantager och palmodlare i närheten."
 
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/tips.lua:20 input:20
 #: standard
@@ -3275,8 +3278,8 @@ msgid ""
 "Production of eggs may help your kitchens work smoothly. Especially on maps "
 "where your hunters do not have fishes to hunt."
 msgstr ""
-"Produktion av ägg kan hjälpa dina kök att fungera smidigt. Särskilt på "
-"kartor där dina jägare inte har fisk att jaga."
+"Äggproduktionen kan hjälpa köken att fungera smidigt, särskilt på kartor där "
+"jägarna saknar fisk att fånga."
 
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/tips.lua:32 input:32
 #: standard
@@ -3308,9 +3311,8 @@ msgid ""
 "Logs are produced by felling all trees except the tropical ones. Woodcutters "
 "need palm planter’s huts nearby to take care of the supply of trees."
 msgstr ""
-"Timmer produceras genom att alla träd utom de tropiska avverkas. "
-"Skogshuggare behöver palmplanters hyddor i närheten för att sköta om "
-"tillgången på träd."
+"Timmer får man genom att fälla alla träd utom de tropiska. Skogshuggare "
+"behöver palmodlarhyddor i närheten för att säkra tillgången på träd."
 
 #. TRANSLATORS: Helptext for a Sumatran ware: Tropical Wood, part 1
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:106 input:106
@@ -3356,9 +3358,9 @@ msgid ""
 "palm trees. The trees have to be cut down by woodcutters first, then can the "
 "gatherers collect the leaves from the ground."
 msgstr ""
-"Lövplockare behöver palmplanters stugor i närheten för att ta hand om "
-"tillgången på palmer. Träden måste först huggas ner av skogshuggare, sedan "
-"kan plockarna samla upp löven från marken."
+"Lövplockare behöver palmodlarhyddor i närheten för att säkra tillgången på "
+"palmer. Skogshuggarna måste först fälla träden så att plockarna sedan kan "
+"samla löven från marken."
 
 #. TRANSLATORS: Helptext for a Sumatran ware: Reed, part 1
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:131 input:131
@@ -3447,7 +3449,7 @@ msgid ""
 "Water is used by the cooks in your kitchens. Cassava plantations and chicken "
 "farm need water too."
 msgstr ""
-"Vatten används av kockarna i era kök. Maniokplantager och kycklingfarmer "
+"Vatten används av kockarna i dina kök. Maniokplantager och kycklingfarmer "
 "behöver också vatten."
 
 #. TRANSLATORS: Helptext for a Sumatran ware: Cassava Root
@@ -3458,7 +3460,7 @@ msgid ""
 "Cassava root is cooked in cassava kitchens to prepare starch, the main "
 "ingredient of meals."
 msgstr ""
-"Maniokrot kokas i maniokköken för att framställa stärkelse, som är "
+"Maniokrötter kokas i maniokköken för att framställa stärkelse, som är "
 "huvudingrediensen i måltiderna."
 
 #. TRANSLATORS: Helptext for a Sumatran ware: Cassava Leaves, part 1
@@ -3476,7 +3478,7 @@ msgid ""
 "Make sure that you leaf gatherers collect all leaves from the harvested "
 "cassava fields. Otherwise you will have to substitute them with eggs."
 msgstr ""
-"Se till att lövplockarna samlar in alla löv från de skördade kassavafälten. "
+"Se till att lövplockarna samlar in alla blad från de skördade maniokfälten. "
 "Annars måste du ersätta dem med ägg."
 
 #. TRANSLATORS: Helptext for a Sumatran ware: Starch, part 1
@@ -3491,7 +3493,7 @@ msgstr "Stärkelse är den huvudsakliga ingrediensen som används vid matlagning
 #: standard
 msgctxt "sumatran_ware"
 msgid "It is made out of cassava roots by cooking."
-msgstr "Den tillverkas av kassavarötter genom kokning."
+msgstr "Den framställs genom att koka maniokrötter."
 
 #. TRANSLATORS: Helptext for a Sumatran ware: Fish
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:235 input:235
@@ -3529,7 +3531,7 @@ msgstr "Ägg används som ersättning för kött, fisk och kassavablad i köken.
 #: standard
 msgctxt "sumatran_ware"
 msgid "You need food waste as a food source for chickens to produce eggs."
-msgstr "Du behöver matavfall som födokälla för höns som producerar ägg."
+msgstr "Hönsen behöver matavfall som föda för att producera ägg."
 
 #. TRANSLATORS: Helptext for a Sumatran ware: Meal
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:268 input:268
@@ -3539,8 +3541,8 @@ msgid ""
 "Meal is consumed in mines and training sites. Every new carrier also need "
 "meal before his service on a road."
 msgstr ""
-"Måltider intas i gruvor och på utbildningsplatser. Varje ny transportör "
-"behöver också måltider innan han börjar sin tjänstgöring på vägen."
+"Måltider förbrukas i gruvor och på träningsplatser. Varje ny transportör "
+"behöver också en måltid innan den börjar arbeta på en väg."
 
 #. TRANSLATORS: Note helptext for a Sumatran ware: Meal
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:270 input:270
@@ -3571,9 +3573,9 @@ msgid ""
 "producing food waste by throwing out starch when they don't have cassava "
 "leaves or eggs on stock and meal is needed."
 msgstr ""
-"Matavfall produceras som en biprodukt i era kök. Kök börjar också producera "
-"matavfall genom att slänga stärkelse när de inte har kassava-blad eller ägg "
-"i lager och måltider behöver tillagas."
+"Matavfall uppstår som en biprodukt i köken. När det saknas maniokblad och "
+"ägg i lagret men en måltid behövs kastar köken också stärkelse och "
+"producerar matavfall."
 
 #. TRANSLATORS: Helptext for a Sumatran ware: Palm Wine
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:288 input:288
@@ -3583,9 +3585,8 @@ msgid ""
 "Palm wine is consumed together with meal in your training sites and in deep "
 "mines. It is produced by winery and wineries need fully grown palms nearby."
 msgstr ""
-"Palmvin konsumeras tillsammans med måltider på era träningsplatser och i "
-"djupa gruvor. Det produceras av vingårdar och vingårdarna behöver fullvuxna "
-"palmer i närheten."
+"Palmvin förbrukas tillsammans med måltider på träningsplatserna och i djupa "
+"gruvor. Det produceras i vinerier som behöver fullvuxna palmer i närheten."
 
 #. TRANSLATORS: Helptext for a Sumatran ware: Raw Diamond
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:300 input:300
@@ -3644,6 +3645,9 @@ msgctxt "sumatran_ware"
 msgid "Copper ore can be smelted into copper in a furnace."
 msgstr "Kopparmalm kan smältas till koppar i en ugn."
 
+#. TRANSLATORS: Helptext for a Sumatran ware: Copper Ore, part 2
+#. TRANSLATORS: Helptext for a Sumatran ware: Iron Ore, part 2
+#. TRANSLATORS: Helptext for a Sumatran ware: Gold Ore, part 2
 #. TRANSLATORS: Helptext for a Sumatran ware: Copper Ore, part 2
 #. TRANSLATORS: Helptext for a Sumatran ware: Iron Ore, part 2
 #. TRANSLATORS: Helptext for a Sumatran ware: Gold Ore, part 2
@@ -4604,6 +4608,8 @@ msgstr ""
 #. TRANSLATORS: Helptext for a Sumatran ware: Iron, part 2
 #. TRANSLATORS: Helptext for a Sumatran ware: Copper, part 2
 #. TRANSLATORS: Helptext for a Sumatran ware: Iron, part 2
+#. TRANSLATORS: Helptext for a Sumatran ware: Copper, part 2
+#. TRANSLATORS: Helptext for a Sumatran ware: Iron, part 2
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:351
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:377 input:351
 #: input:377 standard
@@ -4662,6 +4668,12 @@ msgid ""
 msgstr ""
 "Fällningsyxan är ett verktyg för att fälla träd och används av skogshuggare."
 
+#. TRANSLATORS: Helptext for a Sumatran ware: Felling Ax, part 2
+#. TRANSLATORS: Helptext for a Sumatran ware: Hammer, part 2
+#. TRANSLATORS: Helptext for a Sumatran ware: Machete, part 2
+#. TRANSLATORS: Helptext for a Sumatran ware: Kitchen Tools, part 2
+#. TRANSLATORS: Helptext for a Sumatran ware: Fire Tongs, part 2
+#. TRANSLATORS: Helptext for a Sumatran ware: Buckets, part 2
 #. TRANSLATORS: Helptext for a Sumatran ware: Felling Ax, part 2
 #. TRANSLATORS: Helptext for a Sumatran ware: Hammer, part 2
 #. TRANSLATORS: Helptext for a Sumatran ware: Machete, part 2
@@ -6245,6 +6257,8 @@ msgstr "Vässstenar används av hantverkare och tillverkas i en enkel verkstad."
 #. TRANSLATORS: Helptext for a Sumatran ware: Gold Sheet
 #. TRANSLATORS: Helptext for a Sumatran ware: Copper Sheet
 #. TRANSLATORS: Helptext for a Sumatran ware: Gold Sheet
+#. TRANSLATORS: Helptext for a Sumatran ware: Copper Sheet
+#. TRANSLATORS: Helptext for a Sumatran ware: Gold Sheet
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:531
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:542 input:531
 #: input:542 standard
@@ -6264,7 +6278,7 @@ msgstr "Spjut är ett vanligt förekommande vapen för jägare och krigare."
 #: standard
 msgctxt "sumatran_ware"
 msgid "A basic piece of clothing for your warriors, hunters and chiefs."
-msgstr "Ett basplagg för dina krigare, jägare och hövdingar."
+msgstr "Ett grundläggande klädesplagg för dina krigare, jägare och hövdingar."
 
 #. TRANSLATORS: Helptext for a Sumatran ware: Warrior's Dress
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:570 input:570
@@ -6331,6 +6345,8 @@ msgstr ""
 "tillverkas i en rustningssmedja och används i ett träningsläger – "
 "tillsammans med måltider och palmvin – för att träna krigare i försvar."
 
+#. TRANSLATORS: Helptext for a Sumatran worker: Carrier (female)
+#. TRANSLATORS: Helptext for a Sumatran worker: Carrier (male)
 #. TRANSLATORS: Helptext for a Sumatran worker: Carrier (female)
 #. TRANSLATORS: Helptext for a Sumatran worker: Carrier (male)
 #. TRANSLATORS: Helptext for a Sumatran worker: Carrier (female)
@@ -6782,7 +6798,7 @@ msgstr "Odlar vass."
 #: standard
 msgctxt "sumatran_worker"
 msgid "Collects palm and cassava leaves."
-msgstr "Samlar palm- och kassavablad."
+msgstr "Samlar palmblad och maniokblad."
 
 #. TRANSLATORS: Helptext for a Sumatran worker: Shipwright
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:707 input:707
@@ -6819,6 +6835,8 @@ msgctxt "sumatran_worker"
 msgid "Produces meat, fish and crocodile skin."
 msgstr "Producerar kött, fisk och krokodilhud."
 
+#. TRANSLATORS: Helptext for a Sumatran worker: Farmer
+#. TRANSLATORS: Helptext for a Sumatran worker: Experienced Farmer
 #. TRANSLATORS: Helptext for a Sumatran worker: Farmer
 #. TRANSLATORS: Helptext for a Sumatran worker: Experienced Farmer
 #. TRANSLATORS: Helptext for a Sumatran worker: Farmer
@@ -7599,6 +7617,8 @@ msgstr "Upptäck resurser för gruvdrift."
 #. TRANSLATORS: Helptext for a Sumatran worker: Master Miner
 #. TRANSLATORS: Helptext for a Sumatran worker: Miner
 #. TRANSLATORS: Helptext for a Sumatran worker: Master Miner
+#. TRANSLATORS: Helptext for a Sumatran worker: Miner
+#. TRANSLATORS: Helptext for a Sumatran worker: Master Miner
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:787
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:794 input:787
 #: input:794 standard
@@ -7670,7 +7690,7 @@ msgstr "Vävda tyger."
 #: standard
 msgctxt "sumatran_worker"
 msgid "Dressmaker is an experienced weaver and produces clothing."
-msgstr "Klädsömmerskan är en erfaren väverska och tillverkar kläder."
+msgstr "Sömmerskan är en erfaren vävare och tillverkar kläder."
 
 #. TRANSLATORS: Helptext for a Sumatran worker: Coppersmith
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:873 input:873
@@ -8066,6 +8086,8 @@ msgstr ""
 #. TRANSLATORS: Helptext for a Sumatran immovable: Destroyed Building
 #. TRANSLATORS: Helptext for a Sumatran immovable: Ashes
 #. TRANSLATORS: Helptext for a Sumatran immovable: Destroyed Building
+#. TRANSLATORS: Helptext for a Sumatran immovable: Ashes
+#. TRANSLATORS: Helptext for a Sumatran immovable: Destroyed Building
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:891
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:898 input:891
 #: input:898 standard
@@ -8079,8 +8101,8 @@ msgid ""
 "Palm leaves can be picked up by a leaf gatherer and used as building "
 "material and for weaving cloth."
 msgstr ""
-"Palmblad kan plockas av en bladplockare och användas som byggmaterial och "
-"för att väva tyg."
+"Lövplockaren kan samla palmblad som används till byggmaterial och för att "
+"väva tyg."
 
 #. TRANSLATORS: Helptext for a Sumatran immovable: Cassava Plants (tiny)
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:912 input:912
@@ -8104,7 +8126,7 @@ msgstr "Dessa kassavaplantor blommar."
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:933 input:933
 #: standard
 msgid "These cassava plants are ready for harvesting."
-msgstr "Dessa kassava-plantor är redo för skörd."
+msgstr "Dessa maniokplantor är redo för skörd."
 
 #. TRANSLATORS: Helptext for a Sumatran immovable: Cassava Plants (harvested)
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:940 input:940
@@ -8113,8 +8135,7 @@ msgid ""
 "These cassava plants has been harvested. Your leaf gatherer can pick up some "
 "cassava leaves here."
 msgstr ""
-"Dessa kassavaplantor har skördats. Din lövplockare kan plocka några "
-"kassavablad här."
+"Dessa maniokplantor har skördats. Lövplockaren kan samla maniokblad här."
 
 #. TRANSLATORS: Helptext for a Sumatran immovable: Reed Field
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:947 input:947
@@ -8193,8 +8214,8 @@ msgid ""
 "This dipterocarpus tree is ready for harvesting tropical wood by a "
 "woodcutter. Other tribes can harvest it for normal logs."
 msgstr ""
-"Detta dipterocarpusträd är klart för skörd av tropiskt trä av en "
-"skogshuggare. Andra stammar kan skörda det för vanliga stockar."
+"Det här dipterokarpusträdet kan avverkas av en skogshuggare för att få "
+"tropiskt trä. Andra stammar kan avverka det för vanligt timmer."
 
 #. TRANSLATORS: Helptext for a Sumatran immovable: Ironwood Tree (Sapling)
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:1031 input:1031
@@ -8315,8 +8336,8 @@ msgid ""
 "Stone is a basic building material and can be dug up by a stone mine. You "
 "will also get some raw diamonds from the mine."
 msgstr ""
-"Sten är ett grundläggande byggmaterial och kan brytas i en stengruva. Du "
-"kommer också att få några rådiamanter från gruvan."
+"Sten är ett grundläggande byggmaterial som kan brytas i en stengruva. Gruvan "
+"ger också en del rådiamanter."
 
 #. TRANSLATORS: Helptext for a Sumatran resource indicator: Stones, part 2
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:1137 input:1137
@@ -8370,7 +8391,7 @@ msgstr ""
 #: standard
 msgctxt "sumatran_building"
 msgid "Part of tribal equinox prayer"
-msgstr "Del av stamens equinox-bön"
+msgstr "Del av stammens dagjämningsbön"
 
 #. TRANSLATORS: Purpose helptext for a Sumatran warehouse: Headquarters
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:1205 input:1205
@@ -8452,6 +8473,18 @@ msgstr ""
 "tre träslag, behöver han i genomsnitt %3$s, %4$s respektive %5$s för att "
 "fälla ett träd."
 
+#. TRANSLATORS: Performance helptext for a Sumatran production site: Woodcutter’s House, part 2
+#. TRANSLATORS: Performance helptext for a Sumatran production site: Palm Planter’s Hut, part 2
+#. TRANSLATORS: Performance helptext for a Sumatran production site: Jungle Preserver’s Hut, part 2
+#. TRANSLATORS: Performance helptext for a Sumatran production site: Stonecutter’s Hut, part 2
+#. TRANSLATORS: Performance helptext for a Sumatran production site: Water Carrier’s Hut, part 2
+#. TRANSLATORS: Performance helptext for a Sumatran production site: Hunter’s Tent, part 2
+#. TRANSLATORS: Performance helptext for a Sumatran production site: Hunter’s House, part 2
+#. TRANSLATORS: Performance helptext for a Sumatran production site: Water Carrier’s Hut, part 2
+#. TRANSLATORS: Performance helptext for a Sumatran production site: Winery, part 2
+#. TRANSLATORS: Performance helptext for a Sumatran training site: Hunting Camp, part 2
+#. TRANSLATORS: Performance helptext for a Sumatran production site: Ferry Yard, part 2
+#. TRANSLATORS: Performance helptext for a Sumatran production site: Shipyard, part 2
 #. TRANSLATORS: Performance helptext for a Sumatran production site: Woodcutter’s House, part 2
 #. TRANSLATORS: Performance helptext for a Sumatran production site: Palm Planter’s Hut, part 2
 #. TRANSLATORS: Performance helptext for a Sumatran production site: Jungle Preserver’s Hut, part 2
@@ -10908,8 +10941,8 @@ msgid ""
 "The building has 3 different working areas. Smallest for fishing, larger for "
 "hunting and the largest is not used by the worker in this type of building."
 msgstr ""
-"Byggnaden har tre olika arbetsområden. Det minsta för fiske, det större för "
-"jakt och det största används inte av arbetarna i denna typ av byggnad."
+"Byggnaden har tre arbetsområden. Det minsta är för fiske och det större för "
+"jakt. Det största används inte av arbetaren i den här typen av byggnad."
 
 #. TRANSLATORS: Performance helptext for a Sumatran production site: Hunter’s Tent, part 1
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:1328 input:1328
@@ -10945,8 +10978,8 @@ msgid ""
 "The building has 2 different working areas. Smaller for fishing and the "
 "larger for hunting."
 msgstr ""
-"Byggnaden har två olika arbetsutrymmen. Ett mindre för fiske och ett större "
-"för jakt."
+"Byggnaden har två arbetsområden, det mindre för fiske och det större för "
+"jakt."
 
 #. TRANSLATORS: Performance helptext for a Sumatran production site: Hunter’s House, part 1
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:1343 input:1343
@@ -11012,9 +11045,9 @@ msgid ""
 "its working area. By doing that it will consume approximately %2% logs, %3% "
 "buckets of water and %4% blocks of granite."
 msgstr ""
-"Byggnaden behöver cirka %1% för att förbättra bördigheten på alla fält i "
-"sitt arbetsområde. För att göra det kommer den att förbruka cirka %2% "
-"stockar, %3% hinkar med vatten och %4% granitblock."
+"Byggnaden behöver cirka %1% för att förbättra bördigheten på varje fält i "
+"sitt arbetsområde. Då förbrukar den cirka %2% stockar, %3% hinkar vatten och "
+"%4% granitblock."
 
 #. TRANSLATORS: Purpose helptext for a Sumatran production site: Scout’s Dwelling
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:1367 input:1367
@@ -11030,6 +11063,8 @@ msgctxt "sumatran_building"
 msgid "Produces reed."
 msgstr "Producerar vass."
 
+#. TRANSLATORS: Note helptext for a Sumatran production site: Reed Yard
+#. TRANSLATORS: Note helptext for a Sumatran production site: Ferry Yard
 #. TRANSLATORS: Note helptext for a Sumatran production site: Reed Yard
 #. TRANSLATORS: Note helptext for a Sumatran production site: Ferry Yard
 #. TRANSLATORS: Note helptext for a Sumatran production site: Reed Yard
@@ -11557,7 +11592,7 @@ msgstr "Kocken behöver i genomsnitt %1% för att laga 3 portioner stärkelse."
 #: standard
 msgctxt "sumatran_building"
 msgid "Produces meal."
-msgstr "Producerar mjöl."
+msgstr "Tillagar måltider."
 
 #. TRANSLATORS: Note helptext for a Sumatran production site: Kitchen
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:1458 input:1458
@@ -11568,9 +11603,8 @@ msgid ""
 "Otherwise your cook will start to throw out starch as food waste for your "
 "chicken farms."
 msgstr ""
-"Se till att du har kassavablad eller ägg i lager när det behövs mat. Annars "
-"kommer din kock att börja slänga stärkelse som matavfall till dina "
-"hönsgårdar."
+"Se till att det finns maniokblad eller ägg i lagret när en måltid behövs. "
+"Annars börjar kocken kasta stärkelse som matavfall till kycklingfarmerna."
 
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:1459 input:1459
 #: standard
@@ -11611,8 +11645,8 @@ msgid ""
 "The smelter needs %1% to produce one iron ingot, %2% to produce one copper "
 "ingot or %3% to produce one gold bar."
 msgstr ""
-"Smältverket behöver %1% för att producera en järnstång, %2% för att "
-"producera en kopparstång eller %3% för att producera en guldtacka."
+"Smältaren behöver %1% för att producera en järntacka, %2% för en koppartacka "
+"eller %3% för en guldtacka."
 
 #. TRANSLATORS: Purpose helptext for a Sumatran production site: Charcoal Kiln
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:1482 input:1482
@@ -11648,9 +11682,11 @@ msgid ""
 "The tribal chief needs %1% to recruit one soldier, to train one hunter or a "
 "new chief and %2% to gain one carrier."
 msgstr ""
-"Stamchefen behöver %1% rekrytera en soldat, utbilda en jägare eller en ny "
-"chef och %2% skaffa en bärare."
+"Stamhövdingen behöver %1% för att rekrytera en soldat, utbilda en jägare "
+"eller en ny hövding och %2% för att skaffa en transportör."
 
+#. TRANSLATORS: Purpose helptext for a Sumatran production site: Cassava Fields
+#. TRANSLATORS: Purpose helptext for a Sumatran production site: Cassava Plantation
 #. TRANSLATORS: Purpose helptext for a Sumatran production site: Cassava Fields
 #. TRANSLATORS: Purpose helptext for a Sumatran production site: Cassava Plantation
 #. TRANSLATORS: Purpose helptext for a Sumatran production site: Cassava Fields
@@ -12052,8 +12088,8 @@ msgid ""
 "The inexperienced resp. experienced farmer needs %1% resp. %2% on average to "
 "produce one cassava root."
 msgstr ""
-"Den oerfarna respektive erfarna jordbrukaren behöver i genomsnitt %1% "
-"respektive %2% för att producera en kassavarot."
+"Den oerfarna respektive erfarna bonden behöver i genomsnitt %1% respektive "
+"%2% för att producera en maniokrot."
 
 #. TRANSLATORS: Note helptext for a Sumatran production site: Cassava Plantation
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:1516 input:1516
@@ -12079,7 +12115,7 @@ msgstr "Bonden behöver i genomsnitt %1% för att producera en kassavarot."
 #: standard
 msgctxt "sumatran_building"
 msgid "Breeds chickens for eggs and meat."
-msgstr "Uppfödning av kycklingar för ägg och kött."
+msgstr "Föder upp kycklingar för ägg och kött."
 
 #. TRANSLATORS: Note helptext for a Sumatran production site: Chicken Farm
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:1526 input:1526
@@ -12105,7 +12141,7 @@ msgstr ""
 #: standard
 msgctxt "sumatran_building"
 msgid "Weaves cloth out of reed and palm leaves."
-msgstr "Vävde tyg av vass och palmblad."
+msgstr "Väver tyg av vass och palmblad."
 
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:1535 input:1535
 #: standard
@@ -12133,9 +12169,9 @@ msgid ""
 "meat, the ratio is 2 animals to one crocodile."
 msgstr ""
 "Om djuren inte lämnar träsket har du förmodligen byggt för många vägar runt "
-"träsket. Vägar kan blockera djuren från att lämna träsket. Av de fyra djuren "
-"som lämnar träsket är ett en krokodil. När ekonomin inte behöver kött är "
-"förhållandet två djur per krokodil."
+"det. Vägarna kan hindra djuren från att lämna träsket. Ett av fyra djur som "
+"lämnar träsket är en krokodil. När ekonomin inte behöver kött är "
+"förhållandet två andra djur per krokodil."
 
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:1545 input:1545
 #: standard
@@ -12144,8 +12180,8 @@ msgid ""
 "If your economy needs meat, there is one animal leaving the swamp in %1% on "
 "average. Otherwise it takes %2%."
 msgstr ""
-"Om din ekonomi behöver kött finns det ett djur som lämnar träsket i "
-"genomsnitt %1%. Annars tar det %2%."
+"Om ekonomin behöver kött lämnar i genomsnitt ett djur träsket på %1%. Annars "
+"tar det %2%."
 
 #. TRANSLATORS: Purpose helptext for a Sumatran production site: Coal Mine
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:1554 input:1554
@@ -12162,8 +12198,8 @@ msgid ""
 "This mine can’t be enhanced. You can use it as an alternative to your "
 "charcoal burners, when you have enough meal or lack of wood."
 msgstr ""
-"Denna gruva kan inte förbättras. Du kan använda den som ett alternativ till "
-"dina kolgrillar när du har tillräckligt med mjöl eller brist på ved."
+"Den här gruvan kan inte uppgraderas. Den kan ersätta kolugnarna om du har "
+"tillräckligt med måltider eller ont om ved."
 
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:1557
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:1567
@@ -12173,6 +12209,8 @@ msgctxt "sumatran_building"
 msgid "The miner needs %1% on average to produce one piece of ore."
 msgstr "Gruvarbetaren behöver i genomsnitt %1% för att producera en bit malm."
 
+#. TRANSLATORS: Purpose helptext for a Sumatran production site: Iron Mine
+#. TRANSLATORS: Purpose helptext for a Sumatran production site: Deep Iron Mine
 #. TRANSLATORS: Purpose helptext for a Sumatran production site: Iron Mine
 #. TRANSLATORS: Purpose helptext for a Sumatran production site: Deep Iron Mine
 #. TRANSLATORS: Purpose helptext for a Sumatran production site: Iron Mine
@@ -12959,6 +12997,8 @@ msgstr "Gruvarbetarna behöver i genomsnitt %1% för att producera en bit malm."
 #. TRANSLATORS: Purpose helptext for a Sumatran production site: Deep Gold Mine
 #. TRANSLATORS: Purpose helptext for a Sumatran production site: Copper-Gold Mine
 #. TRANSLATORS: Purpose helptext for a Sumatran production site: Deep Gold Mine
+#. TRANSLATORS: Purpose helptext for a Sumatran production site: Copper-Gold Mine
+#. TRANSLATORS: Purpose helptext for a Sumatran production site: Deep Gold Mine
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:1584
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:1594 input:1584
 #: input:1594 standard
@@ -12993,6 +13033,8 @@ msgstr ""
 "billigare. Gruvan har två program. Kan producera en högre andel guldmalm när "
 "guldmalm behövs. Tomma gruvor producerar främst guld när guld behövs."
 
+#. TRANSLATORS: Purpose helptext for a Sumatran production site: Stone Mine
+#. TRANSLATORS: Purpose helptext for a Sumatran production site: Deep Stone Mine
 #. TRANSLATORS: Purpose helptext for a Sumatran production site: Stone Mine
 #. TRANSLATORS: Purpose helptext for a Sumatran production site: Deep Stone Mine
 #. TRANSLATORS: Purpose helptext for a Sumatran production site: Stone Mine
@@ -13495,6 +13537,12 @@ msgctxt "sumatran_building"
 msgid "Complete training of one soldier takes %s on average."
 msgstr "En soldats fullständiga utbildning tar i genomsnitt %s."
 
+#. TRANSLATORS: Purpose helptext for a Sumatran military site: Guard Post
+#. TRANSLATORS: Purpose helptext for a Sumatran military site: Small Sentry
+#. TRANSLATORS: Purpose helptext for a Sumatran military site: Big Sentry
+#. TRANSLATORS: Purpose helptext for a Sumatran military site: Watchtower
+#. TRANSLATORS: Purpose helptext for a Sumatran military site: Fortified Tower
+#. TRANSLATORS: Purpose helptext for a Sumatran military site: Fort
 #. TRANSLATORS: Purpose helptext for a Sumatran military site: Guard Post
 #. TRANSLATORS: Purpose helptext for a Sumatran military site: Small Sentry
 #. TRANSLATORS: Purpose helptext for a Sumatran military site: Big Sentry
@@ -15574,6 +15622,11 @@ msgstr "Garrisons krigare för att utvidga ditt territorium."
 #. TRANSLATORS: Note helptext for a Sumatran military site: Big Sentry
 #. TRANSLATORS: Note helptext for a Sumatran military site: Watchtower
 #. TRANSLATORS: Note helptext for a Sumatran military site: Fort
+#. TRANSLATORS: Note helptext for a Sumatran military site: Guard Post
+#. TRANSLATORS: Note helptext for a Sumatran military site: Small Sentry
+#. TRANSLATORS: Note helptext for a Sumatran military site: Big Sentry
+#. TRANSLATORS: Note helptext for a Sumatran military site: Watchtower
+#. TRANSLATORS: Note helptext for a Sumatran military site: Fort
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:1664
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:1673
 #: addons/sumatran_tribe.wad/tribes/sumatran_tribe/units.lua:1682
@@ -16000,7 +16053,7 @@ msgstr "Matavfall"
 #: standard
 msgctxt "ware"
 msgid "Gold Sheet"
-msgstr "Guldark"
+msgstr "Guldplåt"
 
 #. TRANSLATORS: This is a ware name used in lists of wares
 #: addons/sumatran_tribe.wad/tribes/wares/palm_wine/init.lua:8 input:8 standard
@@ -16053,7 +16106,7 @@ msgstr "Krigarens klädsel"
 #: addons/sumatran_tribe.wad/tribes/wares/whetstone/init.lua:8 input:8 standard
 msgctxt "ware"
 msgid "Whetstone"
-msgstr "Whetstone"
+msgstr "Slipsten"
 
 #. TRANSLATORS: This is a worker name used in lists of workers
 #: addons/sumatran_tribe.wad/tribes/workers/armorsmith/init.lua:8 input:8
@@ -16085,7 +16138,7 @@ msgstr "Bärare (kvinna)"
 #: standard
 msgctxt "sumatran_worker"
 msgid "Carrier (male)"
-msgstr "Bärare (manlig)"
+msgstr "Bärare (man)"
 
 #. TRANSLATORS: This is a worker name used in lists of workers
 #: addons/sumatran_tribe.wad/tribes/workers/charcoal_burner/init.lua:8 input:8
@@ -16098,7 +16151,7 @@ msgstr "Kolbrännare"
 #: addons/sumatran_tribe.wad/tribes/workers/chief/init.lua:8 input:8 standard
 msgctxt "sumatran_worker"
 msgid "Chief"
-msgstr "Chef"
+msgstr "Hövding"
 
 #. TRANSLATORS: This is a worker name used in lists of workers
 #: addons/sumatran_tribe.wad/tribes/workers/cook/init.lua:8 input:8 standard

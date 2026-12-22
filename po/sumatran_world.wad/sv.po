@@ -4,16 +4,16 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2025
+# Daniel Nylander <po@danielnylander.se>, 2026
 #
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \"https://www.widelands.org/wiki/ReportingBugs/\"\n"
-"POT-Creation-Date: 2026-06-12 03:21+0200\n"
+"POT-Creation-Date: 2026-12-22 03:29+0100\n"
 "PO-Revision-Date: 2024-12-06 18:41+0000\n"
-"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2025\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/widelands/teams/35159/"
 "sv/)\n"
 "Language: sv\n"
@@ -32,9 +32,9 @@ msgid ""
 "trees do not grow on winter terrains. You need to transform the terrain by "
 "using terraform. This add-on should be used together with sumatran_tribe.wad."
 msgstr ""
-"Modifierar världen för Sumatras stam. Ändringarna påverkar även amasonerna. "
-"Tropiska träd växer inte på vintermarker. Du måste omvandla terrängen med "
-"hjälp av terraform. Detta tillägg ska användas tillsammans med "
+"Ändrar världen för den sumatranska stammen. Ändringarna påverkar även "
+"amasonerna. Tropiska träd växer inte i vinterterräng. Du behöver förändra "
+"terrängen med terraformation. Använd tillägget tillsammans med "
 "sumatran_tribe.wad."
 
 #: addons/sumatran_world.wad/crocodile/init.lua:7 input:7 standard
@@ -176,52 +176,52 @@ msgstr "Järnträd (trädplantor)"
 #: addons/sumatran_world.wad/immovables/palm_borassus/mature/init.lua:9 input:9
 #: standard
 msgid "Borassus Palm (Mature)"
-msgstr "Borassus-palm (mogen)"
+msgstr "Borassuspalm (mogen)"
 
 #: addons/sumatran_world.wad/immovables/palm_borassus/old/init.lua:9 input:9
 #: standard
 msgid "Borassus Palm (Old)"
-msgstr "Borassus palm (gammal)"
+msgstr "Borassuspalm (gammal)"
 
 #: addons/sumatran_world.wad/immovables/palm_borassus/old/init.lua:10 input:10
 #: standard
 msgid "Borassus Palm"
-msgstr "Borassus-palm"
+msgstr "Borassuspalm"
 
 #: addons/sumatran_world.wad/immovables/palm_borassus/pole/init.lua:9 input:9
 #: standard
 msgid "Borassus Palm (Pole)"
-msgstr "Borassus palm (stång)"
+msgstr "Borassuspalm (ung palm)"
 
 #: addons/sumatran_world.wad/immovables/palm_borassus/sapling/init.lua:9
 #: input:9 standard
 msgid "Borassus Palm (Sapling)"
-msgstr "Borassus-palm (ungt träd)"
+msgstr "Borassuspalm (ungt träd)"
 
 #: addons/sumatran_world.wad/immovables/palm_coconut/mature/init.lua:9 input:9
 #: standard
 msgid "Coconut Palm (Mature)"
-msgstr "Kokosnötpalm (mogen)"
+msgstr "Kokospalm (mogen)"
 
 #: addons/sumatran_world.wad/immovables/palm_coconut/old/init.lua:9 input:9
 #: standard
 msgid "Coconut Palm (Old)"
-msgstr "Kokosnötpalm (gammal)"
+msgstr "Kokospalm (gammal)"
 
 #: addons/sumatran_world.wad/immovables/palm_coconut/old/init.lua:10 input:10
 #: standard
 msgid "Coconut Palm"
-msgstr "Kokosnötpalm"
+msgstr "Kokospalm"
 
 #: addons/sumatran_world.wad/immovables/palm_coconut/pole/init.lua:9 input:9
 #: standard
 msgid "Coconut Palm (Pole)"
-msgstr "Kokosnötpalm (stång)"
+msgstr "Kokospalm (ung palm)"
 
 #: addons/sumatran_world.wad/immovables/palm_coconut/sapling/init.lua:9 input:9
 #: standard
 msgid "Coconut Palm (Sapling)"
-msgstr "Kokosnötpalm (trädplantor)"
+msgstr "Kokospalm (ung planta)"
 
 #: addons/sumatran_world.wad/immovables/palm_date/mature/init.lua:9 input:9
 #: standard
@@ -241,7 +241,7 @@ msgstr "Dadelpalm"
 #: addons/sumatran_world.wad/immovables/palm_date/pole/init.lua:9 input:9
 #: standard
 msgid "Date Palm (Pole)"
-msgstr "Dadelpalm (stång)"
+msgstr "Dadelpalm (ung palm)"
 
 #: addons/sumatran_world.wad/immovables/palm_date/sapling/init.lua:9 input:9
 #: standard
@@ -251,27 +251,27 @@ msgstr "Dadelpalm (ungt träd)"
 #: addons/sumatran_world.wad/immovables/palm_oil/mature/init.lua:9 input:9
 #: standard
 msgid "Oil Palm (Mature)"
-msgstr "Oljeplanta (mogen)"
+msgstr "Oljepalm (mogen)"
 
 #: addons/sumatran_world.wad/immovables/palm_oil/old/init.lua:9 input:9
 #: standard
 msgid "Oil Palm (Old)"
-msgstr "Oljeplanta (gammal)"
+msgstr "Oljepalm (gammal)"
 
 #: addons/sumatran_world.wad/immovables/palm_oil/old/init.lua:10 input:10
 #: standard
 msgid "Oil Palm"
-msgstr "Oljeplanta"
+msgstr "Oljepalm"
 
 #: addons/sumatran_world.wad/immovables/palm_oil/pole/init.lua:9 input:9
 #: standard
 msgid "Oil Palm (Pole)"
-msgstr "Oljeplanta (stång)"
+msgstr "Oljepalm (ung palm)"
 
 #: addons/sumatran_world.wad/immovables/palm_oil/sapling/init.lua:9 input:9
 #: standard
 msgid "Oil Palm (Sapling)"
-msgstr "Oljepalm (trädplantor)"
+msgstr "Oljepalm (ung planta)"
 
 #: addons/sumatran_world.wad/immovables/palm_roystonea/mature/init.lua:9
 #: input:9 standard
@@ -291,7 +291,7 @@ msgstr "Roystonea regia-palm"
 #: addons/sumatran_world.wad/immovables/palm_roystonea/pole/init.lua:9 input:9
 #: standard
 msgid "Roystonea regia Palm (Pole)"
-msgstr "Roystonea regia-palm (stång)"
+msgstr "Roystonea regia-palm (ung palm)"
 
 #: addons/sumatran_world.wad/immovables/palm_roystonea/sapling/init.lua:9
 #: input:9 standard
@@ -320,13 +320,13 @@ msgstr "Gummiträd"
 #: addons/sumatran_world.wad/immovables/rubber/pole/init.lua:10 input:10
 #: standard
 msgid "Rubber Tree (Pole)"
-msgstr "Gummiträd (stång)"
+msgstr "Gummiträd (ung palm)"
 
 #. TRANSLATORS:  This is an Amazon rare tree.
 #: addons/sumatran_world.wad/immovables/rubber/sapling/init.lua:10 input:10
 #: standard
 msgid "Rubber Tree (Sapling)"
-msgstr "Gummiträd (trädplantor)"
+msgstr "Gummiträd (ung planta)"
 
 #: addons/sumatran_world.wad/rhinoceros/init.lua:7 input:7 standard
 msgid "Rhinoceros"

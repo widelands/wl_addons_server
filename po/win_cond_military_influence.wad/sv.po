@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \"https://www.widelands.org/wiki/ReportingBugs/\"\n"
-"POT-Creation-Date: 2026-11-15 03:29+0100\n"
+"POT-Creation-Date: 2026-12-22 03:29+0100\n"
 "PO-Revision-Date: 2026-05-24 08:16+0000\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/widelands/teams/35159/"
@@ -172,7 +172,7 @@ msgstr "Slutpoängen är det viktade geometriska medelvärdet av fyra delpoäng:
 #: addons/win_cond_military_influence.wad/functions.lua:199 input:199 input:233
 #: standard
 msgid "the total owned area"
-msgstr "den totala ägda arealen"
+msgstr "den sammanlagda ägda ytan"
 
 #: addons/win_cond_military_influence.wad/functions.lua:200 input:200 standard
 msgid "the sum of conquer areas of military sites"
@@ -238,14 +238,14 @@ msgid ""
 "between around 2.7 for rookies and around 30 for heroes for the official "
 "tribes."
 msgstr ""
-"Soldaternas effektiva styrka skiljer sig mellan klanerna. I de officiella "
-"klanerna ligger den ungefär mellan 2,7 för nybörjare och 30 för hjältar."
+"Soldaternas effektiva styrka skiljer sig mellan stammarna. För de officiella "
+"stammarna ligger den ungefär mellan 2,7 för nybörjare och 30 för hjältar."
 
 #: addons/win_cond_military_influence.wad/functions.lua:227 input:227 input:262
 #: standard
 #, lua-format
 msgid "Effective strength of soldiers of the %s tribe:"
-msgstr "Effektiv styrka hos soldater i klanen %s:"
+msgstr "Effektiv styrka hos soldater i stammen %s:"
 
 #: addons/win_cond_military_influence.wad/functions.lua:230 input:230 input:265
 #: standard
@@ -298,9 +298,9 @@ msgid ""
 "comparison between different tribes more realistic, but the soldier "
 "statistics rewards training more."
 msgstr ""
-"Två slags soldatpoäng används eftersom effektiv styrka ger en mer realistisk "
-"jämförelse mellan olika klaner, medan soldatstatistiken premierar träning "
-"mer."
+"Två slags soldatpoäng används eftersom den effektiva styrkan gör jämförelser "
+"mellan olika stammar mer realistiska, medan soldatstatistiken premierar "
+"träning mer."
 
 #: addons/win_cond_military_influence.wad/functions.lua:253 input:253 input:314
 #: standard
@@ -609,7 +609,7 @@ msgid ""
 "doesn’t fit here."
 msgstr ""
 "Avdragen minskar linjärt med avståndet. Den exakta beräkningen finns i "
-"helpers.lua i tilläggets katalog, eftersom den inte ryms här."
+"helpers.lua i tilläggets katalog och får inte plats här."
 
 #: input:318 standard
 msgid ""

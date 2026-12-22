@@ -5,16 +5,16 @@
 #
 # Translators:
 # D M <kamera001dm@gmail.com>, 2023
-# Daniel Nylander <po@danielnylander.se>, 2025
+# Daniel Nylander <po@danielnylander.se>, 2026
 #
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \"https://www.widelands.org/wiki/ReportingBugs/\"\n"
-"POT-Creation-Date: 2026-06-12 03:18+0200\n"
+"POT-Creation-Date: 2026-12-22 03:18+0100\n"
 "PO-Revision-Date: 2021-10-06 10:02+0000\n"
-"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2025\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/widelands/teams/35159/"
 "sv/)\n"
 "Language: sv\n"
@@ -59,7 +59,7 @@ msgstr[1] "%1% enheter av %2% har levererats till din byggnad \"%3%\"."
 #: addons/SP_Scenario_Along_the_River.wad/SP_Scenarios/Along_The_River.wmf/scripting/functions.lua:62
 #: input:60 input:62 standard
 msgid "Transport"
-msgstr "Transportkvitto"
+msgstr "Transport"
 
 #: addons/SP_Scenario_Along_the_River.wad/SP_Scenarios/Along_The_River.wmf/scripting/init.lua:210
 #: input:210 standard
@@ -80,7 +80,7 @@ msgid ""
 "Four more shovels for removing the swamps have been collected at the "
 "warehouse."
 msgstr ""
-"Ytterligare fyra spadar för att ta bort träsken har samlats in i "
+"Ytterligare fyra spadar för att röja sumpmarken har samlats in i "
 "lagerbyggnaden."
 
 #: addons/SP_Scenario_Along_the_River.wad/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:7
@@ -96,7 +96,7 @@ msgstr "Besegra Törvers arméer"
 #: addons/SP_Scenario_Along_the_River.wad/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:10
 #: input:10 standard
 msgid "Törver is the enemy in the north, who is fighting under the red banner."
-msgstr "Törver är fienden i norr, som kämpar under den röda baneren."
+msgstr "Törver är fienden i norr och strider under den röda fanan."
 
 #: addons/SP_Scenario_Along_the_River.wad/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:16
 #: input:16 standard
@@ -153,9 +153,9 @@ msgid ""
 "will need it as a basis for further exploration. Furthermore we could use it "
 "to store some gold that we will mine from the surrounding hills."
 msgstr ""
-"Bygg en lagerbyggnad nära den erövrade piratvakten vid bäcken. Vi kommer att "
-"behöva det som bas för vidare utforskning. Dessutom kan vi använda det för "
-"att förvara guld som vi kommer att bryta i de omgivande bergen."
+"Bygg en lagerbyggnad nära den erövrade piratvaktposten vid bäcken. Vi "
+"behöver den som bas för vidare utforskning. Där kan vi också lagra guld som "
+"vi bryter i de omgivande kullarna."
 
 #: addons/SP_Scenario_Along_the_River.wad/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:43
 #: addons/SP_Scenario_Along_the_River.wad/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:52
@@ -180,8 +180,7 @@ msgstr ""
 msgid ""
 "They will be handed out to additional volunteers for drying up the swamps."
 msgstr ""
-"De kommer att delas ut till ytterligare volontärer för att torrlägga "
-"träskmarkerna."
+"De kommer att delas ut till fler frivilliga som ska torrlägga träskmarkerna."
 
 #: addons/SP_Scenario_Along_the_River.wad/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:61
 #: addons/SP_Scenario_Along_the_River.wad/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:93
@@ -200,13 +199,12 @@ msgid ""
 "Free our neighbourhood from the pirate menace. The pirates are fighting "
 "under the grey banner."
 msgstr ""
-"Befria vårt grannskap från pirathotet. Piraterna strider under den grå "
-"baneren."
+"Befria vårt närområde från pirathotet. Piraterna strider under grå fana."
 
 #: addons/SP_Scenario_Along_the_River.wad/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:70
 #: input:70 standard
 msgid "Free our scout from the pirates"
-msgstr "Frita vår spanare från piraterna"
+msgstr "Frige vår spejare från piraterna"
 
 #: addons/SP_Scenario_Along_the_River.wad/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:72
 #: input:72 standard
@@ -234,8 +232,8 @@ msgid ""
 "Hjalmar is the enemy north of the former pirates, who is fighting under the "
 "green banner."
 msgstr ""
-"Hjalmar är fienden norr om de före detta piraterna, som kämpar under den "
-"gröna baneren."
+"Hjalmar är fienden norr om de före detta piraterna och strider under grön "
+"fana."
 
 #: addons/SP_Scenario_Along_the_River.wad/SP_Scenarios/Along_The_River.wmf/scripting/objectives.lua:88
 #: input:88 standard
@@ -253,8 +251,8 @@ msgid ""
 "Runar is the enemy south-east of the former pirates, who is fighting under "
 "the yellow banner."
 msgstr ""
-"Runar är fienden sydöst om de före detta piraterna, som kämpar under den "
-"gula baneren."
+"Runar är fienden sydöst om de före detta piraterna och strider under gul "
+"fana."
 
 #: addons/SP_Scenario_Along_the_River.wad/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:10
 #: addons/SP_Scenario_Along_the_River.wad/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:26
@@ -319,8 +317,8 @@ msgid ""
 "have been in war with him before the pirates occupied the eastern area. His "
 "strength is based on his vast industry and large armies."
 msgstr ""
-"Över floden ligger det välmående landet som styrs av den mystiske kungen "
-"Runar. Vi har varit i krig med honom innan piraterna ockuperade det östra "
+"På andra sidan floden ligger det välmående landet som styrs av den mystiske "
+"kung Runar. Vi låg i krig med honom innan piraterna ockuperade det östra "
 "området. Hans styrka bygger på hans omfattande industri och stora arméer."
 
 #: addons/SP_Scenario_Along_the_River.wad/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:20
@@ -330,9 +328,9 @@ msgid ""
 "chieftain Hjalmar. They have had a long time of preparement to build up "
 "their deterring armies."
 msgstr ""
-"Området bortom piraterna tillhör en utvecklad stam som leds av sin mäktiga "
-"hövding Hjalmar. De har haft lång tid på sig att förbereda sig för att bygga "
-"upp sina avskräckande arméer."
+"Området bortom piraterna tillhör en utvecklad stam under ledning av den "
+"mäktige hövdingen Hjalmar. De har haft lång tid på sig att bygga upp sina "
+"avskräckande arméer."
 
 #: addons/SP_Scenario_Along_the_River.wad/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:22
 #: input:22 standard
@@ -457,8 +455,8 @@ msgid ""
 "Sire, our men have located an isolated enemy pirate sentry. The abandoned "
 "huts indicate that there is gold nearby."
 msgstr ""
-"Sire, våra män har lokaliserat en isolerad fiendepiratvakt. De övergivna "
-"hyddorna tyder på att det finns guld i närheten."
+"Sire, våra män har hittat en isolerad piratvaktpost. De övergivna hyddorna "
+"tyder på att det finns guld i närheten."
 
 #: addons/SP_Scenario_Along_the_River.wad/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:64
 #: input:64 standard
@@ -485,9 +483,9 @@ msgid ""
 "have been looted from the gold diggers’ huts nearby. This gold ore will be "
 "transported to our headquarters."
 msgstr ""
-"Sire, vi har hittat 25 enheter guldmalm inne i piratvaktposten. De kan ha "
-"plundrats från guldgrävarna i hyddorna i närheten. Denna guldmalm kommer att "
-"transporteras till vårt högkvarter."
+"Sire, vi har hittat 25 enheter guldmalm i piratvaktposten. Malmen kan ha "
+"plundrats från guldgrävarnas hyddor i närheten. Den kommer att transporteras "
+"till vårt högkvarter."
 
 #: addons/SP_Scenario_Along_the_River.wad/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:73
 #: input:73 standard
@@ -527,9 +525,9 @@ msgid ""
 "we will not have removed the swamps before the next wet season. If you bring "
 "more shovels to the new warehouse then more volunteers will join in."
 msgstr ""
-"Herr, alla spadar har delats ut, men om vi fortsätter i denna takt kommer vi "
-"inte att ha rensat bort träsken innan nästa regnperiod. Om ni tar med fler "
-"spadar till den nya lagerbyggnaden kommer fler frivilliga att delta."
+"Sire, alla spadar har delats ut, men om vi fortsätter i den här takten "
+"hinner vi inte röja bort träskmarkerna före nästa regnperiod. Om du tar med "
+"fler spadar till den nya lagerbyggnaden ansluter sig fler frivilliga."
 
 #: addons/SP_Scenario_Along_the_River.wad/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:94
 #: input:94 standard
@@ -587,8 +585,7 @@ msgid ""
 "direction they have escaped."
 msgstr ""
 "Sire, tack vare våra framgångsrika insatser för att driva bort piraterna har "
-"många av dem flytt och flyttat iväg i små båtar. Det är okänt i vilken "
-"riktning de har flykt."
+"många av dem flytt i små båtar. Vi vet inte åt vilket håll de tog sig."
 
 #: addons/SP_Scenario_Along_the_River.wad/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:118
 #: input:118 standard
@@ -602,9 +599,9 @@ msgid ""
 "decipher the strange language in Törver’s descriptions that we had found in "
 "his headquarters. From now on we are able to build shipyards."
 msgstr ""
-"Ers höghet, efter långa studier och forskning har våra vise män äntligen "
-"lyckats dechiffrera det märkliga språket i Törvers beskrivningar som vi "
-"hittade i hans högkvarter. Från och med nu kan vi bygga skeppsvarv."
+"Sire, efter långa studier och mycket forskning har våra vise män äntligen "
+"lyckats tyda det märkliga språket i Törvers beskrivningar som vi fann i hans "
+"högkvarter. Nu kan vi bygga skeppsvarv."
 
 #: addons/SP_Scenario_Along_the_River.wad/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:124
 #: input:124 standard
@@ -658,8 +655,8 @@ msgid ""
 "Sire, our scout has returned to our territory, and he has shown us the road "
 "through the swamps towards Hjalmar."
 msgstr ""
-"Ers höghet. vår spanare har återvänt till vårt territorium och han har visat "
-"oss vägen genom träsken mot Hjalmar."
+"Sire, vår spejare har återvänt till vårt territorium och visat oss vägen "
+"genom träskmarkerna mot Hjalmar."
 
 #: addons/SP_Scenario_Along_the_River.wad/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:142
 #: input:142 standard
@@ -708,9 +705,8 @@ msgid ""
 "conquered our rivalling tribes, but you have also captured the hearts of "
 "your loving people."
 msgstr ""
-"Du har uppnått alla mål och besegrat alla våra fiender. Du har inte bara "
-"erövrat våra rivaliserande stammar, utan också vunnit hjärtat hos ditt "
-"kärleksfulla folk."
+"Du har uppnått alla mål och besegrat alla våra fiender. Du har både erövrat "
+"våra rivaliserande stammar och vunnit ditt folks hjärtan."
 
 #: addons/SP_Scenario_Along_the_River.wad/SP_Scenarios/Along_The_River.wmf/scripting/texts.lua:162
 #: input:162 standard

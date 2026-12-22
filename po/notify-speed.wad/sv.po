@@ -4,16 +4,16 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2025
+# Daniel Nylander <po@danielnylander.se>, 2026
 #
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \"https://www.widelands.org/wiki/ReportingBugs/\"\n"
-"POT-Creation-Date: 2026-06-12 03:20+0200\n"
+"POT-Creation-Date: 2026-12-22 03:29+0100\n"
 "PO-Revision-Date: 2024-08-11 12:06+0000\n"
-"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2025\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/widelands/teams/35159/"
 "sv/)\n"
 "Language: sv\n"
@@ -35,11 +35,11 @@ msgstr ""
 
 #: addons/notify-speed.wad/init.lua:15 input:15 standard
 msgid "Speed Down on Notify Disabled"
-msgstr "Sänk hastigheten vid inaktiverad avisering"
+msgstr "Hastighetssänkning vid avisering avstängd"
 
 #: addons/notify-speed.wad/init.lua:15 input:15 standard
 msgid "Speed Down on Notify Enabled"
-msgstr "Sänk hastigheten vid aktiverad avisering"
+msgstr "Hastighetssänkning vid avisering aktiverad"
 
 #: addons/notify-speed.wad/init.lua:17 input:17 standard
 msgid ""
@@ -68,4 +68,4 @@ msgstr "Växla till läget \"Sänk hastigheten vid avisering\""
 #: addons/notify-speed.wad/init.lua:42 input:42 standard
 msgid ""
 "Toggle whether to speed the game down when a new notification is received."
-msgstr "Växla mellan att sakta ner spelet när en ny avisering tas emot."
+msgstr "Välj om spelet ska sakta ner när en ny avisering kommer."

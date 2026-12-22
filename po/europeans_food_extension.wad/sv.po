@@ -5,16 +5,16 @@
 #
 # Translators:
 # D M <kamera001dm@gmail.com>, 2025
-# Daniel Nylander <po@danielnylander.se>, 2025
+# Daniel Nylander <po@danielnylander.se>, 2026
 #
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \"https://www.widelands.org/wiki/ReportingBugs/\"\n"
-"POT-Creation-Date: 2026-12-21 03:23+0100\n"
+"POT-Creation-Date: 2026-12-22 03:23+0100\n"
 "PO-Revision-Date: 2025-03-29 14:10+0000\n"
-"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2025\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/widelands/teams/35159/"
 "sv/)\n"
 "Language: sv\n"
@@ -456,7 +456,7 @@ msgstr "producerar ull"
 #: input:135 input:170 standard
 msgctxt "europeans_building"
 msgid "producing meat and leather"
-msgstr "produktion av kött och läder"
+msgstr "producerar kött och läder"
 
 #. TRANSLATORS: Completed/Skipped/Did not start raising pigs because ...
 #: addons/europeans_food_extension.wad/4_productionsites_agricultur/animal_farm_advanced/init.lua:192
@@ -464,7 +464,7 @@ msgstr "produktion av kött och läder"
 #: input:112 input:192 standard
 msgctxt "europeans_building"
 msgid "producing meat"
-msgstr "köttproduktion"
+msgstr "producerar kött"
 
 #. TRANSLATORS: Completed/Skipped/Did not start producing fish because ...
 #: addons/europeans_food_extension.wad/4_productionsites_agricultur/animal_farm_advanced/init.lua:214
@@ -531,7 +531,7 @@ msgstr "skörd"
 #: input:129 input:132 standard
 msgctxt "europeans_building"
 msgid "pausing production because output not needed yet"
-msgstr "pausa produktionen eftersom produktionen ännu inte behövs"
+msgstr "pausar produktionen eftersom varan ännu inte behövs"
 
 #. TRANSLATORS: Completed/Skipped/Did not start planting barley because ...
 #: addons/europeans_food_extension.wad/4_productionsites_agricultur/farm_big_advanced/init.lua:141
@@ -677,9 +677,7 @@ msgctxt "empire_building"
 msgid ""
 "The fisher working out of this fisher’s house can’t find any fish in his "
 "work area."
-msgstr ""
-"Fiskaren som arbetar från detta fiskarhus kan inte hitta någon fisk i sitt "
-"arbetsområde."
+msgstr "Fiskaren vid detta hus hittar ingen fisk i sitt arbetsområde."
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/europeans_food_extension.wad/4_productionsites_collectors/fishers_hut_basic/init.lua:9
@@ -747,9 +745,7 @@ msgctxt "europeans_building"
 msgid ""
 "The hunter working out of this hunter’s house can’t find any game in his "
 "work area."
-msgstr ""
-"Jägaren som arbetar från detta jägars hus kan inte hitta något vilt i sitt "
-"arbetsområde."
+msgstr "Jägaren vid denna stuga hittar inget vilt i sitt arbetsområde."
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/europeans_food_extension.wad/4_productionsites_collectors/hunters_hut_basic/init.lua:9
@@ -784,6 +780,11 @@ msgctxt "europeans_building"
 msgid "Basic Coal Mine"
 msgstr "Grundläggande kolgruva"
 
+#. TRANSLATORS: Completed/Skipped/Did not start mining coal because ...
+#. TRANSLATORS: Completed/Skipped/Did not start mining gold because ...
+#. TRANSLATORS: Completed/Skipped/Did not start mining iron because ...
+#. TRANSLATORS: Completed/Skipped/Did not start mining marble because ...
+#. TRANSLATORS: Completed/Skipped/Did not start mining iron because ...
 #. TRANSLATORS: Completed/Skipped/Did not start mining coal because ...
 #. TRANSLATORS: Completed/Skipped/Did not start mining gold because ...
 #. TRANSLATORS: Completed/Skipped/Did not start mining iron because ...
@@ -1900,7 +1901,7 @@ msgstr "marmorbrytning"
 #: input:97 input:100 input:101 input:108 input:109 standard
 msgctxt "europeans_building"
 msgid "mining ore"
-msgstr "gruvmalm"
+msgstr "bryter malm"
 
 #: addons/europeans_food_extension.wad/4_productionsites_mining_with_food/goldmine_basic/init.lua:126
 #: addons/europeans_food_extension.wad/4_productionsites_mining_with_food/goldmine_level_1/init.lua:118
@@ -2052,7 +2053,7 @@ msgstr "Ingen marmor"
 #: addons/europeans_food_extension.wad/4_productionsites_mining_with_food/stonemine_level_3/init.lua:108
 #: input:108 input:127 input:137 standard
 msgid "Main marble Vein Exhausted"
-msgstr "Huvudmarmorådern uttömd"
+msgstr "Huvudådern av marmor är uttömd"
 
 #: addons/europeans_food_extension.wad/4_productionsites_mining_with_food/stonemine_basic/init.lua:139
 #: addons/europeans_food_extension.wad/4_productionsites_mining_with_food/stonemine_level_2/init.lua:129
@@ -2115,7 +2116,7 @@ msgstr ""
 #: input:9 standard
 msgctxt "europeans_building"
 msgid "Advanced Bakery"
-msgstr "Avancerad bageri"
+msgstr "Avancerat bageri"
 
 #. TRANSLATORS: Completed/Skipped/Did not start Baking bread because ...
 #: addons/europeans_food_extension.wad/5_productionsites_food/bakery_advanced/init.lua:77
@@ -2152,7 +2153,7 @@ msgstr "Grundläggande bageri"
 #: input:9 standard
 msgctxt "europeans_building"
 msgid "Advanced Brewery"
-msgstr "Avancerad bryggeri"
+msgstr "Avancerat bryggeri"
 
 #. TRANSLATORS: Completed/Skipped/Did not start brewing beer because ...
 #: addons/europeans_food_extension.wad/5_productionsites_food/brewery_advanced/init.lua:78
@@ -2192,7 +2193,7 @@ msgstr "Grundläggande bryggeri"
 #: input:9 standard
 msgctxt "europeans_building"
 msgid "Advanced Brewery and Winery"
-msgstr "Avancerad bryggeri- och vingårdsteknik"
+msgstr "Avancerat bryggeri och vineri"
 
 #. TRANSLATORS: Completed/Skipped/Did not start making wine because ...
 #: addons/europeans_food_extension.wad/5_productionsites_food/brewery_winery/init.lua:120
@@ -2673,6 +2674,8 @@ msgstr "Matmarknad"
 #. TRANSLATORS: Completed/Skipped/Did not start trading because ...
 #. TRANSLATORS: Completed/Skimealpped/Did not start trading because ...
 #. TRANSLATORS: Completed/Skipped/Did not start trading because ...
+#. TRANSLATORS: Completed/Skimealpped/Did not start trading because ...
+#. TRANSLATORS: Completed/Skipped/Did not start trading because ...
 #: addons/europeans_food_extension.wad/6_tradingsites/market_big_food/init.lua:62
 #: addons/europeans_food_extension.wad/6_tradingsites/market_big_food/init.lua:115
 #: addons/europeans_food_extension.wad/6_tradingsites/market_big_food/init.lua:127
@@ -2732,7 +2735,7 @@ msgstr "Jordbruksmarknaden"
 
 #: addons/europeans_food_extension.wad/addon:2 input:7 standard
 msgid "Europeans Tribe (Food Extension)"
-msgstr "Europeiska stammen (matförlängning)"
+msgstr "Den europeiska stammen (livsmedelstillägg)"
 
 #: addons/europeans_food_extension.wad/addon:3 input:6 standard
 msgid ""
@@ -2751,7 +2754,7 @@ msgstr "Mark McWire"
 #: addons/europeans_food_extension.wad/tribes/initialization/init.lua:12
 #: input:12 standard
 msgid "Europeans (Food Extension)"
-msgstr "Européer (matförlängning)"
+msgstr "Européer (livsmedelstillägg)"
 
 #: addons/europeans_food_extension.wad/tribes/initialization/init.lua:13
 #: input:13 standard
@@ -2808,8 +2811,8 @@ msgid ""
 "European lumberjacks fell the trees; foresters take care of the supply of "
 "trees. Logs are also used by the charcoal kiln, the shipyard and the sawmill."
 msgstr ""
-"Europeiska skogsarbetare fäller träden; skogsvaktare sköter om tillgången på "
-"träd. Stockarna används också av kolugnen, skeppsvarvet och sågverket."
+"Europeiska skogshuggare fäller träden och skogsvaktare ser till att det "
+"finns träd. Stockarna används också av kolugnen, skeppsvarvet och sågverket."
 
 #. TRANSLATORS: Helptext for an Europeans ware: Planks, part 1
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:121
@@ -2928,8 +2931,8 @@ msgid ""
 "The Europeans produces grout in lime kiln or stonemasons house out of "
 "granite and water."
 msgstr ""
-"Européerna tillverkar murbruk i kalkugnar eller stenhuggarnas hus av granit "
-"och vatten."
+"Européerna tillverkar murbruk av granit och vatten i kalkugnar eller "
+"stenhuggarhus."
 
 #. TRANSLATORS: Helptext for an Europeans ware: Clay, part 1
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:222
@@ -2960,8 +2963,8 @@ msgid ""
 "The Europeans produces bricks in lime kiln or stonemasons house out of clay, "
 "granite and water."
 msgstr ""
-"Européerna tillverkar tegelstenar i kalkugnar eller stenhuggares hus av "
-"lera, granit och vatten."
+"Européerna tillverkar tegel av lera, granit och vatten i kalkugnar eller "
+"stenhuggarhus."
 
 #. TRANSLATORS: Helptext for an Europeans ware: Marble
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:247
@@ -3072,8 +3075,8 @@ msgid ""
 "These grapes are the base for a tasty wine. They are harvested in a advanced "
 "farm and processed in a winery."
 msgstr ""
-"Dessa druvor är basen för ett välsmakande vin. De skördas på en modern gård "
-"och bearbetas i en vingård."
+"Dessa druvor är grunden till ett gott vin. De skördas på en avancerad gård "
+"och bearbetas i ett vineri."
 
 #. TRANSLATORS: Helptext for an Europeans ware: Barley Flour
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:351
@@ -3083,8 +3086,7 @@ msgid ""
 "Barley flour is produced by the mill out of barley and is needed in the "
 "bakery to produce biscuit."
 msgstr ""
-"Kornmjöl produceras av kvarnen av korn och behövs i bageriet för att "
-"tillverka kex."
+"Korn mals till kornmjöl i kvarnen. Det behövs i bageriet för att baka kex."
 
 #. TRANSLATORS: Helptext for an Europeans ware: Oat Flour
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:360
@@ -3094,8 +3096,7 @@ msgid ""
 "Oat flour is produced by the mill out of oat and is needed in the bakery to "
 "produce biscuit."
 msgstr ""
-"Havremjöl produceras av kvarnen av havre och behövs i bageriet för att "
-"tillverka kex."
+"Havre mals till havremjöl i kvarnen. Det behövs i bageriet för att baka kex."
 
 #. TRANSLATORS: Helptext for an Europeans ware: Rye Flour
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:369
@@ -3127,8 +3128,8 @@ msgid ""
 "Bread are produced in a bakery out of water and flour. Basic miners consume "
 "bread."
 msgstr ""
-"Bröd tillverkas i ett bageri av vatten och mjöl. Grundläggande gruvarbetare "
-"konsumerar bröd."
+"Bröd bakas av vatten och mjöl i ett bageri. Gruvarbetare på grundnivå äter "
+"bröd."
 
 #. TRANSLATORS: Helptext for a Europeans ware: Honey Bread
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:396
@@ -3158,8 +3159,8 @@ msgstr ""
 msgctxt "europeans_ware"
 msgid "It is produced in a winery out of grape. Advanced miners consume wine."
 msgstr ""
-"Den produceras i en vingård av druvor. Avancerade gruvarbetare konsumerar "
-"vin."
+"Vinet framställs av druvor i ett vineri. Gruvarbetare på avancerad nivå "
+"dricker vin."
 
 #. TRANSLATORS: Helptext for an Europeans ware: Meat, part 1
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:426
@@ -3202,8 +3203,8 @@ msgid ""
 "Mead is produced by breweries out of water, barley and honey. Normal miners "
 "consume mead."
 msgstr ""
-"Mjöd tillverkas av bryggerier av vatten, korn och honung. Vanliga "
-"gruvarbetare dricker mjöd."
+"Bryggerier tillverkar mjöd av vatten, korn och honung. Gruvarbetare på "
+"normal nivå dricker mjöd."
 
 #. TRANSLATORS: Helptext for an Europeans ware: Strong Beer
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:462
@@ -3258,9 +3259,9 @@ msgid ""
 "A meal is made out of pitta bread, strong beer/wine and fish/meat in a big "
 "inn. This substantial food is exactly what workers in a deeper mine need."
 msgstr ""
-"En måltid består av pitabröd, stark öl/vin och fisk/kött på ett stort "
-"värdshus. Denna näringsrika mat är precis vad arbetarna i en djupare gruva "
-"behöver."
+"På ett stort värdshus tillagas en måltid av pitabröd, starköl eller vin och "
+"fisk eller kött. Denna näringsrika mat är precis vad arbetarna i en djupare "
+"gruva behöver."
 
 #. TRANSLATORS: Helptext for an Europeans ware: Reed, part 1
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:506
@@ -3298,8 +3299,8 @@ msgid ""
 "Wool is the hair of sheep. Weaving mills use it to make armor. Animal farms "
 "with level 4 or 5 can produce wool."
 msgstr ""
-"Ull är fårhår. Vävfabriker använder det för att tillverka rustningar. "
-"Djurfarmer med nivå 4 eller 5 kan producera ull."
+"Ull är fårens hår. Väverier använder den till rustningar. Djurgårdar på nivå "
+"4 eller 5 kan producera ull."
 
 #. TRANSLATORS: Helptext for an Europeans ware: Cloth
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:540
@@ -3320,7 +3321,7 @@ msgstr "Gummi behövs för att tillverka förbättrade rustningar och stövlar."
 #: input:552 standard
 msgctxt "europeans_ware"
 msgid "It is produced in tree nursery or in rubber farm."
-msgstr "Den produceras i trädplantskolor eller på gummiplantager."
+msgstr "Det produceras i trädplantskolor eller på gummiplantager."
 
 #. TRANSLATORS: Helptext for an Europeans ware: Wool
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:562
@@ -3414,7 +3415,7 @@ msgstr "Dessa underbara diamanter används för handel."
 #: input:659 standard
 msgctxt "europeans_worker"
 msgid "Used for recruiting all other workers."
-msgstr "Används för rekrytering av alla andra arbetstagare."
+msgstr "Används för att rekrytera alla andra arbetare."
 
 #. TRANSLATORS: Helptext for an Europeans worker: Carrier
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:668
@@ -3525,23 +3526,21 @@ msgstr "Fäller träd."
 #: input:809 standard
 msgctxt "europeans_worker"
 msgid "Plant trees."
-msgstr "Plantera träd."
+msgstr "Planterar träd."
 
 #. TRANSLATORS: Helptext for an Europeans worker: Terraformer
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:818
 #: input:818 standard
 msgctxt "europeans_worker"
 msgid "Plant trees and increases soil fertility."
-msgstr "Plantera träd och öka jordens bördighet."
+msgstr "Planterar träd och ökar jordens bördighet."
 
 #. TRANSLATORS: Helptext for an Europeans worker: Gardener
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:827
 #: input:827 standard
 msgctxt "europeans_worker"
 msgid "Making clay for lime kiln or stonemasons house and planting reed."
-msgstr ""
-"Tillverkning av lera för kalkugn eller stenhuggares hus och plantering av "
-"vass."
+msgstr "Tillverkar lera till kalkugnar eller stenhuggarhus och planterar vass."
 
 #. TRANSLATORS: Helptext for an Europeans worker: Gardener
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:836
@@ -3551,8 +3550,8 @@ msgid ""
 "Making clay for lime kiln or stonemasons house and planting reed, cotton and "
 "rubber trees."
 msgstr ""
-"Tillverkning av lera för kalkugnar eller stenhuggares hus och plantering av "
-"vass, bomull och gummiträd."
+"Tillverkar lera till kalkugnar eller stenhuggarhus och planterar vass, "
+"bomull och gummiträd."
 
 #. TRANSLATORS: Helptext for an Europeans worker: Farmer
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:848
@@ -3560,7 +3559,7 @@ msgstr ""
 #: input:848 input:857 standard
 msgctxt "europeans_worker"
 msgid "Plants and harvests fields."
-msgstr "Växter och skördefält."
+msgstr "Planterar och skördar fält."
 
 #. TRANSLATORS: Helptext for an Europeans worker: Hunter
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:866
@@ -3592,7 +3591,7 @@ msgstr "Fiskaren fiskar upp läckra fiskar ur floder, sjöar eller havet."
 #: input:893 standard
 msgctxt "europeans_worker"
 msgid "Breeds fish in nearby waters."
-msgstr "Fiskar i närliggande vatten."
+msgstr "Odlar fisk i närliggande vatten."
 
 #. TRANSLATORS: Helptext for an Europeans worker: Geologist
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:905
@@ -3651,6 +3650,8 @@ msgctxt "europeans_worker"
 msgid "Defend and Conquer!"
 msgstr "Försvara och erövra!"
 
+#. TRANSLATORS: Helptext for an Europeans immovable: Ashes
+#. TRANSLATORS: Helptext for an Europeans immovable: Destroyed Building
 #. TRANSLATORS: Helptext for an Europeans immovable: Ashes
 #. TRANSLATORS: Helptext for an Europeans immovable: Destroyed Building
 #. TRANSLATORS: Helptext for an Europeans immovable: Ashes
@@ -4973,6 +4974,11 @@ msgstr "Resterna av en förstörd byggnad."
 #. TRANSLATORS: Helptext for an Europeans immovable: oat field
 #. TRANSLATORS: Helptext for an Europeans immovable: rye field
 #. TRANSLATORS: Helptext for an Europeans immovable: Wheat field
+#. TRANSLATORS: Helptext for an Europeans immovable: barley field
+#. TRANSLATORS: Helptext for an Europeans immovable: corn field
+#. TRANSLATORS: Helptext for an Europeans immovable: oat field
+#. TRANSLATORS: Helptext for an Europeans immovable: rye field
+#. TRANSLATORS: Helptext for an Europeans immovable: Wheat field
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:1016
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:1303
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:1366
@@ -4982,6 +4988,11 @@ msgstr "Resterna av en förstörd byggnad."
 msgid "This field has just been planted."
 msgstr "Denna åker har just blivit sådd."
 
+#. TRANSLATORS: Helptext for an Europeans immovable: barley field
+#. TRANSLATORS: Helptext for an Europeans immovable: corn field
+#. TRANSLATORS: Helptext for an Europeans immovable: oat field
+#. TRANSLATORS: Helptext for an Europeans immovable: rye field
+#. TRANSLATORS: Helptext for an Europeans immovable: Wheat field
 #. TRANSLATORS: Helptext for an Europeans immovable: barley field
 #. TRANSLATORS: Helptext for an Europeans immovable: corn field
 #. TRANSLATORS: Helptext for an Europeans immovable: oat field
@@ -6877,6 +6888,11 @@ msgstr "Detta område växer."
 #. TRANSLATORS: Helptext for an Europeans immovable: oat field
 #. TRANSLATORS: Helptext for an Europeans immovable: rye field
 #. TRANSLATORS: Helptext for an Europeans immovable: Wheat field
+#. TRANSLATORS: Helptext for an Europeans immovable: barley field
+#. TRANSLATORS: Helptext for an Europeans immovable: corn field
+#. TRANSLATORS: Helptext for an Europeans immovable: oat field
+#. TRANSLATORS: Helptext for an Europeans immovable: rye field
+#. TRANSLATORS: Helptext for an Europeans immovable: Wheat field
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:1037
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:1324
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:1387
@@ -6886,6 +6902,11 @@ msgstr "Detta område växer."
 msgid "This field is ready for harvesting."
 msgstr "Det här fältet är klart för skörd."
 
+#. TRANSLATORS: Helptext for an Europeans immovable: barley field
+#. TRANSLATORS: Helptext for an Europeans immovable: corn field
+#. TRANSLATORS: Helptext for an Europeans immovable: oat field
+#. TRANSLATORS: Helptext for an Europeans immovable: rye field
+#. TRANSLATORS: Helptext for an Europeans immovable: Wheat field
 #. TRANSLATORS: Helptext for an Europeans immovable: barley field
 #. TRANSLATORS: Helptext for an Europeans immovable: corn field
 #. TRANSLATORS: Helptext for an Europeans immovable: oat field
@@ -7921,8 +7942,8 @@ msgid ""
 "Ponds with water becomes dry after some time. These dry holes vanish after a "
 "while."
 msgstr ""
-"Dammar med vatten torkar ut efter en tid. Dessa torra hål försvinner efter "
-"ett tag."
+"Dammar med vatten torkar ut efter en tid. De torra groparna försvinner så "
+"småningom."
 
 #. TRANSLATORS: Helptext for a Europeans immovable: Pond
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:1408
@@ -9004,6 +9025,11 @@ msgstr "Resterna av ett gammalt träd."
 #. TRANSLATORS: Helptext for an amazon immovable usable by Europeans: Rubber Tree
 #. TRANSLATORS: Helptext for an amazon immovable usable by Europeans: Corn Field
 #. TRANSLATORS: Helptext for an amazon immovable usable by Europeans: Rubber Tree
+#. TRANSLATORS: Helptext for an amazon immovable usable by Europeans: Balsa Tree
+#. TRANSLATORS: Helptext for an amazon immovable usable by Europeans: Ironwood Tree
+#. TRANSLATORS: Helptext for an amazon immovable usable by Europeans: Rubber Tree
+#. TRANSLATORS: Helptext for an amazon immovable usable by Europeans: Corn Field
+#. TRANSLATORS: Helptext for an amazon immovable usable by Europeans: Rubber Tree
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:1630
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:1637
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:1644
@@ -9021,7 +9047,8 @@ msgstr "Resterna av ett gammalt träd."
 msgid ""
 "This tree is only planted by the amazon tribe but can be harvested for logs."
 msgstr ""
-"Detta träd planteras endast av amazonstammen, men kan avverkas för virke."
+"Endast amasonstammen planterar detta träd, men alla kan avverka det för "
+"virke."
 
 #. TRANSLATORS: Purpose helptext for an Europeans warehouse: Headquarters
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:1719
@@ -9060,6 +9087,8 @@ msgstr ""
 "Fungerar som bas för utländsk kolonisering och handel. Lagrar även dina "
 "soldater, varor och verktyg."
 
+#. TRANSLATORS: Purpose helptext for a Europeans production site: Lumberjack_s Hut
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Lumberjack's House
 #. TRANSLATORS: Purpose helptext for a Europeans production site: Lumberjack_s Hut
 #. TRANSLATORS: Purpose helptext for an Europeans production site: Lumberjack's House
 #. TRANSLATORS: Purpose helptext for a Europeans production site: Lumberjack_s Hut
@@ -9490,8 +9519,8 @@ msgid ""
 "Digs up mud from the ground and uses water to turn it into clay. Then plant "
 "reed in the holes created."
 msgstr ""
-"Gräver upp lera från marken och använder vatten för att förvandla den till "
-"lerjord. Plantera sedan vass i de hål som skapats."
+"Gräver upp gyttja ur marken och blandar den med vatten till lera. Planterar "
+"sedan vass i groparna."
 
 #. TRANSLATORS: Purpose helptext for a Europeans production site: Small Farm
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:1791
@@ -9501,8 +9530,8 @@ msgid ""
 "Digs up mud from the ground and uses water to turn it into clay. Then plant "
 "reed, cotton and rubber trees in the holes created."
 msgstr ""
-"Gräver upp lera från marken och använder vatten för att omvandla den till "
-"lerjord. Planterar sedan vass, bomull och gummiträd i de hål som skapats."
+"Gräver upp gyttja ur marken och blandar den med vatten till lera. Planterar "
+"sedan vass, bomull och gummiträd i groparna."
 
 #. TRANSLATORS: Purpose helptext for a Europeans production site: Quarry
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:1798
@@ -9511,6 +9540,8 @@ msgctxt "europeans_building"
 msgid "Cuts raw pieces of granite out of rocks in the vicinity."
 msgstr "Skär ut råa granitbitar ur stenar i närheten."
 
+#. TRANSLATORS: Note helptext for a Europeans production site: Quarry
+#. TRANSLATORS: Note helptext for an Europeans production site: Quarry
 #. TRANSLATORS: Note helptext for a Europeans production site: Quarry
 #. TRANSLATORS: Note helptext for an Europeans production site: Quarry
 #. TRANSLATORS: Note helptext for a Europeans production site: Quarry
@@ -10342,6 +10373,8 @@ msgstr "Vägar och träd längs kusten hindrar fortplantning och fiske."
 #. TRANSLATORS: Purpose helptext for an Europeans production site: Scout's House
 #. TRANSLATORS: Purpose helptext for a Europeans production site: Scout's Hut
 #. TRANSLATORS: Purpose helptext for an Europeans production site: Scout's House
+#. TRANSLATORS: Purpose helptext for a Europeans production site: Scout's Hut
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Scout's House
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:1858
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:1865
 #: input:1858 input:1865 standard
@@ -10359,6 +10392,8 @@ msgstr ""
 "Handelsbyggnad för att sälja eller köpa varor till eller från andra "
 "allierade stammar."
 
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Well
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Big Well
 #. TRANSLATORS: Purpose helptext for an Europeans production site: Well
 #. TRANSLATORS: Purpose helptext for an Europeans production site: Big Well
 #. TRANSLATORS: Purpose helptext for an Europeans production site: Well
@@ -10771,7 +10806,7 @@ msgstr "Vävt tyg av vass."
 #: input:1936 standard
 msgctxt "europeans_building"
 msgid "Weaves cloth out of cotton or wool."
-msgstr "Vävs tyg av bomull eller ull."
+msgstr "Väver tyg av bomull eller ull."
 
 #. TRANSLATORS: Purpose helptext for an Europeans production site: Sawmill
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:1943
@@ -10785,9 +10820,7 @@ msgstr "Härdning av stockar för att producera blackwood."
 #: input:1950 standard
 msgctxt "europeans_building"
 msgid "Hardening log to produce blackwood and saws log to produce planks."
-msgstr ""
-"Härda stockar för att producera blackwood och såga stockar för att producera "
-"plankor."
+msgstr "Härdar timmer till svartved och sågar stockar till plankor."
 
 #. TRANSLATORS: Purpose helptext for a Europeans production site: Charcoal Kiln
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:1957
@@ -10811,8 +10844,8 @@ msgid ""
 "Processes clay and granite to make bricks and ‘grout’, a substance that "
 "solidifies and so reinforces masonry."
 msgstr ""
-"Bearbetar lera och granit för att tillverka tegelstenar och ”fogmassa”, ett "
-"ämne som stelnar och därmed förstärker murverket."
+"Bearbetar lera och granit till tegel och murbruk, ett ämne som stelnar och "
+"förstärker murverket."
 
 #. TRANSLATORS: Note helptext for a Europeans production site: Lime Kiln
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:1973
@@ -10834,9 +10867,8 @@ msgid ""
 "solidifies and so reinforces masonry. Additionally carves marble columns out "
 "of marble."
 msgstr ""
-"Bearbetar lera och granit för att tillverka tegelstenar och ”fogmassa”, ett "
-"ämne som stelnar och därmed förstärker murverk. Dessutom hugger han "
-"marmorpelare ur marmor."
+"Bearbetar lera och granit till tegel och murbruk, ett ämne som stelnar och "
+"förstärker murverket. Hugger dessutom marmorpelare ur marmor."
 
 #. TRANSLATORS: Note helptext for a Europeans production site: Lime Kiln
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:1982
@@ -10849,6 +10881,8 @@ msgstr ""
 "Stenhuggarens hus levererar endast till byggarbetsplatser som behöver det. "
 "Marmorpelare används endast av avancerade byggnader."
 
+#. TRANSLATORS: Purpose helptext for a Europeans production site: Smelting Works
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Smelting Works
 #. TRANSLATORS: Purpose helptext for a Europeans production site: Smelting Works
 #. TRANSLATORS: Purpose helptext for an Europeans production site: Smelting Works
 #. TRANSLATORS: Purpose helptext for a Europeans production site: Smelting Works
@@ -11280,7 +11314,7 @@ msgstr "Producerar öl, mjöd, starköl och vin för marknader och gruvor."
 #: input:2052 standard
 msgctxt "building"
 msgid "Prepares rations to feed the scouts and miners."
-msgstr "Lagar matbitar för att mätta spejare och gruvarbetare."
+msgstr "Förbereder ransoner för spejare och gruvarbetare."
 
 #. TRANSLATORS: Purpose helptext for a production site: Inn
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:2059
@@ -11336,6 +11370,10 @@ msgstr ""
 "komplettera transportsystemet. Dessutom hålls får för ullproduktion och man "
 "producerar läder, kött och fisk."
 
+#. TRANSLATORS: Purpose helptext for production site: Granite Mine
+#. TRANSLATORS: Purpose helptext for production site: Marble Mine
+#. TRANSLATORS: Purpose helptext for production site: Deep Marble Mine
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Crystal Mine
 #. TRANSLATORS: Purpose helptext for production site: Granite Mine
 #. TRANSLATORS: Purpose helptext for production site: Marble Mine
 #. TRANSLATORS: Purpose helptext for production site: Deep Marble Mine
@@ -12853,6 +12891,10 @@ msgstr ""
 #. TRANSLATORS: Purpose helptext for production site: Marble Mine
 #. TRANSLATORS: Purpose helptext for production site: Deep Marble Mine
 #. TRANSLATORS: Purpose helptext for an Europeans production site: Crystal Mine
+#. TRANSLATORS: Purpose helptext for production site: Granite Mine
+#. TRANSLATORS: Purpose helptext for production site: Marble Mine
+#. TRANSLATORS: Purpose helptext for production site: Deep Marble Mine
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Crystal Mine
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:2132
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:2139
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:2146
@@ -12866,6 +12908,11 @@ msgstr ""
 "Bryter granit, marmor och andra värdefulla mineraler ur marken i "
 "bergsterräng."
 
+#. TRANSLATORS: Purpose helptext for production site: Coal Mine
+#. TRANSLATORS: Purpose helptext for production site: Deep Coal Mine
+#. TRANSLATORS: Purpose helptext for production site: Deeper Coal Mine
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Coal Mine
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Deep Coal Mine
 #. TRANSLATORS: Purpose helptext for production site: Coal Mine
 #. TRANSLATORS: Purpose helptext for production site: Deep Coal Mine
 #. TRANSLATORS: Purpose helptext for production site: Deeper Coal Mine
@@ -14756,6 +14803,11 @@ msgstr "Gräver kol ur marken i bergig terräng."
 #. TRANSLATORS: Purpose helptext for a Europeans production site: Deeper Iron Mine
 #. TRANSLATORS: Purpose helptext for an Europeans production site: Iron Mine
 #. TRANSLATORS: Purpose helptext for an Europeans production site: Deep Iron Mine
+#. TRANSLATORS: Purpose helptext for a Europeans production site: Iron Mine
+#. TRANSLATORS: Purpose helptext for a Europeans production site: Deep Iron Mine
+#. TRANSLATORS: Purpose helptext for a Europeans production site: Deeper Iron Mine
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Iron Mine
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Deep Iron Mine
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:2195
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:2202
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:2209
@@ -14766,6 +14818,11 @@ msgctxt "europeans_food_building"
 msgid "Digs iron ore out of the ground in mountain terrain."
 msgstr "Gräver järnmalm ur marken i bergig terräng."
 
+#. TRANSLATORS: Purpose helptext for production site: Gold Mine
+#. TRANSLATORS: Purpose helptext for production site: Deep Gold Mine
+#. TRANSLATORS: Purpose helptext for production site: Deeper Gold Mine
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Gold Mine
+#. TRANSLATORS: Purpose helptext for an Europeans production site: Deep Gold Mine
 #. TRANSLATORS: Purpose helptext for production site: Gold Mine
 #. TRANSLATORS: Purpose helptext for production site: Deep Gold Mine
 #. TRANSLATORS: Purpose helptext for production site: Deeper Gold Mine
@@ -15728,7 +15785,7 @@ msgstr "Marknadsbyggnad för försäljning av animaliska produkter mot mynt."
 #: input:2273 standard
 msgctxt "europeans_building"
 msgid "Market building to sale processed products for coins."
-msgstr "Marknadsbyggande för försäljning av bearbetade produkter för mynt."
+msgstr "Marknadsbyggnad för försäljning av bearbetade produkter mot mynt."
 
 #. TRANSLATORS: Purpose helptext for an Europeans market: Small Market
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:2280
@@ -15742,7 +15799,7 @@ msgstr "Marknadsbyggnad för försäljning av växtprodukter mot mynt."
 #: input:2287 standard
 msgctxt "europeans_building"
 msgid "Market building to sale mining products for coins."
-msgstr "Marknadsbyggande för försäljning av gruvprodukter mot mynt."
+msgstr "Marknadsbyggnad för försäljning av gruvprodukter mot mynt."
 
 #. TRANSLATORS: Purpose helptext for an Europeans market: Big Market
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:2294
@@ -15772,6 +15829,8 @@ msgctxt "europeans_building"
 msgid "Equips the recruits with all necessary armor parts and weapons."
 msgstr "Förser rekryterna med alla nödvändiga rustningsdelar och vapen."
 
+#. TRANSLATORS: Note helptext for a Europeans training site: Small Training Camp
+#. TRANSLATORS: Note helptext for a Europeans training site: Big Training Camp
 #. TRANSLATORS: Note helptext for a Europeans training site: Small Training Camp
 #. TRANSLATORS: Note helptext for a Europeans training site: Big Training Camp
 #. TRANSLATORS: Note helptext for a Europeans training site: Small Training Camp
@@ -16543,6 +16602,8 @@ msgstr ""
 #. TRANSLATORS: Note helptext for an Europeans production site: Shipyard / Ferry Yard
 #. TRANSLATORS: Note helptext for an Europeans production site: Shipyard
 #. TRANSLATORS: Note helptext for an Europeans production site: Shipyard / Ferry Yard
+#. TRANSLATORS: Note helptext for an Europeans production site: Shipyard
+#. TRANSLATORS: Note helptext for an Europeans production site: Shipyard / Ferry Yard
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:2336
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:2345
 #: input:2336 input:2345 standard
@@ -16555,8 +16616,12 @@ msgstr "Behöver vatten i närheten."
 #: input:2343 standard
 msgctxt "europeans_building"
 msgid "Constructs ships and additional ferries."
-msgstr "Byggar skepp och ytterligare färjor."
+msgstr "Bygger skepp och ytterligare färjor."
 
+#. TRANSLATORS: Purpose helptext for an Europeans military site: Sentry
+#. TRANSLATORS: Purpose helptext for an Europeans military site: Barrier
+#. TRANSLATORS: Purpose helptext for an Europeans military site: Tower
+#. TRANSLATORS: Purpose helptext for an Europeans military site: Castle
 #. TRANSLATORS: Purpose helptext for an Europeans military site: Sentry
 #. TRANSLATORS: Purpose helptext for an Europeans military site: Barrier
 #. TRANSLATORS: Purpose helptext for an Europeans military site: Tower
@@ -18071,6 +18136,10 @@ msgstr "Garrisons soldater för att utvidga ditt territorium."
 #. TRANSLATORS: Note helptext for an Europeans military site: Barrier
 #. TRANSLATORS: Note helptext for an Europeans military site: Tower
 #. TRANSLATORS: Note helptext for an Europeans military site: Castle
+#. TRANSLATORS: Note helptext for an Europeans military site: Blockhouse
+#. TRANSLATORS: Note helptext for an Europeans military site: Barrier
+#. TRANSLATORS: Note helptext for an Europeans military site: Tower
+#. TRANSLATORS: Note helptext for an Europeans military site: Castle
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:2355
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:2373
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:2382
@@ -18175,7 +18244,7 @@ msgstr "Azerbajdzjan"
 #: input:2426 standard
 msgctxt "warehousename"
 msgid "Belaruz"
-msgstr "Belaruz"
+msgstr "Belarus"
 
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:2427
 #: input:2427 standard
@@ -18205,7 +18274,7 @@ msgstr "Korsika"
 #: input:2431 standard
 msgctxt "warehousename"
 msgid "Creta"
-msgstr "Creta"
+msgstr "Kreta"
 
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:2432
 #: input:2432 standard
@@ -18223,7 +18292,7 @@ msgstr "Cypern"
 #: input:2434 standard
 msgctxt "warehousename"
 msgid "Czecia"
-msgstr "Czecia"
+msgstr "Tjeckien"
 
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:2435
 #: input:2435 standard
@@ -18271,7 +18340,7 @@ msgstr "Georgien"
 #: input:2442 standard
 msgctxt "warehousename"
 msgid "Germania"
-msgstr "Germania"
+msgstr "Tyskland"
 
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:2443
 #: input:2443 standard
@@ -18313,7 +18382,7 @@ msgstr "Irland"
 #: input:2449 standard
 msgctxt "warehousename"
 msgid "Island"
-msgstr "Ö"
+msgstr "Island"
 
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:2450
 #: input:2450 standard
@@ -18367,7 +18436,7 @@ msgstr "Malta"
 #: input:2458 standard
 msgctxt "warehousename"
 msgid "Moldova"
-msgstr "Moldavien"
+msgstr "Moldova"
 
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:2459
 #: input:2459 standard
@@ -18469,7 +18538,7 @@ msgstr "Slowenien"
 #: input:2475 standard
 msgctxt "warehousename"
 msgid "Suomi"
-msgstr "Finska"
+msgstr "Finland"
 
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:2476
 #: input:2476 standard
@@ -18481,13 +18550,13 @@ msgstr "Sverige"
 #: input:2477 standard
 msgctxt "warehousename"
 msgid "Swissia"
-msgstr "Swissia"
+msgstr "Schweiz"
 
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:2478
 #: input:2478 standard
 msgctxt "warehousename"
 msgid "Turkia"
-msgstr "Turkia"
+msgstr "Turkiet"
 
 #: addons/europeans_food_extension.wad/tribes/initialization/units.lua:2479
 #: input:2479 standard

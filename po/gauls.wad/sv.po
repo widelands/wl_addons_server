@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \"https://www.widelands.org/wiki/ReportingBugs/\"\n"
-"POT-Creation-Date: 2026-12-21 03:27+0100\n"
+"POT-Creation-Date: 2026-12-22 03:27+0100\n"
 "PO-Revision-Date: 2025-12-25 19:42+0000\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/widelands/teams/35159/"
@@ -73,7 +73,7 @@ msgstr "Äppelträd (stång)"
 #. TRANSLATORS:  This is a Gauls fruit tree.
 #: addons/gauls.wad/immovables/apple_tree/sapling/init.lua:10 input:10 standard
 msgid "Apple Tree (Sapling)"
-msgstr "Äppelträd (trädplantor)"
+msgstr "Äppelträd (ung planta)"
 
 #. TRANSLATORS:  This is a Gauls fruit tree.
 #: addons/gauls.wad/immovables/cherry_tree/flowering/init.lua:10 input:10
@@ -110,7 +110,7 @@ msgstr "Körsbärsträd (stång)"
 #: addons/gauls.wad/immovables/cherry_tree/sapling/init.lua:10 input:10
 #: standard
 msgid "Cherry Tree (Sapling)"
-msgstr "Körsbärsträd (trädplantor)"
+msgstr "Körsbärsträd (ung planta)"
 
 #. TRANSLATORS: This is an immovable name used in lists of immovables
 #: addons/gauls.wad/immovables/herbs/harvested/init.lua:8 input:8 standard
@@ -140,7 +140,7 @@ msgstr "Örter (små)"
 #: addons/gauls.wad/immovables/herbs/tiny/init.lua:8 input:8 standard
 msgctxt "immovable"
 msgid "Herbs (tiny)"
-msgstr "Örter (små)"
+msgstr "Örter (mycket små)"
 
 #. TRANSLATORS: This is an immovable name used in lists of immovables
 #: addons/gauls.wad/immovables/hole/init.lua:8 input:8 standard
@@ -247,7 +247,7 @@ msgstr "Grönsak (liten)"
 #: addons/gauls.wad/immovables/vegetable/tiny/init.lua:8 input:8 standard
 msgctxt "immovable"
 msgid "Vegetable (tiny)"
-msgstr "Grönsak (liten)"
+msgstr "Grönsak (mycket liten)"
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/gauls.wad/militarysites/castle/init.lua:8 input:8 standard
@@ -319,7 +319,7 @@ msgstr "Fienden besegrade din krigare vid vaktposten."
 #: addons/gauls.wad/militarysites/guard_post/init.lua:68 input:68 standard
 msgctxt "gauls_building"
 msgid "Your warriors defeated the enemy at the guard post."
-msgstr "Dina krigare besegrade fienden vid vakthållningen."
+msgstr "Dina krigare besegrade fienden vid vaktposten."
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/gauls.wad/militarysites/headquarters/init.lua:8 input:8 standard
@@ -373,7 +373,7 @@ msgstr "Dina krigare besegrade fienden vid vakten."
 #: addons/gauls.wad/militarysites/stone_tower/init.lua:8 input:8 standard
 msgctxt "gauls_building"
 msgid "Stone Tower"
-msgstr "Sten torn"
+msgstr "Stentorn"
 
 #. TRANSLATORS: Message sent by a Gallic military site
 #: addons/gauls.wad/militarysites/stone_tower/init.lua:44 input:44 standard
@@ -457,19 +457,19 @@ msgstr "Vakttorn"
 #: addons/gauls.wad/militarysites/watchtower/init.lua:47 input:47 standard
 msgctxt "gauls_building"
 msgid "Your warriors have occupied your watchtower."
-msgstr "Dina krigare har ockuperat din vakttorn."
+msgstr "Dina krigare har ockuperat ditt vakttorn."
 
 #. TRANSLATORS: Message sent by a Gallic military site
 #: addons/gauls.wad/militarysites/watchtower/init.lua:49 input:49 standard
 msgctxt "gauls_building"
 msgid "Your watchtower discovered an aggressor."
-msgstr "Din vakttorn upptäckte en angripare."
+msgstr "Ditt vakttorn upptäckte en angripare."
 
 #. TRANSLATORS: Message sent by a Gallic military site
 #: addons/gauls.wad/militarysites/watchtower/init.lua:51 input:51 standard
 msgctxt "gauls_building"
 msgid "Your watchtower is under attack."
-msgstr "Din vakttorn är under attack."
+msgstr "Ditt vakttorn är under attack."
 
 #. TRANSLATORS: Message sent by a Gallic military site
 #: addons/gauls.wad/militarysites/watchtower/init.lua:53 input:53 standard
@@ -550,7 +550,7 @@ msgstr "Liten kolgruva"
 #: addons/gauls.wad/mines/copper_gold_mine/init.lua:8 input:8 standard
 msgctxt "gauls_building"
 msgid "Copper-Gold Mine"
-msgstr "Koppar-guldgruva"
+msgstr "Koppar- och guldgruva"
 
 #. TRANSLATORS: Completed/Skipped/Did not start mining copper-gold ore because ...
 #: addons/gauls.wad/mines/copper_gold_mine/init.lua:58 input:58 standard
@@ -559,11 +559,11 @@ msgstr "brytning av koppar- och guldmalm"
 
 #: addons/gauls.wad/mines/copper_gold_mine/init.lua:81 input:81 standard
 msgid "No Copper-Gold Ore"
-msgstr "Ingen koppar-guldmalm"
+msgstr "Ingen koppar- och guldmalm"
 
 #: addons/gauls.wad/mines/copper_gold_mine/init.lua:82 input:82 standard
 msgid "Copper-Gold Vein Exhausted"
-msgstr "Koppar-guldådern uttömd"
+msgstr "Koppar- och guldådern är uttömd"
 
 #: addons/gauls.wad/mines/copper_gold_mine/init.lua:84 input:84 standard
 msgctxt "gauls_building"
@@ -628,7 +628,7 @@ msgstr "Ingen järnmalm"
 
 #: addons/gauls.wad/mines/iron_mine/init.lua:93 input:93 standard
 msgid "Iron Vein Exhausted"
-msgstr "Järnåd uttömd"
+msgstr "Järnådern är uttömd"
 
 #: addons/gauls.wad/mines/iron_mine/init.lua:95
 #: addons/gauls.wad/mines/iron_mine_small/init.lua:101 input:95 input:101
@@ -710,7 +710,7 @@ msgstr ""
 #: addons/gauls.wad/mines/tin_mine_deep/init.lua:8 input:8 standard
 msgctxt "gauls_building"
 msgid "Deep Tin Mine"
-msgstr "Djup tennmine"
+msgstr "Djup tenngruva"
 
 #: addons/gauls.wad/mines/tin_mine_deep/init.lua:87 input:87 standard
 msgid "Tin Vein Exhausted"
@@ -727,6 +727,8 @@ msgstr ""
 "avkastningar på investeringen. Gruvan kan inte förbättras ytterligare, så du "
 "bör överväga att avveckla eller förstöra den."
 
+#. TRANSLATORS: Format string for a latin quote and its translation
+#. TRANSLATORS: Format string for a Latin quote and its translation
 #. TRANSLATORS: Format string for a latin quote and its translation
 #. TRANSLATORS: Format string for a Latin quote and its translation
 #. TRANSLATORS: Format string for a latin quote and its translation
@@ -1130,15 +1132,15 @@ msgstr ""
 #: addons/gauls.wad/postload.lua:49 input:49 standard
 msgctxt "gauls_building"
 msgid "Hunter advocates the idea of building a crocodile hunter's house"
-msgstr "Hunter förespråkar idén att bygga ett krokodiljägarhus."
+msgstr "Jägaren förespråkar att en krokodiljägarhydda byggs."
 
 #: addons/gauls.wad/postload.lua:50 input:50 standard
 msgid ""
 "Hunts animals to produce meat. Hunters working at this house can hunt "
 "crocodiles too."
 msgstr ""
-"Jagar djur för att producera kött. Jägare som arbetar på detta hus kan också "
-"jaga krokodiler."
+"Jagar djur för att producera kött. Jägare som arbetar i den här hyddan kan "
+"också jaga krokodiler."
 
 #. TRANSLATORS: Note helptext for a Gallic production site: Crocodile Hunter’s Hut, part 1
 #: addons/gauls.wad/postload.lua:53 input:53 standard
@@ -1157,8 +1159,8 @@ msgid ""
 "The building has 2 different working areas, the smaller for crocodile "
 "hunting and the larger for game hunting."
 msgstr ""
-"Byggnaden har två olika arbetsområden, det mindre för krokodiljakt och det "
-"större för viltjakt."
+"Byggnaden har två arbetsområden, det mindre för krokodiljakt och det större "
+"för viltjakt."
 
 #. TRANSLATORS: Performance helptext for a Gallic production site: Crocodile Hunter’s Hut, part 1
 #: addons/gauls.wad/postload.lua:59 input:59 standard
@@ -1170,10 +1172,23 @@ msgid ""
 "average to produce one meat."
 msgstr ""
 "Om det finns tillräckligt med krokodiler och andra djur behöver jägarna i "
-"genomsnitt %1$s för att producera ett kött. Om det inte finns några "
-"krokodiler fungerar byggnaden som en enkel jaktstuga och jägarna behöver i "
-"genomsnitt %2$s för att producera ett kött."
+"genomsnitt %1$s för att producera en enhet kött. Utan krokodiler fungerar "
+"byggnaden som en vanlig jaktstuga och jägarna behöver i genomsnitt %2$s för "
+"att producera en enhet kött."
 
+#. TRANSLATORS: Performance helptext for a Gallic production site: Crocodile Hunter’s Hut, part 2
+#. TRANSLATORS: Performance help text for a Gallic production site: Woodcutter’s House, part 2
+#. TRANSLATORS: Performance help text for a Gallic production site: Forester’s Hut, part 2
+#. TRANSLATORS: Performance help text for a Gallic production site: Clay Pit, part 2
+#. TRANSLATORS: Performance help text for a Gallic production site: Stonecutter’s Hut, part 2
+#. TRANSLATORS: Performance help text for a Gallic production site: Fisher's Hut, part 2
+#. TRANSLATORS: Performance help text for a Gallic production site: Hunter’s Hut, part 2
+#. TRANSLATORS: Performance help text for a Gallic production site: Scout’s Cottage, part 2
+#. TRANSLATORS: Performance help text for a Gallic production site: Reed Yard, part 2
+#. TRANSLATORS: Performance help text for a Gallic production site: Orchard, part 2
+#. TRANSLATORS: Performance help text for a Gallic training site: Druid’s Gathering, part 3
+#. TRANSLATORS: Performance help text for a Gallic production site: Ferry Yard, part 2
+#. TRANSLATORS: Performance help text for a Gallic production site: Shipyard, part 2
 #. TRANSLATORS: Performance helptext for a Gallic production site: Crocodile Hunter’s Hut, part 2
 #. TRANSLATORS: Performance help text for a Gallic production site: Woodcutter’s House, part 2
 #. TRANSLATORS: Performance help text for a Gallic production site: Forester’s Hut, part 2
@@ -3898,7 +3913,8 @@ msgstr "Slut på fält"
 msgctxt "gauls_building"
 msgid "The farmer working at this farm has no cleared soil to grow wheat."
 msgstr ""
-"Bonden som arbetar på denna gård har ingen rensad mark att odla vete på."
+"Bonden som arbetar på denna gård har ingen iordningställd mark att odla vete "
+"på."
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/gauls.wad/productionsites/ferry_yard/init.lua:8 input:8 standard
@@ -3910,7 +3926,7 @@ msgstr "Färjehamn"
 #: addons/gauls.wad/productionsites/fishers_hut/init.lua:8 input:8 standard
 msgctxt "gauls_building"
 msgid "Fisher’s Hut"
-msgstr "Fiskarstugan"
+msgstr "Fiskarstuga"
 
 #. TRANSLATORS: Completed/Skipped/Did not start fishing because ...
 #: addons/gauls.wad/productionsites/fishers_hut/init.lua:53 input:53 standard
@@ -3931,7 +3947,7 @@ msgid ""
 "The fisher working out of this fisher’s hut can’t find any fish in his work "
 "area."
 msgstr ""
-"Fiskaren som arbetar från denna fiskarstuga kan inte hitta någon fisk i sitt "
+"Fiskaren som arbetar i denna fiskarstuga hittar ingen fisk i sitt "
 "arbetsområde."
 
 #. TRANSLATORS: This is a building name used in lists of buildings
@@ -3981,7 +3997,7 @@ msgstr "Trädgård"
 #. TRANSLATORS: Completed/Skipped/Did not start creating a herbs patch because ...
 #: addons/gauls.wad/productionsites/garden/init.lua:66 input:66 standard
 msgid "creating a herbs patch"
-msgstr "skapar en örtagård"
+msgstr "anlägga en örtodling"
 
 #. TRANSLATORS: Completed/Skipped/Did not start harvesting herbs because ...
 #: addons/gauls.wad/productionsites/garden/init.lua:79 input:79 standard
@@ -4082,7 +4098,7 @@ msgstr "plantera fruktträd"
 #. TRANSLATORS: Completed/Skipped/Did not start planting juniper because ...
 #: addons/gauls.wad/productionsites/orchard/init.lua:78 input:78 standard
 msgid "planting juniper"
-msgstr "plantera enbär"
+msgstr "plantera enbuskar"
 
 #. TRANSLATORS: Completed/Skipped/Did not start harvesting fruit because ...
 #: addons/gauls.wad/productionsites/orchard/init.lua:86 input:86 standard
@@ -4101,8 +4117,8 @@ msgstr "Slut på frukt"
 msgctxt "gauls_building"
 msgid "The gardener working at this orchard has no cleared soil to plant."
 msgstr ""
-"Trädgårdsmästaren som arbetar i denna fruktträdgård har ingen rensad mark "
-"att plantera på."
+"Trädgårdsmästaren som arbetar i denna fruktträdgård har ingen iordningställd "
+"mark att plantera på."
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/gauls.wad/productionsites/reed_yard/init.lua:8 input:8 standard
@@ -4161,7 +4177,7 @@ msgstr "speja"
 #: addons/gauls.wad/productionsites/sewing_workshop/init.lua:8 input:8 standard
 msgctxt "gauls_building"
 msgid "Sewing Workshop"
-msgstr "Sömnadskurs"
+msgstr "Sömnadsverkstad"
 
 #. TRANSLATORS: Completed/Skipped/Did not start sewing because ...
 #: addons/gauls.wad/productionsites/sewing_workshop/init.lua:73 input:73
@@ -4173,7 +4189,7 @@ msgstr "sömnad"
 #: addons/gauls.wad/productionsites/sewing_workshop/init.lua:80 input:80
 #: standard
 msgid "sewing tunic"
-msgstr "sömnadstunika"
+msgstr "syr tunika"
 
 #. TRANSLATORS: This is a building name used in lists of buildings
 #: addons/gauls.wad/productionsites/sheep_farm/init.lua:8 input:8 standard
@@ -4317,7 +4333,7 @@ msgstr ""
 #: standard
 msgctxt "gauls_building"
 msgid "Woodcutter’s House"
-msgstr "Skogshuggarnas hus"
+msgstr "Skogshuggarens hus"
 
 #. TRANSLATORS: Completed/Skipped/Did not start felling trees because ...
 #: addons/gauls.wad/productionsites/woodcutters_house/init.lua:41 input:41
@@ -4346,7 +4362,7 @@ msgstr ""
 #: addons/gauls.wad/productionsites/workshop/init.lua:8 input:8 standard
 msgctxt "gauls_building"
 msgid "Workshop"
-msgstr "Workshop"
+msgstr "Verkstad"
 
 #. TRANSLATORS: Completed/Skipped/Did not start making fire tongs because ...
 #: addons/gauls.wad/productionsites/workshop/init.lua:82 input:82 standard
@@ -4381,7 +4397,7 @@ msgstr "tillverkning av köksredskap"
 #. TRANSLATORS: Completed/Skipped/Did not start making pick because ...
 #: addons/gauls.wad/productionsites/workshop/init.lua:154 input:154 standard
 msgid "making pick"
-msgstr "göra val"
+msgstr "tillverkar en hacka"
 
 #. TRANSLATORS: Completed/Skipped/Did not start making scythe because ...
 #: addons/gauls.wad/productionsites/workshop/init.lua:166 input:166 standard
@@ -4510,9 +4526,9 @@ msgid ""
 "an economy. Your starting position should be close to water. Warning: The AI "
 "can’t successfully start from this."
 msgstr ""
-"Starta spelet med bara en lagerbyggnad och det absolut nödvändigaste för att "
-"få igång ekonomin. Din startposition bör vara nära vatten. Varning: AI kan "
-"inte starta framgångsrikt från detta."
+"Starta spelet med bara en lagerbyggnad och det allra nödvändigaste för att "
+"få igång ekonomin. Startpositionen bör vara nära vatten. Varning: AI:n kan "
+"inte starta framgångsrikt med dessa förutsättningar."
 
 #: addons/gauls.wad/scripting/starting_conditions/poor_hamlet.lua:50 input:50
 #: standard
@@ -4525,14 +4541,14 @@ msgid ""
 "You have only one iron for each tool you will need to start your economy. "
 "Make sure no unneeded tool is created."
 msgstr ""
-"Du har bara ett järn för varje verktyg du behöver för att starta din "
-"ekonomi. Se till att inga onödiga verktyg skapas."
+"Du har bara järn till ett exemplar av varje verktyg som behövs för att få "
+"igång ekonomin. Se till att inga onödiga verktyg tillverkas."
 
 #. TRANSLATORS: This is the name of a starting condition
 #: addons/gauls.wad/scripting/starting_conditions/struggling_outpost.lua:11
 #: input:11 standard
 msgid "Struggling Outpost"
-msgstr "Kämpande utpost"
+msgstr "Hårt ansatt utpost"
 
 #. TRANSLATORS: This is the tooltip for the "Hardcore" starting condition
 #: addons/gauls.wad/scripting/starting_conditions/struggling_outpost.lua:13
@@ -4559,10 +4575,9 @@ msgid ""
 "any of your warehouses, workers throw away one quarter of stock stored in "
 "such a warehouse."
 msgstr ""
-"Börja med 360 varor, 50 arbetare och 40 soldater i ditt högkvarter. Dina "
-"arbetare gör regelbundet inventeringar. Om det finns mer än 500 varor i "
-"något av dina lager kastar arbetarna bort en fjärdedel av lagret i det "
-"lagret."
+"Börja med 360 varor, 50 arbetare och 40 soldater i ditt högkvarter. Då och "
+"då inventerar arbetarna lagren. Om något lager innehåller mer än 500 varor "
+"kastar de en fjärdedel av varorna i det lagret."
 
 #: addons/gauls.wad/scripting/starting_conditions/tidy_warehouses.lua:111
 #: input:111 standard
@@ -4586,8 +4601,8 @@ msgstr[1] "%1$d objekt har tagits bort."
 #: input:150 standard
 msgid "%2$d item lefts."
 msgid_plural "%2$d items left."
-msgstr[0] "%2$d artikel kvar."
-msgstr[1] "%2$d artiklar kvar."
+msgstr[0] "%2$d vara kvar."
+msgstr[1] "%2$d varor kvar."
 
 #. TRANSLATORS: This is the name of a starting condition
 #: addons/gauls.wad/scripting/starting_conditions/trading_outpost.lua:11
@@ -4651,6 +4666,8 @@ msgctxt "gauls_building"
 msgid "upgrading warrior health from level 2 to level 3"
 msgstr "uppgradering av krigarens hälsa från nivå 2 till nivå 3"
 
+#. TRANSLATORS: Gauls training site tooltip when it has no warrior assigned
+#. TRANSLATORS: Gauls training site tooltip when it has no warriors assigned
 #. TRANSLATORS: Gauls training site tooltip when it has no warrior assigned
 #. TRANSLATORS: Gauls training site tooltip when it has no warriors assigned
 #. TRANSLATORS: Gauls training site tooltip when it has no warrior assigned
@@ -5420,8 +5437,8 @@ msgid ""
 "Log is an important basic building material. It is also used for charcoal "
 "production."
 msgstr ""
-"Timmer är ett viktigt grundläggande byggmaterial. Det används också för "
-"produktion av träkol."
+"Timmer är ett grundläggande byggmaterial. Det används också för att "
+"framställa träkol."
 
 #. TRANSLATORS: Help text for a Gallic ware: Log, part 2
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:94 input:94 standard
@@ -5526,8 +5543,7 @@ msgctxt "gauls_ware"
 msgid ""
 "Straw is a by-product of wheat production. You need it for breeding animals."
 msgstr ""
-"Halm är en biprodukt från veteproduktionen. Du behöver det för att föda upp "
-"djur."
+"Halm är en biprodukt från veteproduktionen. Den behövs för att föda upp djur."
 
 #. TRANSLATORS: Help text for a Gallic ware: Wheat Sheaf
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:194 input:194 standard
@@ -5578,9 +5594,7 @@ msgctxt "gauls_ware"
 msgid ""
 "Flour is produced by the miller out of wheat and it is needed in the bakery "
 "to produce the tasty bread."
-msgstr ""
-"Mjöl produceras av mjölnaren av vete och behövs i bageriet för att producera "
-"gott bröd."
+msgstr "Mjölnaren mal vete till mjöl som behövs för att baka bröd i bageriet."
 
 #. TRANSLATORS: Help text for a Gallic ware: Fruit, part 1
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:241 input:241 standard
@@ -5613,7 +5627,7 @@ msgstr ""
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:265 input:265 standard
 msgctxt "gauls_ware"
 msgid "Herbs are irreplaceable by preparation of elixir and potion."
-msgstr "Örter är oersättliga vid tillverkning av elixir och drycker."
+msgstr "Örter behövs för att tillverka elixir och drycker."
 
 #. TRANSLATORS: Help text for a Gallic ware: Herbs, part 2
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:267 input:267 standard
@@ -5621,7 +5635,7 @@ msgctxt "gauls_ware"
 msgid ""
 "You need this two types of drinks in deep mines and for warrior training."
 msgstr ""
-"Du behöver dessa två typer av drycker i djupa gruvor och för krigarträning."
+"Du behöver dessa två sorters drycker i djupa gruvor och för krigarträning."
 
 #. TRANSLATORS: Help text for a Gallic ware: Fish
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:277 input:277 standard
@@ -5630,7 +5644,7 @@ msgid ""
 "Fresh fish is smoked in the smokery and added into meals for your warriors "
 "and miners."
 msgstr ""
-"Färsk fisk röks i rökhuset och läggs till måltiderna för dina krigare och "
+"Färsk fisk röks i rökeriet och ingår sedan i måltider för dina krigare och "
 "gruvarbetare."
 
 #. TRANSLATORS: Help text for a Gallic ware: Meat
@@ -5643,6 +5657,8 @@ msgstr ""
 "Färskt kött röks i rökeriet och läggs till i måltiderna för dina krigare och "
 "gruvarbetare."
 
+#. TRANSLATORS: Help text for a Gallic ware: Smoked Fish, part 1
+#. TRANSLATORS: Help text for a Gallic ware: Smoked Meat, part 1
 #. TRANSLATORS: Help text for a Gallic ware: Smoked Fish, part 1
 #. TRANSLATORS: Help text for a Gallic ware: Smoked Meat, part 1
 #. TRANSLATORS: Help text for a Gallic ware: Smoked Fish, part 1
@@ -6402,6 +6418,8 @@ msgstr "Rökt fisk eller rökt kött används för matlagning."
 #. TRANSLATORS: Help text for a Gallic ware: Smoked Meat, part 2
 #. TRANSLATORS: Help text for a Gallic ware: Smoked Fish, part 2
 #. TRANSLATORS: Help text for a Gallic ware: Smoked Meat, part 2
+#. TRANSLATORS: Help text for a Gallic ware: Smoked Fish, part 2
+#. TRANSLATORS: Help text for a Gallic ware: Smoked Meat, part 2
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:301
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:314 input:301 input:314
 #: standard
@@ -6416,7 +6434,7 @@ msgid ""
 "Bread is used in kitchens to prepare rations and meals. Bread is also "
 "consumed at the training sites (druid’s gatherings)."
 msgstr ""
-"Bröd används i kök för att tillaga ransoner och måltider. Bröd konsumeras "
+"Bröd används i kök för att tillaga ransoner och måltider. Det förbrukas "
 "också på träningsplatserna (druidernas sammankomster)."
 
 #. TRANSLATORS: Help text for a Gallic ware: Milk
@@ -6433,7 +6451,7 @@ msgstr ""
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:346 input:346 standard
 msgctxt "gauls_ware"
 msgid "A small bite to keep miners strong and working."
-msgstr "En liten munsbit för att hålla gruvarbetarna starka och arbetsföra."
+msgstr "En liten munsbit som håller gruvarbetarna starka och arbetsföra."
 
 #. TRANSLATORS: Help text for a Gallic ware: Ration, part 2
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:348 input:348 standard
@@ -6449,9 +6467,9 @@ msgid ""
 "fish or smoked meat and it also has to contain fruit or vegetable. It "
 "satisfies the needs of miners in advanced mines."
 msgstr ""
-"En ordentlig måltid tillagas i köket av bröd och antingen mjölk eller rökt "
-"fisk eller rökt kött, och den måste också innehålla frukt eller grönsaker. "
-"Den tillfredsställer behoven hos gruvarbetare i avancerade gruvor."
+"En ordentlig måltid tillagas i köket av bröd, mjölk eller rökt fisk eller "
+"rökt kött samt frukt eller grönsaker. Den räcker för gruvarbetare i "
+"avancerade gruvor."
 
 #. TRANSLATORS: Help text for a Gallic ware: Meal, part 2
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:361 input:361 standard
@@ -6490,6 +6508,8 @@ msgctxt "gauls_ware"
 msgid "Copper is a rare building material."
 msgstr "Koppar är ett sällsynt byggmaterial."
 
+#. TRANSLATORS: Help text for a Gallic ware: Copper, part 2
+#. TRANSLATORS: Help text for a Gallic ware: Iron, part 2
 #. TRANSLATORS: Help text for a Gallic ware: Copper, part 2
 #. TRANSLATORS: Help text for a Gallic ware: Iron, part 2
 #. TRANSLATORS: Help text for a Gallic ware: Copper, part 2
@@ -7013,8 +7033,8 @@ msgstr "Köksredskap används av kockar och bagare."
 msgctxt "gauls_ware"
 msgid "You need them to produce rations, meals, smoked meat or fish and bread."
 msgstr ""
-"Du behöver dem för att producera ransoner, måltider, rökt kött eller fisk "
-"och bröd."
+"Du behöver dem för att tillaga ransoner och måltider samt för att röka kött "
+"eller fisk och baka bröd."
 
 #. TRANSLATORS: Help text for a Gallic ware: Fire Tongs
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:562 input:562 standard
@@ -7029,8 +7049,8 @@ msgid ""
 "Buckets are used by water carriers, breeders and together with a shovel by "
 "clay diggers and brick makers."
 msgstr ""
-"Hinkar används av vattenbärare, uppfödare och tillsammans med en spade av "
-"lergrävare och tegelmakare."
+"Hinkar används av vattenbärare och djuruppfödare samt, tillsammans med en "
+"spade, av lergrävare och tegeltillverkare."
 
 #. TRANSLATORS: Help text for a Gallic ware: Fishing Net
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:584 input:584 standard
@@ -7045,8 +7065,8 @@ msgid ""
 "Basket is used together with a shovel by gardener and together with a flail "
 "by toiler."
 msgstr ""
-"Korgen används tillsammans med en spade av trädgårdsmästaren och tillsammans "
-"med en slagkärra av arbetaren."
+"Trädgårdsmästaren använder korgen tillsammans med en spade och arbetaren "
+"använder den vid tröskningen."
 
 #. TRANSLATORS: Help text for a Gallic ware: Flail
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:606 input:606 standard
@@ -7089,8 +7109,7 @@ msgid ""
 "Potion is a magical drink that makes your warriors and miners perform much "
 "better."
 msgstr ""
-"Potion är en magisk dryck som gör att dina krigare och gruvarbetare "
-"presterar mycket bättre."
+"En trolldryck som gör att dina krigare och gruvarbetare presterar bättre."
 
 #. TRANSLATORS: Help text for a Gallic ware: Potion, part 2
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:637 input:637 standard
@@ -7110,7 +7129,7 @@ msgctxt "gauls_ware"
 msgid ""
 "A basic piece of clothing for your new warriors, trainers, druids and scouts."
 msgstr ""
-"En grundläggande klädesplagg för dina nya krigare, tränare, druider och "
+"Ett grundläggande klädesplagg för dina nya krigare, tränare, druider och "
 "spejare."
 
 #. TRANSLATORS: Help text for a Gallic ware: Tunic, part 2
@@ -7586,6 +7605,8 @@ msgstr ""
 #. TRANSLATORS: Help text for a Gallic worker: Ox
 #. TRANSLATORS: Help text for a Gallic worker: Carrier
 #. TRANSLATORS: Help text for a Gallic worker: Ox
+#. TRANSLATORS: Help text for a Gallic worker: Carrier
+#. TRANSLATORS: Help text for a Gallic worker: Ox
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:739
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:748 input:739 input:748
 #: standard
@@ -7612,7 +7633,7 @@ msgid ""
 "Groves vegetable and herbs. While experienced, she can also work in the "
 "orchard and plant fruit trees."
 msgstr ""
-"Grönsaker och örter. Hon har erfarenhet av detta, men kan också arbeta i "
+"Odlar grönsaker och örter. Med erfarenhet kan hon också arbeta i "
 "fruktträdgården och plantera fruktträd."
 
 #. TRANSLATORS: Help text for a Gallic female worker: Experienced Gardener
@@ -7631,7 +7652,7 @@ msgstr "Arbetar på byggarbetsplatser för att uppföra nya byggnader."
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:793 input:793 standard
 msgctxt "gauls_worker"
 msgid "Mines stone."
-msgstr "Gruvsten."
+msgstr "Bryter sten."
 
 #. TRANSLATORS: Help text for a Gallic worker: Woodcutter
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:800 input:800 standard
@@ -7661,7 +7682,7 @@ msgstr "Bränner tegelstenar av lera och granit."
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:828 input:828 standard
 msgctxt "gauls_worker"
 msgid "Breeds animals."
-msgstr "Avelsdjur."
+msgstr "Föder upp djur."
 
 #. TRANSLATORS: Help text for a Gallic worker: Shipwright
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:835 input:835 standard
@@ -7685,7 +7706,7 @@ msgstr "Jägaren för med sig färskt, rått kött till kolonisterna."
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:859 input:859 standard
 msgctxt "gauls_worker"
 msgid "Plants fields and harvests wheat sheaves."
-msgstr "Planterar åkrar och skördar vete."
+msgstr "Sår åkrar och skördar vetet."
 
 #. TRANSLATORS: Help text for a Gallic worker: Toiler
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:866 input:866 standard
@@ -7712,8 +7733,8 @@ msgid ""
 "Prepares rations and meals for miners and warriors. Cook can also work at "
 "the smokery and smoke meat and fishes."
 msgstr ""
-"Förbereder ransoner och måltider för gruvarbetare och krigare. Kocken kan "
-"också arbeta i rökhuset och röka kött och fisk."
+"Tillagar ransoner och måltider för gruvarbetare och krigare. Kocken kan "
+"också arbeta i rökeriet och röka kött och fisk."
 
 #. TRANSLATORS: Help text for a Gallic worker: Geologist
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:897 input:897 standard
@@ -7721,6 +7742,8 @@ msgctxt "gauls_worker"
 msgid "Discovers resources for mining."
 msgstr "Upptäck resurser för gruvdrift."
 
+#. TRANSLATORS: Help text for a Gallic worker: Miner
+#. TRANSLATORS: Help text for a Gallic worker: Master Miner
 #. TRANSLATORS: Help text for a Gallic worker: Miner
 #. TRANSLATORS: Help text for a Gallic worker: Master Miner
 #. TRANSLATORS: Help text for a Gallic worker: Miner
@@ -8120,13 +8143,13 @@ msgstr "Förbränner stockar och ved för att producera träkol."
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:932 input:932 standard
 msgctxt "gauls_worker"
 msgid "Weaves cloth."
-msgstr "Vävda tyger."
+msgstr "Väver tyg."
 
 #. TRANSLATORS: Help text for a Gallic female worker: Dressmaker
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:939 input:939 standard
 msgctxt "gauls_worker"
 msgid "Dressmaker is an experienced weaver and produces tunics."
-msgstr "Klädsömmerskan är en erfaren väverska och tillverkar tunikor."
+msgstr "Sömmerskan är en erfaren vävare och tillverkar tunikor."
 
 #. TRANSLATORS: Help text for a Gallic worker: Craftsman
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:949 input:949 standard
@@ -8166,7 +8189,7 @@ msgid ""
 "training as well as miners’ productivity."
 msgstr ""
 "Hans elixir förbättrar krigarnas hälsa och hans drycker förbättrar deras "
-"träning samt gruvarbetarnas produktivitet."
+"träning och gruvarbetarnas produktivitet."
 
 #. TRANSLATORS: Help text for a Gallic worker: Trainer
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:986 input:986 standard
@@ -8180,6 +8203,8 @@ msgctxt "gauls_worker"
 msgid "Explores territory of your enemy."
 msgstr "Utforskar fiendens territorium."
 
+#. TRANSLATORS: Help text for a Gallic immovable: Ashes
+#. TRANSLATORS: Help text for a Gallic immovable: Destroyed Building
 #. TRANSLATORS: Help text for a Gallic immovable: Ashes
 #. TRANSLATORS: Help text for a Gallic immovable: Destroyed Building
 #. TRANSLATORS: Help text for a Gallic immovable: Ashes
@@ -9002,6 +9027,8 @@ msgstr "Denna åker har just blivit sådd."
 #. TRANSLATORS: Help text for a Gallic immovable: Wheat Field (medium)
 #. TRANSLATORS: Help text for a Gallic immovable: Wheat Field (small)
 #. TRANSLATORS: Help text for a Gallic immovable: Wheat Field (medium)
+#. TRANSLATORS: Help text for a Gallic immovable: Wheat Field (small)
+#. TRANSLATORS: Help text for a Gallic immovable: Wheat Field (medium)
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1102
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1109 input:1102 input:1109
 #: standard
@@ -9041,32 +9068,32 @@ msgstr "Detta vassfält är klart för skörd."
 #. TRANSLATORS: Help text for a Gallic immovable: Juniper (tiny)
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1158 input:1158 standard
 msgid "This juniper has just been planted."
-msgstr "Denna enbär har just planterats."
+msgstr "Den här enbusken har just planterats."
 
 #. TRANSLATORS: Help text for a Gallic immovable: Juniper (small)
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1165 input:1165 standard
 msgid "This juniper is growing."
-msgstr "Denna enbär växer."
+msgstr "Den här enbusken växer."
 
 #. TRANSLATORS: Help text for a Gallic immovable: Juniper (medium)
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1172 input:1172 standard
 msgid "This juniper is flowering."
-msgstr "Denna enbär blommar."
+msgstr "Den här enbusken blommar."
 
 #. TRANSLATORS: Help text for a Gallic immovable: Juniper (ripe)
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1179 input:1179 standard
 msgid "This juniper is ready for harvesting."
-msgstr "Denna enbär är redo för skörd."
+msgstr "Den här enbuskens bär är redo att skördas."
 
 #. TRANSLATORS: Help text for a Gallic immovable: One of the berry bushes
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1186 input:1186 standard
 msgid "This raspberry is ready for harvesting."
-msgstr "Denna hallon är redo för skörd."
+msgstr "Det här hallonet är redo att skördas."
 
 #. TRANSLATORS: Help text for a Gallic immovable: One of the berry bushes
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1193 input:1193 standard
 msgid "This black currant is ready for harvesting."
-msgstr "Denna svarta vinbär är redo för skörd."
+msgstr "Dessa svarta vinbär är redo att skördas."
 
 #. TRANSLATORS: Help text for a Gallic immovable: One of the berry bushes
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1200 input:1200 standard
@@ -9081,7 +9108,7 @@ msgstr "Denna ökenhackberry är redo för skörd."
 #. TRANSLATORS: Help text for a Gallic immovable: One of the berry bushes
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1214 input:1214 standard
 msgid "This red currant is ready for harvesting."
-msgstr "Denna röda vinbär är redo för skörd."
+msgstr "Dessa röda vinbär är redo att skördas."
 
 #. TRANSLATORS: Help text for a Gallic immovable: One of the berry bushes
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1221 input:1221 standard
@@ -9098,7 +9125,7 @@ msgstr "Denna bärbuske är redo för skörd."
 #. TRANSLATORS: Help text for a Gallic immovable: Cherry Tree (Sapling)
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1242 input:1242 standard
 msgid "This cherry tree has just been planted."
-msgstr "Denna körsbärsträd har just planterats."
+msgstr "Det här körsbärsträdet har just planterats."
 
 #. TRANSLATORS: Help text for a Gallic immovable: Cherry Tree (Pole)
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1249 input:1249 standard
@@ -9116,9 +9143,8 @@ msgid ""
 "This old cherry tree can be cut down by a woodcutter for log. This is the "
 "only life stage of this tree, when a woodcutter is allowed to fell it."
 msgstr ""
-"Detta gamla körsbärsträd kan huggas ned av en skogshuggare för att användas "
-"som ved. Detta är det enda skedet i trädets liv då en skogshuggare får fälla "
-"det."
+"Det här gamla körsbärsträdet kan fällas av en skogshuggare för att bli "
+"timmer. Det är det enda livsstadium då trädet får fällas."
 
 #. TRANSLATORS: Help text for a Gallic immovable: Cherry Tree (Flowering)
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1270 input:1270 standard
@@ -9155,8 +9181,8 @@ msgid ""
 "This old apple tree can be cut down by a woodcutter for log. This is the "
 "only life stage of this tree, when a woodcutter is allowed to fell it."
 msgstr ""
-"Detta gamla äppelträd kan huggas ner av en skogshuggare för att användas som "
-"ved. Detta är det enda skedet i trädets liv då en skogshuggare får fälla det."
+"Det här gamla äppelträdet kan fällas av en skogshuggare för att bli timmer. "
+"Det är det enda livsstadium då trädet får fällas."
 
 #. TRANSLATORS: Help text for a Gallic immovable: Apple Tree (Flowering)
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1312 input:1312 standard
@@ -9290,8 +9316,8 @@ msgid ""
 "Serves as a base for overseas colonization and trade. Also stores your "
 "warriors, wares and tools."
 msgstr ""
-"Fungerar som bas för utländsk kolonisering och handel. Lagrar även dina "
-"krigare, varor och verktyg."
+"Fungerar som bas för kolonisering och handel över havet. Här finns också "
+"plats för dina krigare, varor och verktyg."
 
 #. TRANSLATORS: Purpose help text for a Gallic production site: Woodcutter’s House
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1464 input:1464 standard
@@ -9343,8 +9369,8 @@ msgid ""
 "Digs up mud from the ground and uses water to turn it into clay. Clay is "
 "used to make bricks."
 msgstr ""
-"Gräver upp lera från marken och använder vatten för att omvandla den till "
-"lergods. Lergods används för att tillverka tegelstenar."
+"Gräver upp gyttja ur marken och blandar den med vatten till lera. Leran "
+"används för att tillverka tegelstenar."
 
 #. TRANSLATORS: Performance help text for a Gallic production site: Clay Pit, part 1
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1497 input:1497 standard
@@ -9498,8 +9524,8 @@ msgid ""
 "Burns bricks using granite and clay, and coal as fuel. Bricks are an "
 "important building material."
 msgstr ""
-"Bränner tegelstenar med granit, lera och kol som bränsle. Tegelstenar är ett "
-"viktigt byggmaterial."
+"Bränner tegelstenar av granit och lera med kol som bränsle. Tegelstenar är "
+"ett viktigt byggmaterial."
 
 #. TRANSLATORS: Performance help text for a Gallic production site: Brick Kiln
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1605 input:1605 standard
@@ -9514,6 +9540,8 @@ msgctxt "gauls_building"
 msgid "Produces reed."
 msgstr "Producerar vass."
 
+#. TRANSLATORS: Note help text for a Gallic production site: Reed Yard
+#. TRANSLATORS: Note help text for a Gallic production site: Ferry Yard
 #. TRANSLATORS: Note help text for a Gallic production site: Reed Yard
 #. TRANSLATORS: Note help text for a Gallic production site: Ferry Yard
 #. TRANSLATORS: Note help text for a Gallic production site: Reed Yard
@@ -9965,9 +9993,8 @@ msgid ""
 "and cherry tree. Per two fruit trees, one juniper – which has a form of a "
 "bush – is planted."
 msgstr ""
-"Beroende på klimatet planteras två olika fruktträd – äppelträd och "
-"körsbärsträd. För varje två fruktträd planteras en enbär – som har formen av "
-"en buske."
+"Beroende på klimatet planteras två sorters fruktträd, äppelträd och "
+"körsbärsträd. För vartannat fruktträd planteras en enbuske."
 
 #. TRANSLATORS: Performance help text for a Gallic production site: Orchard, part 1, the gardener is a female
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1653 input:1653 standard
@@ -9979,6 +10006,8 @@ msgstr ""
 "När fruktträdgården redan har flera träd kan trädgårdsmästaren producera en "
 "korg med frukt mellan %1$s och %2$s, beroende på hur långt hon måste gå."
 
+#. TRANSLATORS: Purpose help text for a Gallic production site: Small Threshing Floor
+#. TRANSLATORS: Purpose help text for a Gallic production site: Threshing Floor
 #. TRANSLATORS: Purpose help text for a Gallic production site: Small Threshing Floor
 #. TRANSLATORS: Purpose help text for a Gallic production site: Threshing Floor
 #. TRANSLATORS: Purpose help text for a Gallic production site: Small Threshing Floor
@@ -10738,6 +10767,8 @@ msgstr "Tröskar skördade veteax för att få fram vetekorn."
 #. TRANSLATORS: Note help text for a Gallic production site: Threshing Floor
 #. TRANSLATORS: Note help text for a Gallic production site: Small Threshing Floor
 #. TRANSLATORS: Note help text for a Gallic production site: Threshing Floor
+#. TRANSLATORS: Note help text for a Gallic production site: Small Threshing Floor
+#. TRANSLATORS: Note help text for a Gallic production site: Threshing Floor
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1665
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1676 input:1665 input:1676
 #: standard
@@ -10745,6 +10776,8 @@ msgctxt "gauls_building"
 msgid "Straw is collected only when the economy needs straw."
 msgstr "Halm samlas endast in när ekonomin behöver halm."
 
+#. TRANSLATORS: Performance help text for a Gallic production site: Small Threshing Floor
+#. TRANSLATORS: Performance help text for a Gallic production site: Threshing Floor
 #. TRANSLATORS: Performance help text for a Gallic production site: Small Threshing Floor
 #. TRANSLATORS: Performance help text for a Gallic production site: Threshing Floor
 #. TRANSLATORS: Performance help text for a Gallic production site: Small Threshing Floor
@@ -11142,7 +11175,7 @@ msgstr "Maler vete för att producera mjöl."
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1687 input:1687 standard
 msgctxt "gauls_building"
 msgid "The miller needs %1% to grind wheat into a sack of flour."
-msgstr "Mjölaren behöver %1% för att mala vete till en säck mjöl."
+msgstr "Mjölnaren behöver %1% för att mala vete till en säck mjöl."
 
 #. TRANSLATORS: Purpose help text for a Gallic production site: Bakery
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1694 input:1694 standard
@@ -11241,7 +11274,7 @@ msgstr ""
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1741 input:1741 standard
 msgctxt "gauls_building"
 msgid "Weaves cloth out of wool."
-msgstr "Vävs tyg av ull."
+msgstr "Väver tyg av ull."
 
 #. TRANSLATORS: Performance help text for a Gallic production site: Weaving Mill, the weaver is a female
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1743 input:1743 standard
@@ -11335,7 +11368,7 @@ msgstr "Kolförbrännaren behöver %1% för att producera en kolbit."
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1797 input:1797 standard
 msgctxt "gauls_building"
 msgid "Sows wheat and harvests wheat sheaves."
-msgstr "Sår vete och skördar veteskärvar."
+msgstr "Sår vete och skördar vetekärvar."
 
 #. TRANSLATORS: Performance help text for a Gallic production site: Farm
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1799 input:1799 standard
@@ -11344,7 +11377,7 @@ msgid ""
 "The farmer sows and harvests one sheaf of wheat between %1$s and %2$s, "
 "depending on how far he has to walk."
 msgstr ""
-"Bonden sår och skördar en skärv vete mellan %1$s och %2$s, beroende på hur "
+"Bonden sår och skördar en vetekärve på mellan %1$s och %2$s, beroende på hur "
 "långt han måste gå."
 
 #. TRANSLATORS: Purpose help text for a Gallic production site: Cattle Farm
@@ -11354,8 +11387,8 @@ msgid ""
 "Breeds strong oxen for adding them to the transportation system. Also keeps "
 "cows for their milk and meat."
 msgstr ""
-"Uppfödning av starka oxar för att använda dem i transportsystemet. Håller "
-"även kor för mjölk och kött."
+"Föder upp starka oxar för transportsystemet. Håller även kor för mjölk och "
+"kött."
 
 #. TRANSLATORS: Note help text for a Gallic production site: Cattle Farm
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1808 input:1808 standard
@@ -11394,8 +11427,11 @@ msgstr "Håller får för deras ull."
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1819 input:1819 standard
 msgctxt "gauls_building"
 msgid "The sheep farm needs %1% to produce one wool."
-msgstr "Fårfarmen behöver %1% för att producera en ull."
+msgstr "Fårgården behöver %1% för att producera en enhet ull."
 
+#. TRANSLATORS: Purpose help text for a Gallic production site: Small Coal Mine
+#. TRANSLATORS: Purpose help text for a Gallic production site: Coal Mine
+#. TRANSLATORS: Purpose help text for a Gallic production site: Deep Coal Mine
 #. TRANSLATORS: Purpose help text for a Gallic production site: Small Coal Mine
 #. TRANSLATORS: Purpose help text for a Gallic production site: Coal Mine
 #. TRANSLATORS: Purpose help text for a Gallic production site: Deep Coal Mine
@@ -12350,6 +12386,8 @@ msgstr "Gruvarbetaren behöver %1% för att producera en kolbit."
 #. TRANSLATORS: Performance help text for a Gallic production site: Deep Coal Mine
 #. TRANSLATORS: Performance help text for a Gallic production site: Coal Mine
 #. TRANSLATORS: Performance help text for a Gallic production site: Deep Coal Mine
+#. TRANSLATORS: Performance help text for a Gallic production site: Coal Mine
+#. TRANSLATORS: Performance help text for a Gallic production site: Deep Coal Mine
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1839
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1848 input:1839 input:1848
 #: standard
@@ -12357,6 +12395,9 @@ msgctxt "gauls_building"
 msgid "The miners need %1% to produce one lump of coal."
 msgstr "Gruvarbetarna behöver %1% för att producera en kolbit."
 
+#. TRANSLATORS: Purpose help text for a Gallic production site: Small Iron Mine
+#. TRANSLATORS: Purpose help text for a Gallic production site: Iron Mine
+#. TRANSLATORS: Purpose help text for a Gallic production site: Deep Iron Mine
 #. TRANSLATORS: Purpose help text for a Gallic production site: Small Iron Mine
 #. TRANSLATORS: Purpose help text for a Gallic production site: Iron Mine
 #. TRANSLATORS: Purpose help text for a Gallic production site: Deep Iron Mine
@@ -12935,7 +12976,7 @@ msgctxt "gauls_building"
 msgid ""
 "The miner needs %1% to produce one piece of ore and one block of granite."
 msgstr ""
-"Gruvarbetaren behöver %1% för att producera en bit malm och en block granit."
+"Gruvarbetaren behöver %1% för att producera en bit malm och ett granitblock."
 
 #. TRANSLATORS: Performance help text for a Gallic production site: Iron Mine
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1866 input:1866 standard
@@ -12943,7 +12984,7 @@ msgctxt "gauls_building"
 msgid ""
 "The miners need %1% to produce two pieces of ore and one block of granite."
 msgstr ""
-"Gruvarbetarna behöver %1% för att producera två malmstycken och en "
+"Gruvarbetarna behöver %1% för att producera två malmstycken och ett "
 "granitblock."
 
 #. TRANSLATORS: Performance help text for a Gallic production site: Deep Iron Mine
@@ -12955,6 +12996,8 @@ msgstr ""
 "Gruvarbetarna behöver %1% för att producera fem stycken malm och två block "
 "granit."
 
+#. TRANSLATORS: Purpose help text for a Gallic production site: Copper Mine
+#. TRANSLATORS: Purpose help text for a Gallic production site: Copper-Gold Mine
 #. TRANSLATORS: Purpose help text for a Gallic production site: Copper Mine
 #. TRANSLATORS: Purpose help text for a Gallic production site: Copper-Gold Mine
 #. TRANSLATORS: Purpose help text for a Gallic production site: Copper Mine
@@ -13746,6 +13789,8 @@ msgstr ""
 #. TRANSLATORS: Purpose help text for a Gallic production site: Deep Tin Mine
 #. TRANSLATORS: Purpose help text for a Gallic production site: Tin Mine
 #. TRANSLATORS: Purpose help text for a Gallic production site: Deep Tin Mine
+#. TRANSLATORS: Purpose help text for a Gallic production site: Tin Mine
+#. TRANSLATORS: Purpose help text for a Gallic production site: Deep Tin Mine
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1904
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1915 input:1904 input:1915
 #: standard
@@ -13766,8 +13811,8 @@ msgid ""
 "The miner needs %1% to produce one piece of tin ore and three blocks of "
 "granite."
 msgstr ""
-"Gruvarbetaren behöver %1% för att producera en bit tennmalm och tre block "
-"granit."
+"Gruvarbetaren behöver %1% för att producera en bit tennmalm och tre "
+"granitblock."
 
 #. TRANSLATORS: Note help text for a Gallic production site: Deep Tin Mine
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1917 input:1917 standard
@@ -13808,6 +13853,8 @@ msgstr ""
 "Om denna byggnad är fullt utrustad kan den träna en krigare en nivå i attack "
 "i %s."
 
+#. TRANSLATORS: Performance help text for a Gallic training site: Training Camp, part 2
+#. TRANSLATORS: Performance help text for a Gallic training site: Arena, part 2
 #. TRANSLATORS: Performance help text for a Gallic training site: Training Camp, part 2
 #. TRANSLATORS: Performance help text for a Gallic training site: Arena, part 2
 #. TRANSLATORS: Performance help text for a Gallic training site: Training Camp, part 2
@@ -15368,6 +15415,12 @@ msgstr "Det tar i genomsnitt %s att utbilda en krigare."
 #. TRANSLATORS: Purpose help text for a Gallic military site: Stone Tower
 #. TRANSLATORS: Purpose help text for a Gallic military site: Castle
 #. TRANSLATORS: Purpose help text for a Gallic military site: Stronghold
+#. TRANSLATORS: Purpose help text for a Gallic military site: Guard Post
+#. TRANSLATORS: Purpose help text for a Gallic military site: Watchtower
+#. TRANSLATORS: Purpose help text for a Gallic military site: Sentry
+#. TRANSLATORS: Purpose help text for a Gallic military site: Stone Tower
+#. TRANSLATORS: Purpose help text for a Gallic military site: Castle
+#. TRANSLATORS: Purpose help text for a Gallic military site: Stronghold
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1977
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1984
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:1993
@@ -15377,8 +15430,12 @@ msgstr "Det tar i genomsnitt %s att utbilda en krigare."
 #: input:1993 input:2002 input:2011 input:2020 standard
 msgctxt "gauls_building"
 msgid "Garrisons warriors to expand your territory."
-msgstr "Garrisons krigare för att utvidga ditt territorium."
+msgstr "Befäster byggnaden med krigare för att utvidga ditt territorium."
 
+#. TRANSLATORS: Note help text for a Gallic military site: Watchtower
+#. TRANSLATORS: Note help text for a Gallic military site: Sentry
+#. TRANSLATORS: Note help text for a Gallic military site: Castle
+#. TRANSLATORS: Note help text for a Gallic military site: Stronghold
 #. TRANSLATORS: Note help text for a Gallic military site: Watchtower
 #. TRANSLATORS: Note help text for a Gallic military site: Sentry
 #. TRANSLATORS: Note help text for a Gallic military site: Castle
@@ -16176,7 +16233,7 @@ msgid ""
 "Constructs ships that are used for overseas colonization and for shipping "
 "wares between ports."
 msgstr ""
-"Byggar skepp som används för kolonialisering utomlands och för transport av "
+"Bygger skepp som används för kolonisering över havet och för transport av "
 "varor mellan hamnar."
 
 #. TRANSLATORS: Performance help text for a Gallic production site: Shipyard, part 1
@@ -16414,7 +16471,7 @@ msgstr "Divodurum"
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:2118 input:2118 standard
 msgctxt "warehousename"
 msgid "Durocassium"
-msgstr "Durokasium"
+msgstr "Durocassium"
 
 #: addons/gauls.wad/tribes/gauls_tribe/units.lua:2119 input:2119 standard
 msgctxt "warehousename"
@@ -16787,13 +16844,13 @@ msgstr "Kolbrännare"
 #: addons/gauls.wad/tribes/workers/claydigger/init.lua:8 input:8 standard
 msgctxt "gauls_worker"
 msgid "Clay Digger"
-msgstr "Lera-grävare"
+msgstr "Lergrävare"
 
 #. TRANSLATORS: This is a worker name used in lists of workers
 #: addons/gauls.wad/tribes/workers/cook/init.lua:8 input:8 standard
 msgctxt "gauls_worker"
 msgid "Cook"
-msgstr "Matlagning"
+msgstr "Kock"
 
 #. TRANSLATORS: This is a worker name used in lists of workers
 #: addons/gauls.wad/tribes/workers/craftsman/init.lua:8 input:8 standard
@@ -16829,7 +16886,7 @@ msgstr "Färja"
 #: addons/gauls.wad/tribes/workers/fisher/init.lua:8 input:8 standard
 msgctxt "gauls_worker"
 msgid "Fisher"
-msgstr "Fisher"
+msgstr "Fiskare"
 
 #. TRANSLATORS: This is a worker name used in lists of workers
 #: addons/gauls.wad/tribes/workers/forester/init.lua:8 input:8 standard
@@ -16866,7 +16923,7 @@ msgstr "Jägare"
 #: addons/gauls.wad/tribes/workers/miller/init.lua:8 input:8 standard
 msgctxt "gauls_worker"
 msgid "Miller"
-msgstr "Miller"
+msgstr "Mjölnare"
 
 #. TRANSLATORS: This is a worker name used in lists of workers
 #: addons/gauls.wad/tribes/workers/miner/init.lua:8 input:8 standard
@@ -16908,7 +16965,7 @@ msgstr "Skeppsbyggare"
 #: addons/gauls.wad/tribes/workers/smelter/init.lua:8 input:8 standard
 msgctxt "gauls_worker"
 msgid "Smelter"
-msgstr "Smältverk"
+msgstr "Smältare"
 
 #. TRANSLATORS: This is a worker name used in lists of workers
 #: addons/gauls.wad/tribes/workers/soldier/init.lua:107 input:107 standard
@@ -16926,7 +16983,7 @@ msgstr "Stenhuggare"
 #: addons/gauls.wad/tribes/workers/toiler/init.lua:8 input:8 standard
 msgctxt "gauls_worker"
 msgid "Toiler"
-msgstr "Toiler"
+msgstr "Arbetare"
 
 #. TRANSLATORS: This is a worker name used in lists of workers
 #: addons/gauls.wad/tribes/workers/trainer/init.lua:8 input:8 standard

@@ -5,16 +5,16 @@
 #
 # Translators:
 # D M <kamera001dm@gmail.com>, 2025
-# Daniel Nylander <po@danielnylander.se>, 2025
+# Daniel Nylander <po@danielnylander.se>, 2026
 #
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \"https://www.widelands.org/wiki/ReportingBugs/\"\n"
-"POT-Creation-Date: 2026-12-21 03:17+0100\n"
+"POT-Creation-Date: 2026-12-22 03:18+0100\n"
 "PO-Revision-Date: 2024-06-24 19:10+0000\n"
-"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2025\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/widelands/teams/35159/"
 "sv/)\n"
 "Language: sv\n"
@@ -80,7 +80,7 @@ msgstr ""
 #: input:8 standard
 msgctxt "barbarians_building"
 msgid "Advanced Smelting Works"
-msgstr "Avancerad smältverk"
+msgstr "Avancerat smältverk"
 
 #. TRANSLATORS: Completed/Skipped/Did not start working because ...
 #: addons/barbarians_empire_economy_upgrade.wad/barbarians_smelting_works_advanced/init.lua:70
@@ -114,6 +114,8 @@ msgctxt "barbarians_building_small"
 msgid "Small Weaving Mill"
 msgstr "Liten vävfabrik"
 
+#. TRANSLATORS: Completed/Skipped/Did not start weaving because ...
+#. TRANSLATORS: Completed/Skipped/Did not start working because ...
 #. TRANSLATORS: Completed/Skipped/Did not start weaving because ...
 #. TRANSLATORS: Completed/Skipped/Did not start working because ...
 #. TRANSLATORS: Completed/Skipped/Did not start weaving because ...
@@ -639,9 +641,9 @@ msgid ""
 "where an ordinary fisher can't reach. Thanks to his larger reach, you can "
 "get more fishes in total. It is useful only for open water."
 msgstr ""
-"Den oberoende fiskaren arbetar långsamt men kan fånga fisk på platser som en "
-"vanlig fiskare inte når. Tack vare hans större räckvidd kan du fånga fler "
-"fiskar totalt. Den är endast användbar på öppet vatten."
+"Den fristående fiskaren arbetar långsamt men kan fiska där en vanlig fiskare "
+"inte når. Tack vare den längre räckvidden kan du fånga mer fisk totalt. "
+"Byggnaden är bara användbar på öppet vatten."
 
 #. TRANSLATORS: Performance helptext for an Empire production site: Independent Fishing Hut, part 1
 #: addons/barbarians_empire_economy_upgrade.wad/postload.lua:44
@@ -716,9 +718,8 @@ msgid ""
 "Advanced stonemason's house needs less marble to produce one marble column. "
 "To produce one bulk of 3 columns, 4 pieces of marble are needed."
 msgstr ""
-"Avancerade stenhuggares hus behöver mindre marmor för att producera en "
-"marmorpelare. För att producera en sändning med 3 pelare behövs 4 stycken "
-"marmor."
+"Ett avancerat stenhuggarhus behöver mindre marmor för att tillverka en "
+"marmorpelare. För att tillverka tre pelare behövs fyra marmorblock."
 
 #: addons/barbarians_empire_economy_upgrade.wad/postload.lua:86 input:86
 #: standard
@@ -803,7 +804,8 @@ msgstr "Maler vete för att producera mjöl."
 #: standard
 msgctxt "empire_building"
 msgid "The miller needs %1% on average to grind wheat into a sack of flour."
-msgstr "Mjölaren behöver i genomsnitt %1% för att mala vete till en säck mjöl."
+msgstr ""
+"Mjölnaren behöver %1% i genomsnitt för att mala vete till en säck mjöl."
 
 #: addons/barbarians_empire_economy_upgrade.wad/postload.lua:163 input:163
 #: standard
@@ -828,12 +830,13 @@ msgstr ""
 #: addons/barbarians_empire_economy_upgrade.wad/postload.lua:166 input:166
 #: standard
 msgid "Weaves cloth out of reed."
-msgstr "Vävt tyg av vass."
+msgstr "Väver tyg av vass."
 
 #: addons/barbarians_empire_economy_upgrade.wad/postload.lua:167 input:167
 #: standard
 msgid "This building operates as an ordinary weaving mill only 20% slower."
-msgstr "Denna byggnad fungerar som en vanlig vävfabrik endast 20% slägre."
+msgstr ""
+"Den här byggnaden fungerar som en vanlig vävfabrik, men är 20 % långsammare."
 
 #: addons/barbarians_empire_economy_upgrade.wad/postload.lua:168 input:168
 #: standard
@@ -859,6 +862,8 @@ msgctxt "barbarians_building"
 msgid "Chat’Karuth<br>at the 5ᵗʰ conference of master craftsmen"
 msgstr "Chat’Karuth<br>vid den 5:e konferensen för mästarhantverkare"
 
+#. TRANSLATORS: Purpose helptext for a Barbarian production site: Advanced Smelting Works
+#. TRANSLATORS: Purpose helptext for an Empire production site: Advanced Smelting Works
 #. TRANSLATORS: Purpose helptext for a Barbarian production site: Advanced Smelting Works
 #. TRANSLATORS: Purpose helptext for an Empire production site: Advanced Smelting Works
 #. TRANSLATORS: Purpose helptext for a Barbarian production site: Advanced Smelting Works
@@ -1295,8 +1300,8 @@ msgid ""
 "An old proverb which was, by invention of Advanced Smelting Works, proven to "
 "be correct"
 msgstr ""
-"Ett gammalt ordspråk som, tack vare Advanced Smelting Works, visat sig vara "
-"korrekt"
+"Ett gammalt ordspråk som har visat sig stämma tack vare det avancerade "
+"smältverket."
 
 #. TRANSLATORS: Performance helptext for an Empire production site: Advanced Smelting Works
 #: addons/barbarians_empire_economy_upgrade.wad/postload.lua:229 input:229
